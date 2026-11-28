@@ -14,7 +14,7 @@ Open the skeleton asset’s <strong class="w2d">Blend 1D</strong> page. Create a
 
 Feed the blend signed speed relative to the character’s facing. Moving left while looking right gives a negative value. Moving left while looking left gives a positive value. A speed magnitude alone loses this distinction. Test backing away while keeping the mouse on a fixed target.
 
-<p class="illustration" id="fig-8.3.4-01" lang="zh-CN"><code class="figure-id">FIG-8.3.4-01</code> （建议配图：展开 Blend 1D 速度轴，标出后退、待机、前进三个样本的位置。）</p>
+<div id="fig-8.3.4-01"></div>
 
 <h2 id="handle-airborne-and-death-states">Handle airborne and death states</h2>
 
@@ -22,7 +22,7 @@ Use a grounded state for the locomotion blend and an airborne state for jump or 
 
 Give death a transition with priority over locomotion. Play a non-looping death clip and leave the state active so the final pose remains visible. Gate attacks and movement in gameplay too. Test death while standing, in midair and during a shot to catch a competing upper track.
 
-<p class="illustration" id="fig-8.3.5-01" lang="zh-CN"><code class="figure-id">FIG-8.3.5-01</code> （建议配图：展示 Grounded、Airborne 和 Death 三个状态及 Death 的非循环设置。）</p>
+<div id="fig-8.3.5-01"></div>
 
 <h2 id="layer-aiming-and-firing">Layer aiming and firing</h2>
 
@@ -32,7 +32,6 @@ Set the firing track to play once. Clear or fade that track when it finishes so 
 
 <figure class="guide-figure">
   <a href="{{ '/assets/images/concepts/animation-tracks.png' | relative_url }}"><img src="{{ '/assets/images/concepts/animation-tracks.png' | relative_url }}" alt="A short firing clip occupies the upper track while a walk cycle runs continuously on the base track." width="590" height="196" loading="lazy"></a>
-  <figcaption>The firing clip can finish without restarting the walk cycle.</figcaption>
 </figure>
 
 <h2 id="aim-at-the-cursor">Aim at the cursor</h2>
@@ -41,4 +40,4 @@ Convert the cursor position through the active World2D camera to a point on the 
 
 Get the muzzle’s world position, subtract it from the aim point and normalize that direction for the shot. Use the same direction for the projectile’s initial rotation and movement. Aim above, below and behind the character to test both facings.
 
-<p class="illustration" id="fig-8.3.7-01" lang="zh-CN"><code class="figure-id">FIG-8.3.7-01</code> （建议配图：显示鼠标转世界位置并传给 Set IK Target 的节点，保留约束名。）</p>
+<div id="fig-8.3.7-01"></div>

@@ -30,7 +30,6 @@ Right-click an empty spot in the <strong class="ue">Content Browser</strong>. If
 
 <figure class="guide-figure guide-figure--screenshot" id="fig-1.1-01">
   <a href="{{ '/assets/images/getting-started/fig-1.1-01.png' | relative_url }}" style="width: calc(min(100%, 686px) * 2 / 3);" aria-label="View the World2D asset menu at full size"><img src="{{ '/assets/images/getting-started/fig-1.1-01.png' | relative_url }}" width="686" height="483" alt="The Content Browser menu with World2D selected and asset types such as World2D Prefab and World2D Sequence listed on the right."></a>
-  <figcaption><code class="figure-id">FIG-1.1-01</code> World2D in the Content Browser asset menu.</figcaption>
 </figure>
 
 ## Which plugins does World2D use?
@@ -59,5 +58,4 @@ Open <strong class="ue">Edit</strong> → <strong class="ue">Project Settings</s
 
 <figure class="guide-figure guide-figure--screenshot" id="fig-1.1-02">
   <a href="{{ '/assets/images/getting-started/fig-1.1-02.png' | relative_url }}" style="width: 100%;" aria-label="View the World2D project settings at full size"><img src="{{ '/assets/images/getting-started/fig-1.1-02.png' | relative_url }}" width="1920" height="1039" style="width: 100%; height: auto;" alt="Unreal Engine Project Settings with World2D selected and the Default layer group expanded to show its layers, including Background and World."></a>
-  <figcaption><code class="figure-id">FIG-1.1-02</code> The Default layer group in World2D project settings.</figcaption>
 </figure>

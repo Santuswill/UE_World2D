@@ -14,7 +14,7 @@ Open a <strong class="ue">User Widget</strong> in the UMG Designer and add a Wor
 
 A larger map width shows more world space in the same rectangle. If the map is empty, check the view preset, plane and center, then test with markers enabled. An empty panel can simply be looking somewhere else.
 
-<p class="illustration" id="fig-11.6-01" lang="zh-CN"><code class="figure-id">FIG-11.6-01</code> （建议配图：在 UMG Designer 中选中 Map View，保留其矩形布局、Plane 和 Ortho Width。）</p>
+<div id="fig-11.6-01"></div>
 
 <h2 id="choose-a-map-representation">Choose a map representation</h2>
 
@@ -42,4 +42,4 @@ Place a rectangular <strong class="w2d">Map View</strong> in the top-right corne
 
 Walk away from a stationary enemy. The player stays centered while the dot moves toward an edge of the map. Spawn and remove an enemy and confirm its marker appears and disappears with it. See <a href="{{ '/example-project/roguelike-waves-pickups-upgrades-and-minimap/' | relative_url }}#inspect-waves-upgrades-and-minimap">13.3 · Inspect waves, upgrades and minimap</a> for the sample widget and its wave status.
 
-<p class="illustration" id="fig-11.9-01" lang="zh-CN"><code class="figure-id">FIG-11.9-01</code> （建议配图：Roguelike 实际视口和右上角小地图同时入镜，标出玩家指针以及主视口外的敌人点。）</p>
+<div id="fig-11.9-01"></div>

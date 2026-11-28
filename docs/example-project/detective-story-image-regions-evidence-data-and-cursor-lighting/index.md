@@ -18,4 +18,4 @@ Open `Content/Levels/Story/L_Story_LastBroadcast`.
 | Cursor light | `BP_Story_Controller`, `BP_Story_View` | Move the cursor through the scene and compare its position with the pool of light. |
 | Bilingual inspection and accusation | `WBP_Story_CaseFile` | Switch language with the case file open. Inspect the suspect cards, confirmation prompt and result. |
 
-<p class="illustration" id="fig-13.4-01" lang="zh-CN"><code class="figure-id">FIG-13.4-01</code> （建议配图：截取一个普通证物的查看面板，保留场景和 Case File 入口，不展示案件答案。）</p>
+<div id="fig-13.4-01"></div>

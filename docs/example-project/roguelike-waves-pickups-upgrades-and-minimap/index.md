@@ -18,4 +18,4 @@ Open `Content/Levels/Roguelike/Level_Rogue`. The level layout is in `Prefab_Rogu
 | Upgrade cards | `WBP_Rogue_AugmentCard` and the player Pawn | Compare the current and next values on a card, then inspect the value applied by the Pawn. |
 | Minimap and wave information | `WBP_Rogue_Minimap` | Watch an enemy appear on the top-right map before it reaches the player. |
 
-<p class="illustration" id="fig-13.3-01" lang="zh-CN"><code class="figure-id">FIG-13.3-01</code> （建议配图：截取三张强化卡的选择界面，保留升级前后的数值和右上角小地图。）</p>
+<div id="fig-13.3-01"></div>

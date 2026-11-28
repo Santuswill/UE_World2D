@@ -23,7 +23,7 @@ A public parameter lets the author of a Prefab choose which settings other place
 
 For a quick check, leave the default enabled and override one placement to false. In Play, the gate should be active only in the placement that inherited the default.
 
-<p class="illustration" id="fig-3.8-01" lang="zh-CN"><code class="figure-id">FIG-3.8-01</code> （建议配图：并排显示模板中公开的参数和一个放置实例对该参数的覆盖。）</p>
+<div id="fig-3.8-01"></div>
 
 ## Place a child layout
 

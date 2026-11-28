@@ -21,4 +21,4 @@ Already have World2D installed? Go straight to [1.2 · Your First Playable Scene
 
 </aside>
 
-<p class="illustration" id="fig-1-01" lang="zh-CN"><code class="figure-id">FIG-1-01</code> （建议配图：使用 1.2 的实际试玩画面。让玩家靠在墙的左侧，用一个向上的箭头标出贴墙滑动的方向。）</p>
+<div id="fig-1-01"></div>

@@ -20,4 +20,4 @@ Open `Content/Levels/Platformer/L_Platformer`.
 
 Play through a question block and approach the treasure at the end to see its interaction prompt.
 
-<p class="illustration" id="fig-13.2-01" lang="zh-CN"><code class="figure-id">FIG-13.2-01</code> （建议配图：截取玩家刚激活检查点的画面，保留附近可用于验证恢复状态的金币。）</p>
+<div id="fig-13.2-01"></div>

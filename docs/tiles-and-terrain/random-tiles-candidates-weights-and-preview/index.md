@@ -14,7 +14,7 @@ Create a Random Tile in the palette and add its candidate tiles. Give the common
 
 Look at the Random Tile preview, then paint a broad patch in the layer to judge the distribution. The cycling preview shows possible tiles. It does not mean a painted grass cell should keep changing its chosen picture during play.
 
-<p class="illustration" id="fig-4.8-01" lang="zh-CN"><code class="figure-id">FIG-4.8-01</code> （建议配图：展开一个 Random Tile 的候选项和权重，旁边显示实际铺出的一片地面。）</p>
+<div id="fig-4.8-01"></div>
 
 <h2 id="match-terrain-neighbors">Match terrain neighbors</h2>
 
@@ -22,4 +22,4 @@ A Terrain Set chooses a display tile by looking at nearby terrain. Assign each c
 
 Use Empty where the neighbor must be vacant. Use Any where a neighbor may be any terrain but must be present. For a named terrain, require that specific terrain. If an edge chooses the wrong picture, inspect the matched neighborhood and the set’s corner/side or dual-grid rules.
 
-<p class="illustration" id="fig-4.9-01" lang="zh-CN"><code class="figure-id">FIG-4.9-01</code> （建议配图：显示一条边缘规则及其匹配邻格，标出 Empty、Any 和指定 Terrain 的区别。）</p>
+<div id="fig-4.9-01"></div>

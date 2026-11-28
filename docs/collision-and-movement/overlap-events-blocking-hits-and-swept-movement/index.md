@@ -24,4 +24,4 @@ For a fast projectile that stops on its first hit, move its World2D collision ro
 
 For a piercing projectile, track targets already hit so a second contact cannot apply the same damage twice.
 
-<p class="illustration" id="fig-5.10-01" lang="zh-CN"><code class="figure-id">FIG-5.10-01</code> （建议配图：并列展示红心 On Begin Overlap 和单发子弹 On Block，各保留过滤目标与结算的接线。）</p>
+<div id="fig-5.10-01"></div>

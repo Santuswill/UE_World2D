@@ -23,4 +23,4 @@ Set the picture’s dimensions and anchor before positioning an attachment. For 
 2. In the Actor Blueprint, attach the item’s component to the character’s World2D component at `Hand`. Start with a zero relative location so the item’s pivot lands on the socket. In the Prefab Editor, use [Attach to a socket]({{ '/prefabs/choosing-a-prefab-object-type/' | relative_url }}#attach-to-a-socket).
 3. Preview one loop slowly. If the item follows the hand but disappears behind the body, check the socket’s front/behind setting and the child’s <strong class="w2d">Render Placement</strong>.
 
-<p class="illustration" id="fig-2.9-01" lang="zh-CN"><code class="figure-id">FIG-2.9-01</code> （建议配图：在手部 socket 的预览中保留附属物，标出 socket 名称和当前帧。）</p>
+<div id="fig-2.9-01"></div>

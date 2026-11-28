@@ -21,7 +21,6 @@ For a horizontal mountain strip, enable <strong class="w2d">Repeat X</strong>, c
 
 <figure class="guide-figure">
   <a href="{{ '/assets/images/concepts/repeat-and-clip.png' | relative_url }}"><img src="{{ '/assets/images/concepts/repeat-and-clip.png' | relative_url }}" alt="Two clips contain two and three copies of the same pattern. One repeat stays 100 world units wide." width="596" height="190" loading="lazy"></a>
-  <figcaption>Increasing the clip width reveals more copies at the same scale.</figcaption>
 </figure>
 
 For several strips moving at different speeds with the camera, see [4.3 · Parallax Backgrounds]({{ '/rendering-and-visuals/building-a-multi-layer-parallax-background/' | relative_url }}).

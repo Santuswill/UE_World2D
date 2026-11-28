@@ -22,7 +22,7 @@ In an Actor Blueprint, open <strong class="ue">Components</strong> → <strong c
 
 For a quick visibility check, choose <strong class="w2d">Image</strong>, leave <strong class="w2d">Texture</strong> empty and set <strong class="w2d">Draw Size</strong> to `64 × 32` with a bright <strong class="w2d">Tint</strong>. A colored rectangle should appear when the Actor is in view.
 
-<p class="illustration" id="fig-2.1-01" lang="zh-CN"><code class="figure-id">FIG-2.1-01</code> （建议配图：选中 Actor 的 World2D Component，在右侧标出 Animation Mode、Source Type 和 Draw Size。）</p>
+<div id="fig-2.1-01"></div>
 
 ## Crop a Sprite from a texture atlas
 
@@ -30,4 +30,4 @@ For a quick visibility check, choose <strong class="w2d">Image</strong>, leave <
 2. Set <strong class="w2d">Atlas Origin</strong> to the frame’s top-left pixel. Set <strong class="w2d">Atlas Size</strong> to its width and height in pixels. If a neighboring frame appears along one edge, adjust this rectangle.
 3. Set the Sprite’s <strong class="w2d">Draw Size</strong> and <strong class="w2d">Pivot</strong>, then save. On the Actor’s World2D component, select <strong class="w2d">Sprite</strong> as the source and assign the saved asset.
 
-<p class="illustration" id="fig-2.2-01" lang="zh-CN"><code class="figure-id">FIG-2.2-01</code> （建议配图：在 Sprite 编辑器里选中同一图集的一块，标出 Atlas Origin、Atlas Size 和 Draw Size。）</p>
+<div id="fig-2.2-01"></div>

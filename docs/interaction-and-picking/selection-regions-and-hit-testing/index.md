@@ -20,7 +20,7 @@ Select the parent Image in the <strong class="w2d">Prefab</strong>. Add an <stro
 
 Keep one region per independently clickable item. For a stack of tapes where each tape has its own description, paint separate regions and test the gaps. The region is tied to the image, so moving the parent keeps the hit area aligned.
 
-<p class="illustration" id="fig-10.3-01" lang="zh-CN"><code class="figure-id">FIG-10.3-01</code> （建议配图：选中 Image 下的一个 Image Region，只显示该物件的绘制掩膜和 Interaction Name。）</p>
+<div id="fig-10.3-01"></div>
 
 <h2 id="handle-hover-and-click-events">Handle hover and click events</h2>
 
@@ -34,4 +34,4 @@ If clicks fail, temporarily log enter, leave and click separately. No enter usua
 
 Inspect the topmost widget under the pointer. A decorative HUD panel can let pointer events through while its actual buttons still receive clicks. If a correctly clicked region has no highlight, inspect Highlight On Hover, the highlight style and any per-instance override.
 
-<p class="illustration" id="fig-10.10-01" lang="zh-CN"><code class="figure-id">FIG-10.10-01</code> （建议配图：对照区域轮廓、Highlight On Hover 和遮住场景的 HUD 面板 Hit Test 设置。）</p>
+<div id="fig-10.10-01"></div>

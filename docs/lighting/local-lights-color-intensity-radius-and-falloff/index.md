@@ -18,7 +18,7 @@ Select a <strong class="w2d">Light</strong> object in the Prefab or a <strong cl
 | Polygon | A light footprint defined by an outline | Edit the polygon vertices to fit the illuminated area. |
 | Sector | A flashlight or directed beam | Set the direction, angle and angular falloff, then adjust radius for reach. |
 
-<p class="illustration" id="fig-9.2-01" lang="zh-CN"><code class="figure-id">FIG-9.2-01</code> （建议配图：同一张组合图显示一个局部灯的半径、衰减设置和地面亮区。）</p>
+<div id="fig-9.2-01"></div>
 
 <h2 id="reuse-a-light-preset">Reuse a light preset</h2>
 
@@ -32,4 +32,4 @@ Start with a dark global setting and a room Image that receives local light. Giv
 
 Move the pointer from the center of the window into each corner. The bright patch should stay under it after a window resize. If it drifts, compare the screen coordinates you pass to the camera with the coordinate space of the originating widget. Keep the case-file panel’s hit testing separate from the moving light.
 
-<p class="illustration" id="fig-9.7-01" lang="zh-CN"><code class="figure-id">FIG-9.7-01</code> （建议配图：房间中光斑位于鼠标下方，旁边显示从鼠标坐标到 World2D 光源位置的关键节点。）</p>
+<div id="fig-9.7-01"></div>

@@ -21,7 +21,7 @@ In the Prefab Outliner, add <strong class="w2d">New Object</strong> → <strong 
 
 For a rectangle, <strong class="w2d">Infinite X</strong> extends its horizontal span and <strong class="w2d">Infinite Y</strong> extends its vertical span. Enable a collision profile when the shape should also take part in physical contacts.
 
-<p class="illustration" id="fig-10.5-01" lang="zh-CN"><code class="figure-id">FIG-10.5-01</code> （建议配图：选中矩形 Shaped Area，在 Details 中标出 Anchor、两个角点和 Extent Mode。）</p>
+<div id="fig-10.5-01"></div>
 
 <h2 id="paint-an-irregular-area">Paint an irregular area</h2>
 

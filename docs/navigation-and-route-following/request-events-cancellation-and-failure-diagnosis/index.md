@@ -24,4 +24,4 @@ Keep the move request or its ID in the agent Blueprint. When the guard switches 
 
 Use <strong class="w2d">Draw Current Path</strong> to compare the planned route with actual motion.
 
-<p class="illustration" id="fig-6.8-01" lang="zh-CN"><code class="figure-id">FIG-6.8-01</code> （建议配图：展示异步移动节点的完成与失败输出，并标出可以读到的 Result。）</p>
+<div id="fig-6.8-01"></div>

@@ -26,4 +26,4 @@ Select the <strong class="w2d">World2D Camera</strong> and enable <strong class=
 2. In Blueprint, resolve the area reference on the running Prefab instance. Call <strong class="w2d">Get Area Bounds 2D</strong> and check success.
 3. Pass the minimum and maximum points to <strong class="w2d">Set Camera Bounds</strong> on the active camera. Walk to each edge. If a moved or scaled room clamps in the wrong place, check the instance reference and camera plane.
 
-<p class="illustration" id="fig-11.4-01" lang="zh-CN"><code class="figure-id">FIG-11.4-01</code> （建议配图：同一张组合图展示 Prefab 的边界矩形，以及 Get Area Bounds 2D 到 Set Camera Bounds 的接线。）</p>
+<div id="fig-11.4-01"></div>

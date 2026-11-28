@@ -24,4 +24,4 @@ After a successful restore, move the player to the checkpoint transform. To pres
 
 To verify the checkpoint, collect one pickup, activate the checkpoint, then collect a second pickup and respawn. The first pickup should stay collected and the second should return. The [platformer example]({{ '/example-project/platformer-tile-collision-gravity-flight-and-checkpoints/' | relative_url }}) includes a playable checkpoint.
 
-<p class="illustration" id="fig-3.13-01" lang="zh-CN"><code class="figure-id">FIG-3.13-01</code> （建议配图：检查点蓝图中捕获状态、保存出生点、死亡时恢复状态的两段接线。）</p>
+<div id="fig-3.13-01"></div>

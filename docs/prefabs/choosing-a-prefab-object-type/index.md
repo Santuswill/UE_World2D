@@ -40,4 +40,4 @@ Open a Prefab in <strong class="ue">Designer</strong>, right-click in the <stron
 
 Attach the item to the object that supplies the socket. On the child, open <strong class="ue">Details</strong> → <strong class="w2d">Hierarchy</strong> → <strong class="w2d">Attach Socket Name</strong> and choose the socket. Set the child’s local location to zero to align its origin with the socket, then adjust the offset to fit. With <strong class="w2d">None</strong> selected, the offset is measured from the parent origin.
 
-<p class="illustration" id="fig-3.4-01" lang="zh-CN"><code class="figure-id">FIG-3.4-01</code> （建议配图：显示一个父对象、两个子对象的 Outliner 层级，选中子项并标出局部 Transform。）</p>
+<div id="fig-3.4-01"></div>

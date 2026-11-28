@@ -20,7 +20,7 @@ Change the wall’s <strong class="w2d">Tint</strong> in <strong class="ue">Deta
 
 Open <code class="name">BP_FirstScenePawn</code>. To change the green square's size or color, select <strong class="w2d">World2D Component</strong> in <strong class="ue">Components</strong> and edit <strong class="w2d">Draw Size</strong> or <strong class="w2d">Tint</strong> in <strong class="ue">Details</strong>. To change how fast it moves, select <strong class="w2d">World2D Movement</strong> and edit <strong class="w2d">Max Control Speed</strong>.
 
-<p class="illustration" id="fig-1.4-01" lang="zh-CN"><code class="figure-id">FIG-1.4-01</code> （建议配图：并排展示两处操作。左侧在场景 Prefab 中选中 Wall，圈出 Tint；右侧在 Pawn 蓝图中选中 World2D Movement，圈出 Max Control Speed。）</p>
+<div id="fig-1.4-01"></div>
 
 ## A pickup
 

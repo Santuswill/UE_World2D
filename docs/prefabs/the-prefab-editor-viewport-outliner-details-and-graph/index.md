@@ -16,11 +16,10 @@ Double-click a <strong class="w2d">World2D Prefab</strong> in the <strong class=
 | <strong class="w2d">Prefab Settings</strong> in the top toolbar | Edit the whole asset. Choose <strong class="w2d">Prefab</strong> → <strong class="w2d">Plane</strong>, the sorting <strong class="w2d">Layer Group</strong>, or the grid settings here. Select an Outliner row to return to that object’s properties. |
 | <strong class="ue">Graph</strong> at the top right | Open the Prefab’s Blueprint graph. Use <strong class="ue">Designer</strong> to return to the layout. |
 
-To check which settings you are editing, select an Image and find its <strong class="w2d">Draw Size</strong> in <strong class="ue">Details</strong>. Click <strong class="w2d">Prefab Settings</strong> and the same panel now shows <strong class="w2d">Plane</strong>. [Figure 1.2-03]({{ '/getting-started/first-scene/' | relative_url }}#fig-1.2-03) shows this second view with the floor and wall still visible.
+To check which settings you are editing, select an Image and find its <strong class="w2d">Draw Size</strong> in <strong class="ue">Details</strong>. Click <strong class="w2d">Prefab Settings</strong> and the same panel now shows <strong class="w2d">Plane</strong>.
 
 <figure class="guide-figure guide-figure--screenshot" id="fig-3.2-01">
   <a href="{{ '/assets/images/prefabs/fig-3.2-01.png' | relative_url }}?v=eefc5dd2" style="width: 100%;" aria-label="View the New Object menu at full size"><img src="{{ '/assets/images/prefabs/fig-3.2-01.png' | relative_url }}?v=eefc5dd2" width="1920" height="1039" style="width: 100%; height: auto;" alt="In the PF_Platformer Outliner, TiledTexture is selected and Image is highlighted in the New Object menu. The Details panel shows the selected background texture and its tiling settings."></a>
-  <figcaption><code class="figure-id">FIG-3.2-01</code> Right-click in the World2D Outliner to open the New Object menu.</figcaption>
 </figure>
 
 ## Viewport shortcuts
@@ -37,7 +36,7 @@ Use the <strong class="w2d">Prefab Editor</strong> viewport and <strong class="w
 
 For a platform placement, turn on <strong class="w2d">Collision Shapes</strong>, position the object above the intended support, then press <kbd>End</kbd>. Zoom in on the contact point to check which surface the object landed on.
 
-<p class="illustration" id="fig-3.5-01" lang="zh-CN"><code class="figure-id">FIG-3.5-01</code> （建议配图：并排显示 M 测量一段平台和 End 落地后的接触点，保留视口坐标。）</p>
+<div id="fig-3.5-01"></div>
 
 ## Set visibility and participation
 

@@ -26,7 +26,6 @@ Use the same plane for the scene and the player. In <code class="name">PF_FirstS
 
 <figure class="guide-figure">
   <a href="{{ '/assets/images/getting-started/plane-axes.png' | relative_url }}"><img src="{{ '/assets/images/getting-started/plane-axes.png' | relative_url }}" alt="Axes pointing right and up, respectively: X and Y in Top XY, X and Z in Front XZ, and Y and Z in Right YZ." width="594" height="175" loading="lazy"></a>
-  <figcaption>The horizontal arrow points right on screen. The vertical arrow points up.</figcaption>
 </figure>
 
 ## Place and size an object
@@ -55,7 +54,6 @@ Watch the wall’s bottom-left corner. It now sits exactly where the center used
 
 <figure class="guide-figure">
   <a href="{{ '/assets/images/getting-started/wall-pivot.png' | relative_url }}"><img src="{{ '/assets/images/getting-started/wall-pivot.png' | relative_url }}" alt="With a centered pivot, the cross sits in the middle of the wall. With a bottom-left pivot, the same cross sits at its lower-left corner." width="562" height="288" loading="lazy"></a>
-  <figcaption>The cross marks the same world location in both diagrams. Changing Pivot moves the wall around it.</figcaption>
 </figure>
 
 Set <strong class="w2d">Pivot</strong> back to `(0.5, 0.5)` to restore the wall from 1.2.

@@ -14,7 +14,7 @@ Open the <strong class="w2d">Prefab</strong> or animation asset, validate or com
 
 For a graph type change, follow the diagnostic to the affected node or pin, compare the new variable type with the connected input, and repair the connection. Compile again before addressing later messages. For a missing object reference, reassign the intended object in the owning Prefab and reopen the asset to check it was saved.
 
-<p class="illustration" id="fig-12.4-01" lang="zh-CN"><code class="figure-id">FIG-12.4-01</code> （建议配图：展示一个可导航的编译错误，以及点击该错误后定位到的节点或引脚。）</p>
+<div id="fig-12.4-01"></div>
 
 <h2 id="rename-or-edit-assets-in-bulk">Rename or edit assets in bulk</h2>
 
@@ -22,4 +22,4 @@ In the <strong class="ue">Content Browser</strong>, select the assets that shoul
 
 Check for an empty result or a name already used in the destination folder. For ordinary bulk property changes, Unreal’s native <strong class="ue">Property Matrix</strong> is available for supported properties. Inspect one asset afterward to confirm the common value changed as intended.
 
-<p class="illustration" id="fig-12.5-01" lang="zh-CN"><code class="figure-id">FIG-12.5-01</code> （建议配图：批量重命名窗口显示所选模式、原名和新名预览。）</p>
+<div id="fig-12.5-01"></div>

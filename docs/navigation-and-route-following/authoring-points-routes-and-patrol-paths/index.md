@@ -14,7 +14,7 @@ In the Prefab Outliner, use <strong class="w2d">Point</strong> for one destinati
 
 On the patrol Actor, expose a Route reference and assign it in the Actor’s Prefab placement. In Play, resolve the reference against the running instance. Use `w2d.Route.Show.Path 1` to check the positions against the floor.
 
-<p class="illustration" id="fig-6.2-01" lang="zh-CN"><code class="figure-id">FIG-6.2-01</code> （建议配图：在 Prefab 里选中 Route，标出节点顺序以及巡逻 Actor 绑定 Route 引用的位置。）</p>
+<div id="fig-6.2-01"></div>
 
 <h2 id="move-to-a-location-or-actor">Move to a location or Actor</h2>
 
@@ -46,5 +46,4 @@ On the route request, choose the start mode according to where the agent should 
 
 <figure class="guide-figure">
   <a href="{{ '/assets/images/concepts/route-entry.png' | relative_url }}"><img src="{{ '/assets/images/concepts/route-entry.png' | relative_url }}" alt="Two routes with identical endpoints. One guard joins at the nearest node, the other joins halfway along the segment." width="592" height="205" loading="lazy"></a>
-  <figcaption>Both guards start in the same place. The entry mode changes where each one rejoins the patrol.</figcaption>
 </figure>

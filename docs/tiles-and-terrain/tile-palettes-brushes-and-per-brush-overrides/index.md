@@ -20,4 +20,4 @@ In the <strong class="w2d">Prefab Editor</strong>, select the target <strong cla
 
 Separate ground and decoration when they use different sorting or collision. If a painted floor looks complete but the player falls through, inspect the ground layer and enable <strong class="w2d">Collision Shapes</strong>.
 
-<p class="illustration" id="fig-4.7-01" lang="zh-CN"><code class="figure-id">FIG-4.7-01</code> （建议配图：Prefab 中选中地面 Tile Layer，显示 Palette 当前笔刷、网格和落笔位置。）</p>
+<div id="fig-4.7-01"></div>

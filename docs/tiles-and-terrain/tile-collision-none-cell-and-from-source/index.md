@@ -26,4 +26,4 @@ For solid ground, use a blocking cell profile or a solid source shape. For a pla
 
 Build a short test ledge over solid ground in a side-view scene. Jump through it from below, land on top, then walk off either end. Test with an ordinary solid block beside it to confirm that only the platform is passable from below. See <a href="{{ '/collision-and-movement/gravity-jump-speed-hold-time-and-estimated-height/' | relative_url }}#drop-through-a-platform">5.4 · Drop through a platform</a> for the player input.
 
-<p class="illustration" id="fig-4.11-01" lang="zh-CN"><code class="figure-id">FIG-4.11-01</code> （建议配图：对照 Sprite 的 One-Way Top、Tile 的 From Source 和 Prefab 中平台上表面轮廓。）</p>
+<div id="fig-4.11-01"></div>

@@ -14,7 +14,7 @@ Think of a <strong class="w2d">TileSet</strong> as the list of tiles, a <strong 
 
 Create a TileSet and add one piece of artwork. Add that tile to a palette. In a <strong class="w2d">Prefab</strong>, create a Tile Layer, choose the intended grid and paint a short row with the palette entry. Start with one tile so that spacing problems are easy to see.
 
-<p class="illustration" id="fig-4.1-01" lang="zh-CN"><code class="figure-id">FIG-4.1-01</code> （建议配图：同一张组合图显示 TileSet 中的地块、Palette 笔刷和 Tile Layer 中画出的一行。）</p>
+<div id="fig-4.1-01"></div>
 
 <h2 id="edit-tiles-in-the-atlas-or-gallery">Edit tiles in the atlas or gallery</h2>
 
@@ -22,7 +22,7 @@ Open the <strong class="w2d">TileSet</strong> and select a tile to see its <stro
 
 In Tile Gallery, drag a selection box or use Ctrl to build a selection. Edit a shared field, such as a placement offset, and inspect two of the selected tiles. Tile Gallery starts off when the asset opens again.
 
-<p class="illustration" id="fig-4.2-01" lang="zh-CN"><code class="figure-id">FIG-4.2-01</code> （建议配图：同一 TileSet 分别选中单个 Tile、框选多个 Tile 和点击背景，保留右侧 Details。）</p>
+<div id="fig-4.2-01"></div>
 
 <h2 id="choose-a-tile-source">Choose a tile source</h2>
 

@@ -22,7 +22,7 @@ Enable World2D and World2DSpine. Keep the exported skeleton JSON or binary .skel
 
 The adapter must match the Spine export series. Call <strong class="w2d">Get Available Runtimes</strong> in the installed build to see which adapters it provides. Exports from different series can coexist when their adapters are available.
 
-<p class="illustration" id="fig-8.3.1-01" lang="zh-CN"><code class="figure-id">FIG-8.3.1-01</code> （建议配图：骨架资产的导入结果，标出导出版本、Atlas 页纹理和动画下拉列表。）</p>
+<div id="fig-8.3.1-01"></div>
 
 <h2 id="preview-a-skin-and-initial-clip">Preview a skin and initial clip</h2>
 

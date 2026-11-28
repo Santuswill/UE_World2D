@@ -20,4 +20,4 @@ Open the room in the Prefab Editor, choose <strong class="w2d">Prefab Settings</
 
 Use a neutral-colored receiver at a doorway. Start with a narrow transition to locate the boundary, then widen it until the hallway blends into the room over the intended distance.
 
-<p class="illustration" id="fig-9.3-01" lang="zh-CN"><code class="figure-id">FIG-9.3-01</code> （建议配图：显示两个照明区域交叠的边界，标出 Priority 和 Blend Distance。）</p>
+<div id="fig-9.3-01"></div>

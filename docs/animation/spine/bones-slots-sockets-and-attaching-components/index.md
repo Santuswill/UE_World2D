@@ -14,7 +14,7 @@ A bone supplies a transform. A slot determines where an attachment is drawn. A s
 
 In the <strong class="ue">Actor</strong> <strong class="ue">Blueprint</strong>, put the child under the Spine component and use its native Parent Socket picker. Choose the entry by socket name. Compile, play a firing clip and confirm the child follows. If the picker is empty, verify that the component resolves a skeleton in its active animation mode.
 
-<p class="illustration" id="fig-8.3.8-01" lang="zh-CN"><code class="figure-id">FIG-8.3.8-01</code> （建议配图：骨架中 Muzzle 的父级和偏移，以及子组件 Details 的 Parent Socket 下拉项。）</p>
+<div id="fig-8.3.8-01"></div>
 
 <h2 id="switch-attachments-and-hide-slots">Switch attachments and hide slots</h2>
 

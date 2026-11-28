@@ -27,7 +27,7 @@ In the Content Browser, create a <strong class="w2d">World2D Sequence</strong>. 
 
 Scrub the first, middle and last playback frames. Each crop should show one complete pose with a consistent baseline.
 
-<p class="illustration" id="fig-8.2.1-01" lang="zh-CN"><code class="figure-id">FIG-8.2.1-01</code> （建议配图：Sequence 编辑器显示一张规则图集、行列数和当前选中的帧。）</p>
+<div id="fig-8.2.1-01"></div>
 
 <h2 id="set-frame-order-and-timing">Set frame order and timing</h2>
 
@@ -41,7 +41,7 @@ Open the Sequence timeline and go to the frame where something changes. Add a se
 
 For a footstep, put a notify on the contact frame and listen for On Sequence Notify. Scrub the hand socket separately to check a held item. Keep the selected playback order in mind if you later remove or reorder source frames.
 
-<p class="illustration" id="fig-8.2.3-01" lang="zh-CN"><code class="figure-id">FIG-8.2.3-01</code> （建议配图：在 Sequence 时间轴标出脚步通知和手部 socket 的关键帧。）</p>
+<div id="fig-8.2.3-01"></div>
 
 <h2 id="play-a-sequence-or-directional-animation">Play a sequence or directional animation</h2>
 

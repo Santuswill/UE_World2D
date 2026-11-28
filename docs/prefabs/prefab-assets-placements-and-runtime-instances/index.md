@@ -26,4 +26,4 @@ In the <strong class="ue">Content Browser</strong>, right-click an empty spot an
 
 Each call creates another room. If two copies overlap, check whether the level already contains a placement or another Blueprint calls the spawn node at the same origin. If a child Actor needs a value in its Construction Script, use [Spawn Prefab With Parameters]({{ '/prefabs/public-parameters-and-per-instance-overrides/' | relative_url }}).
 
-<p class="illustration" id="fig-3.7-01" lang="zh-CN"><code class="figure-id">FIG-3.7-01</code> （建议配图：展示控制器 BeginPlay 到 Spawn World 2D Prefab 和保存返回实例的接线。）</p>
+<div id="fig-3.7-01"></div>

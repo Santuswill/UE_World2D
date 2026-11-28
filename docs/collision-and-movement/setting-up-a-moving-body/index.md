@@ -14,7 +14,7 @@ Make <strong class="w2d">World2D Collision</strong> the root of a <strong class=
 
 Start with a slow test. Feed Add Movement Input 2D a unit direction while the movement key is held. Enable the collision overlay and approach a straight wall. The shape should stop at the wall and the picture should stay aligned with it.
 
-<p class="illustration" id="fig-5.1-01" lang="zh-CN"><code class="figure-id">FIG-5.1-01</code> （建议配图：显示移动 Pawn 的组件树、碰撞根、视觉子组件及平面设置。）</p>
+<div id="fig-5.1-01"></div>
 
 <h2 id="choose-a-collision-response">Choose a collision response</h2>
 

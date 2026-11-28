@@ -16,7 +16,7 @@ Use layer sorting to decide which whole object draws in front. Use local occlusi
 
 For a top-down XY scene, try a sort axis of `(0, -1, 0)` and place each character’s pivot at its feet. Move one character past the other along Y. Their order should switch as their feet cross.
 
-<p class="illustration" id="fig-2.4-01" lang="zh-CN"><code class="figure-id">FIG-2.4-01</code> （建议配图：展开同一 Layer Group，显示两个 Layer 的顺序以及 World 层的排序轴。）</p>
+<div id="fig-2.4-01"></div>
 
 ## Local occlusion
 
@@ -27,4 +27,4 @@ For a top-down XY scene, try a sort axis of `(0, -1, 0)` and place each characte
 
 For ordinary foreground artwork that should contribute to the silhouette effect, enable <strong class="w2d">Occludes World2D</strong> on that foreground component. Disable it on decorative attachments that should never cover other parts of the character.
 
-<p class="illustration" id="fig-2.7-01" lang="zh-CN"><code class="figure-id">FIG-2.7-01</code> （建议配图：在一张房屋图片上显示屋顶遮挡掩膜和角色走到屋顶后方的效果。）</p>
+<div id="fig-2.7-01"></div>

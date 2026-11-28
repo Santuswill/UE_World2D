@@ -23,7 +23,6 @@ If sight drops while hearing remains active, the per-sense change can occur with
 
 <figure class="guide-figure">
   <a href="{{ '/assets/images/concepts/sense-events.png' | relative_url }}"><img src="{{ '/assets/images/concepts/sense-events.png' | relative_url }}" alt="Sight and hearing overlap in time. Overall detection begins with the first sense and ends only after both senses lose the target." width="620" height="218" loading="lazy"></a>
-  <figcaption>Losing sight does not end overall detection while hearing still contributes.</figcaption>
 </figure>
 
 <h2 id="remember-a-lost-target">Remember a lost target</h2>

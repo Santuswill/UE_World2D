@@ -18,4 +18,4 @@ Open `Content/Levels/Spine/L_Spine` and its layout, `PF_Spine`.
 | Weapon and projectile | `BP_Spine_Player`, `BP_Spine_GunBullet` | Follow the weapon attachment and the swept hit while firing on the move. |
 | Patrol, detection and pursuit | `BP_Spine_Dragon`, `BP_Spine_Dragon_Fly` | Compare how ground and flying enemies reach the player. Try the extraction arrow before and after clearing them. |
 
-<p class="illustration" id="fig-13.5-01" lang="zh-CN"><code class="figure-id">FIG-13.5-01</code> （建议配图：截取角色边移动边瞄准的画面，保留武器朝向和敌人的视野扇形。）</p>
+<div id="fig-13.5-01"></div>

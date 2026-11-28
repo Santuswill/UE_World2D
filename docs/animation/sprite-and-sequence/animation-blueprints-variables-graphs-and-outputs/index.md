@@ -14,7 +14,7 @@ Create a World2D <strong class="w2d">Animation Blueprint</strong> and open its a
 
 Add a numeric speed or Boolean movement variable and use it to choose idle or walk. Update the value from the owning <strong class="ue">Actor</strong>’s actual movement. When a variable type changes, compile and follow the diagnostic to the affected pin or connection. Replace an incompatible input with one of the required type.
 
-<p class="illustration" id="fig-8.2.5-01" lang="zh-CN"><code class="figure-id">FIG-8.2.5-01</code> （建议配图：显示最小的 Play → Output 动画图和组件 Details 中使用该 Animation Class 的位置。）</p>
+<div id="fig-8.2.5-01"></div>
 
 <h2 id="choose-states-and-transitions">Choose states and transitions</h2>
 
@@ -28,7 +28,7 @@ Place an <strong class="w2d">Action Slot</strong> on the graph path between the 
 
 For example, let a hurt reaction interrupt an attack by giving it higher priority. A lower-priority request cannot interrupt the current action. Bind On Action Ended when gameplay cares about completion or interruption. When the slot clears, the base graph supplies the picture again.
 
-<p class="illustration" id="fig-8.2.7-01" lang="zh-CN"><code class="figure-id">FIG-8.2.7-01</code> （建议配图：左侧显示基础播放经过 Action Slot 接 Output，右侧显示调用节点上的 Slot 和 Priority。）</p>
+<div id="fig-8.2.7-01"></div>
 
 <h2 id="override-a-shared-animation-graph">Override a shared animation graph</h2>
 

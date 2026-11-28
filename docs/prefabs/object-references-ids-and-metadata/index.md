@@ -33,4 +33,4 @@ For example, put a different description in each clickable image region’s <str
 
 From the instance reference, bind to <strong class="w2d">On Area Entered</strong>. Use the event’s <strong class="w2d">Area</strong> reference to identify the source, or read its metadata to handle several exits with one function. If the handler never fires, check [area detection on the entering body]({{ '/interaction-and-picking/shaped-areas-geometry-anchors-bounds-and-infinite-rectangles/' | relative_url }}#detect-entry-stay-and-exit).
 
-<p class="illustration" id="fig-3.10-01" lang="zh-CN"><code class="figure-id">FIG-3.10-01</code> （建议配图：展示一个具体区域的事件和实例级监听事件，标出事件提供的源对象。）</p>
+<div id="fig-3.10-01"></div>

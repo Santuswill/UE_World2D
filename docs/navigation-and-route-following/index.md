@@ -5,13 +5,13 @@ order: 0
 permalink: /navigation-and-route-following/
 ---
 
-Draw a Walkable area over Floor in <code class="name">PF_FirstScene</code>. Place a guard Actor on one side, draw a Route with three points and assign it to the guard. Send the guard along the route before adding obstacles or asking it to chase a target.
+World2D navigation moves an agent toward a destination, along a Route or inside an Area. Its collision footprint and floor support determine which destinations it can reach.
 
-- <a href="{{ '/navigation-and-route-following/navigation-areas-walkable-blocked-and-undefined-space/' | relative_url }}">10.1 · Navigation Areas: Walkable, Blocked &amp; Undefined Space</a>
-- <a href="{{ '/navigation-and-route-following/authoring-points-routes-and-patrol-paths/' | relative_url }}">10.2 · Authoring Points, Routes &amp; Patrol Paths</a>
-- <a href="{{ '/navigation-and-route-following/moving-to-a-target/' | relative_url }}">10.3 · Moving to a Target</a>
-- <a href="{{ '/navigation-and-route-following/following-a-route-once-loop-and-ping-pong/' | relative_url }}">10.4 · Following a Route: Once, Loop &amp; Ping-Pong</a>
-- <a href="{{ '/navigation-and-route-following/route-entry-specified-index-nearest-point-and-nearest-position/' | relative_url }}">10.5 · Route Entry: Specified Index, Nearest Point &amp; Nearest Position</a>
-- <a href="{{ '/navigation-and-route-following/roaming-inside-a-shaped-or-painted-area/' | relative_url }}">10.6 · Roaming Inside a Shaped or Painted Area</a>
-- <a href="{{ '/navigation-and-route-following/ground-support-reachability-and-target-adjustment/' | relative_url }}">10.7 · Ground Support, Reachability &amp; Target Adjustment</a>
-- <a href="{{ '/navigation-and-route-following/request-events-cancellation-and-failure-diagnosis/' | relative_url }}">10.8 · Request Events, Cancellation &amp; Failure Diagnosis</a>
+## Feature index
+
+| Section | Jump to a task |
+| --- | --- |
+| [10.1 · Walkable Space & Ground Support]({{ '/navigation-and-route-following/navigation-areas-walkable-blocked-and-undefined-space/' | relative_url }}) | [Define walkable and blocked space]({{ '/navigation-and-route-following/navigation-areas-walkable-blocked-and-undefined-space/' | relative_url }}#define-walkable-and-blocked-space) · [Check support and adjust a goal]({{ '/navigation-and-route-following/navigation-areas-walkable-blocked-and-undefined-space/' | relative_url }}#check-support-and-adjust-a-goal) |
+| [10.2 · Destinations, Routes & Patrols]({{ '/navigation-and-route-following/authoring-points-routes-and-patrol-paths/' | relative_url }}) | [Author points and bind a route]({{ '/navigation-and-route-following/authoring-points-routes-and-patrol-paths/' | relative_url }}#author-points-and-bind-a-route) · [Move to a location or Actor]({{ '/navigation-and-route-following/authoring-points-routes-and-patrol-paths/' | relative_url }}#move-to-a-location-or-actor) · [Choose route traversal]({{ '/navigation-and-route-following/authoring-points-routes-and-patrol-paths/' | relative_url }}#choose-route-traversal) · [Choose where to join a route]({{ '/navigation-and-route-following/authoring-points-routes-and-patrol-paths/' | relative_url }}#choose-where-to-join-a-route) |
+| [10.3 · Area Roaming]({{ '/navigation-and-route-following/roaming-inside-a-shaped-or-painted-area/' | relative_url }}) | [Roam inside an area]({{ '/navigation-and-route-following/roaming-inside-a-shaped-or-painted-area/' | relative_url }}#roam-inside-an-area) |
+| [10.4 · Move Results & Cancellation]({{ '/navigation-and-route-following/request-events-cancellation-and-failure-diagnosis/' | relative_url }}) | [Handle cancellation and failure]({{ '/navigation-and-route-following/request-events-cancellation-and-failure-diagnosis/' | relative_url }}#handle-cancellation-and-failure) |

@@ -24,4 +24,4 @@ For a horizontal mountain strip, enable <strong class="w2d">Repeat X</strong>, c
   <figcaption>Increasing the clip width reveals more copies at the same scale.</figcaption>
 </figure>
 
-For several strips moving at different speeds with the camera, see [4.4 · Building a Multi-Layer Parallax Background]({{ '/rendering-and-visuals/building-a-multi-layer-parallax-background/' | relative_url }}).
+For several strips moving at different speeds with the camera, see [4.3 · Parallax Backgrounds]({{ '/rendering-and-visuals/building-a-multi-layer-parallax-background/' | relative_url }}).

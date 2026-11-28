@@ -1,11 +1,37 @@
 ---
-title: "Selection Regions & Hit Testing"
+title: "Image Picking, Clicks & Highlights"
 chapter: 7
 order: 2
 section: "7.2"
 permalink: /interaction-and-picking/selection-regions-and-hit-testing/
 ---
 
+Edit the hit target on the artwork or its parent Image, then bind the interaction on the running Prefab instance.
+
+<h2 id="inspect-the-pickable-outline">Inspect the pickable outline</h2>
+
 In a Sprite or Sequence, inspect the selection region used for pointer hit testing. A rectangle works well for a large button-like target. A closer outline helps when adjacent pictures overlap or transparent corners should let clicks through.
 
-Enable <strong class="w2d">Selection Regions</strong> in the <strong class="w2d">Prefab</strong> and move the pointer just inside and outside the outline. Compare it with <strong class="w2d">Draw Bounds</strong>. A transparent area inside the draw rectangle may still be pickable if your chosen selection shape covers it.
+Enable <strong class="w2d">Selection Region</strong> in the <strong class="w2d">Prefab</strong> and move the pointer just inside and outside the outline. Compare it with <strong class="w2d">Draw Bounds</strong>. A transparent area inside the draw rectangle may still be pickable if your chosen selection shape covers it.
+
+<h2 id="paint-a-clickable-image-region">Paint a clickable image region</h2>
+
+Select the parent Image in the <strong class="w2d">Prefab</strong>. Add an <strong class="w2d">Image Region</strong> under it and paint the part of the picture that should respond, such as the drawer handle. Give the region a recognizable interaction name. Paint enough area to click comfortably at the smallest expected view size.
+
+Keep one region per independently clickable item. For a stack of tapes where each tape has its own description, paint separate regions and test the gaps. The region is tied to the image, so moving the parent keeps the hit area aligned.
+
+<p class="illustration" id="fig-10.3-01" lang="zh-CN"><code class="figure-id">FIG-10.3-01</code> （建议配图：选中 Image 下的一个 Image Region，只显示该物件的绘制掩膜和 Interaction Name。）</p>
+
+<h2 id="handle-hover-and-click-events">Handle hover and click events</h2>
+
+On the <strong class="w2d">Prefab</strong> instance, bind On <strong class="w2d">Image Region</strong> Mouse Enter, On Image Region Mouse Leave and On Image Region Clicked as needed. A click requires pressing and releasing the same button on the same active region. Pressing inside and releasing outside should cancel it.
+
+Enable Highlight On Hover on the intended region and give the highlight a visible style. Enter and leave across an uncovered edge first. If events arrive but the artwork looks unchanged, check the runtime highlight permission and style rather than enlarging the hit area.
+
+<h2 id="trace-a-missed-click-or-highlight">Trace a missed click or highlight</h2>
+
+If clicks fail, temporarily log enter, leave and click separately. No enter usually points to geometry, disabled interaction, draw order or a hit-testable UI element above the scene. Enter followed by leave before release can explain a missing click.
+
+Inspect the topmost widget under the pointer. A decorative HUD panel can let pointer events through while its actual buttons still receive clicks. If a correctly clicked region has no highlight, inspect Highlight On Hover, the highlight style and any per-instance override.
+
+<p class="illustration" id="fig-10.10-01" lang="zh-CN"><code class="figure-id">FIG-10.10-01</code> （建议配图：对照区域轮廓、Highlight On Hover 和遮住场景的 HUD 面板 Hit Test 设置。）</p>

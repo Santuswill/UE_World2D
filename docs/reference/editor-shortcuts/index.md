@@ -1,10 +1,14 @@
 ---
 title: "Editor Shortcuts"
 chapter: 14
-order: 5
-section: "14.5"
+order: 3
+section: "14.3"
 permalink: /reference/editor-shortcuts/
 ---
+
+These controls apply inside the Prefab Editor viewport.
+
+<h2 id="look-up-an-editing-shortcut">Look up an editing shortcut</h2>
 
 Give the <strong class="w2d">Prefab</strong> viewport keyboard focus before testing a shortcut. If a numeric field is active, click back into the viewport first.
 

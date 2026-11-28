@@ -30,7 +30,7 @@ The **Prefab Editor** is where you build a scene. Place artwork, Actors, and int
 
 [Platformer](https://santuswill.github.io/UE_World2D/example-project/platformer-tile-collision-gravity-flight-and-checkpoints/) · [Roguelike](https://santuswill.github.io/UE_World2D/example-project/roguelike-waves-pickups-upgrades-and-minimap/) · [Detective Story](https://santuswill.github.io/UE_World2D/example-project/detective-story-image-regions-evidence-data-and-cursor-lighting/) · [Spine](https://santuswill.github.io/UE_World2D/example-project/spine-demo-locomotion-layered-aiming-weapons-and-enemy-senses/)
 
-Find a Blueprint call in the [node index](https://santuswill.github.io/UE_World2D/reference/blueprint-node-index/) or a notification in the [event index](https://santuswill.github.io/UE_World2D/reference/blueprint-event-index/). For skeletal animation, check [Spine exports and runtime availability](https://santuswill.github.io/UE_World2D/animation/spine/extension-setup-supported-versions-and-asset-import/).
+Find a Blueprint call in the [node index](https://santuswill.github.io/UE_World2D/reference/blueprint-node-index/) or a notification in the [event index](https://santuswill.github.io/UE_World2D/reference/blueprint-node-index/#find-a-blueprint-event). For skeletal animation, check [Spine exports and runtime availability](https://santuswill.github.io/UE_World2D/animation/spine/#import-a-matching-skeleton-and-atlas).
 
 ## Installation and Project Setup
 

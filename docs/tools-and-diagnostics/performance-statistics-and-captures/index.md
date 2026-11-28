@@ -1,10 +1,14 @@
 ---
 title: "Performance Statistics & Captures"
 chapter: 12
-order: 3
-section: "12.3"
+order: 2
+section: "12.2"
 permalink: /tools-and-diagnostics/performance-statistics-and-captures/
 ---
+
+Measure a repeatable camera move or gameplay event with the runtime counters and a timed capture.
+
+<h2 id="record-a-performance-capture">Record a performance capture</h2>
 
 In Play, enter <code>w2d.Performance.Show.Stats 1</code>. Stand still to get a baseline, then repeat the camera move or enemy wave that causes the slowdown. Compare the same route at the same window size.
 

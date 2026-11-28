@@ -5,13 +5,13 @@ order: 0
 permalink: /ai-perception/
 ---
 
-Keep the patrolling guard from Navigation in <code class="name">PF_FirstScene</code>. Give the guard a listener and the player a stimulus. First approach the guard on open ground, then repeat with Wall between them. Use the same route when you add hearing so you can tell which sense caused a detection.
+A listener detects Actors that expose a matching stimulus. Configure sight and hearing separately, then use target-level events to drive chase, search and patrol.
 
-- <a href="{{ '/ai-perception/setting-up-a-listener-and-a-stimulus/' | relative_url }}">11.1 · Setting Up a Listener and a Stimulus</a>
-- <a href="{{ '/ai-perception/sight-range-field-of-view-facing-and-occlusion/' | relative_url }}">11.2 · Sight: Range, Field of View, Facing &amp; Occlusion</a>
-- <a href="{{ '/ai-perception/hearing-emitting-and-receiving-noise/' | relative_url }}">11.3 · Hearing: Emitting and Receiving Noise</a>
-- <a href="{{ '/ai-perception/configuring-senses-and-filtering-targets/' | relative_url }}">11.4 · Configuring Senses &amp; Filtering Targets</a>
-- <a href="{{ '/ai-perception/detection-loss-memory-and-last-known-position/' | relative_url }}">11.5 · Detection, Loss, Memory &amp; Last Known Position</a>
-- <a href="{{ '/ai-perception/blueprint-events-per-sense-changes-and-overall-target-state/' | relative_url }}">11.6 · Blueprint Events: Per-Sense Changes &amp; Overall Target State</a>
-- <a href="{{ '/ai-perception/building-patrol-chase-search-and-return-behavior/' | relative_url }}">11.7 · Building Patrol, Chase, Search &amp; Return Behavior</a>
-- <a href="{{ '/ai-perception/visualizing-senses-and-diagnosing-missed-detections/' | relative_url }}">11.8 · Visualizing Senses &amp; Diagnosing Missed Detections</a>
+## Feature index
+
+| Section | Jump to a task |
+| --- | --- |
+| [11.1 · Listeners, Stimuli & Filters]({{ '/ai-perception/setting-up-a-listener-and-a-stimulus/' | relative_url }}) | [Register a listener and target]({{ '/ai-perception/setting-up-a-listener-and-a-stimulus/' | relative_url }}#register-a-listener-and-target) · [Filter targets and update senses]({{ '/ai-perception/setting-up-a-listener-and-a-stimulus/' | relative_url }}#filter-targets-and-update-senses) |
+| [11.2 · Sight & Hearing]({{ '/ai-perception/sight-range-field-of-view-facing-and-occlusion/' | relative_url }}) | [Tune the sight cone and occlusion]({{ '/ai-perception/sight-range-field-of-view-facing-and-occlusion/' | relative_url }}#tune-the-sight-cone-and-occlusion) · [Emit and locate noise]({{ '/ai-perception/sight-range-field-of-view-facing-and-occlusion/' | relative_url }}#emit-and-locate-noise) |
+| [11.3 · Detection Events, Memory & Behavior]({{ '/ai-perception/blueprint-events-per-sense-changes-and-overall-target-state/' | relative_url }}) | [Choose a Blueprint event]({{ '/ai-perception/blueprint-events-per-sense-changes-and-overall-target-state/' | relative_url }}#choose-a-blueprint-event) · [Remember a lost target]({{ '/ai-perception/blueprint-events-per-sense-changes-and-overall-target-state/' | relative_url }}#remember-a-lost-target) · [Switch between patrol, chase and search]({{ '/ai-perception/blueprint-events-per-sense-changes-and-overall-target-state/' | relative_url }}#switch-between-patrol-chase-and-search) |
+| [11.4 · Perception Diagnostics]({{ '/ai-perception/visualizing-senses-and-diagnosing-missed-detections/' | relative_url }}) | [Diagnose a missed detection]({{ '/ai-perception/visualizing-senses-and-diagnosing-missed-detections/' | relative_url }}#diagnose-a-missed-detection) |

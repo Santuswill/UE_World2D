@@ -5,13 +5,14 @@ order: 0
 permalink: /tools-and-diagnostics/
 ---
 
-Use <code class="name">PF_FirstScene</code> as a known starting point. Check the visible wall in the editor, run the same scene with the collision overlay, and compare the two before using the tools on a larger Prefab.
+Use the Prefab viewport to inspect authored geometry, the Play console to inspect live objects, and validation tools to locate asset and graph errors.
 
-- <a href="{{ '/tools-and-diagnostics/visual-debugging-draw-bounds-selection-regions-and-collision-shapes/' | relative_url }}">12.1 · Visual Debugging: Draw Bounds, Selection Regions &amp; Collision Shapes</a>
-- <a href="{{ '/tools-and-diagnostics/runtime-console-commands-by-system/' | relative_url }}">12.2 · Runtime Console Commands by System</a>
-- <a href="{{ '/tools-and-diagnostics/performance-statistics-and-captures/' | relative_url }}">12.3 · Performance Statistics &amp; Captures</a>
-- <a href="{{ '/tools-and-diagnostics/asset-validation-blueprint-errors-and-graph-navigation/' | relative_url }}">12.4 · Asset Validation, Blueprint Errors &amp; Graph Navigation</a>
-- <a href="{{ '/tools-and-diagnostics/content-browser-tools-and-batch-rename/' | relative_url }}">12.5 · Content Browser Tools &amp; Batch Rename</a>
-- <a href="{{ '/tools-and-diagnostics/unreal-mcp-setup-and-tool-discovery/' | relative_url }}">12.6 · Unreal MCP: Setup &amp; Tool Discovery</a>
-- <a href="{{ '/tools-and-diagnostics/unreal-mcp-inspect-edit-validate-and-save-a-prefab/' | relative_url }}">12.7 · Unreal MCP: Inspect, Edit, Validate &amp; Save a Prefab</a>
-- <a href="{{ '/tools-and-diagnostics/troubleshooting-by-symptom/' | relative_url }}">12.8 · Troubleshooting by Symptom</a>
+## Feature index
+
+| Section | Jump to a task |
+| --- | --- |
+| [12.1 · Viewport Overlays & Runtime Commands]({{ '/tools-and-diagnostics/visual-debugging-draw-bounds-selection-regions-and-collision-shapes/' | relative_url }}) | [Inspect draw, picking and collision bounds]({{ '/tools-and-diagnostics/visual-debugging-draw-bounds-selection-regions-and-collision-shapes/' | relative_url }}#inspect-draw-picking-and-collision-bounds) · [Look up a console command]({{ '/tools-and-diagnostics/visual-debugging-draw-bounds-selection-regions-and-collision-shapes/' | relative_url }}#look-up-a-console-command) |
+| [12.2 · Performance Statistics & Captures]({{ '/tools-and-diagnostics/performance-statistics-and-captures/' | relative_url }}) | [Record a performance capture]({{ '/tools-and-diagnostics/performance-statistics-and-captures/' | relative_url }}#record-a-performance-capture) |
+| [12.3 · Asset Validation & Batch Editing]({{ '/tools-and-diagnostics/asset-validation-blueprint-errors-and-graph-navigation/' | relative_url }}) | [Locate a validation or compile error]({{ '/tools-and-diagnostics/asset-validation-blueprint-errors-and-graph-navigation/' | relative_url }}#locate-a-validation-or-compile-error) · [Rename or edit assets in bulk]({{ '/tools-and-diagnostics/asset-validation-blueprint-errors-and-graph-navigation/' | relative_url }}#rename-or-edit-assets-in-bulk) |
+| [12.4 · Unreal MCP & Prefab Editing]({{ '/tools-and-diagnostics/unreal-mcp-setup-and-tool-discovery/' | relative_url }}) | [Connect and discover tools]({{ '/tools-and-diagnostics/unreal-mcp-setup-and-tool-discovery/' | relative_url }}#connect-and-discover-tools) · [Inspect, edit and save a Prefab]({{ '/tools-and-diagnostics/unreal-mcp-setup-and-tool-discovery/' | relative_url }}#inspect-edit-and-save-a-prefab) |
+| [12.5 · Troubleshooting by Symptom]({{ '/tools-and-diagnostics/troubleshooting-by-symptom/' | relative_url }}) | [Look up a symptom]({{ '/tools-and-diagnostics/troubleshooting-by-symptom/' | relative_url }}#look-up-a-symptom) |

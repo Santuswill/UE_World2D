@@ -1,19 +1,7 @@
 ---
-title: "Prefab Object Type Index"
-chapter: 14
-order: 4
-section: "14.4"
+layout: moved-topic
+title: "Choose a Prefab object type"
 permalink: /reference/prefab-object-type-index/
+destination: /reference/asset-and-component-index/
+topic_anchor: choose-a-prefab-object-type
 ---
-
-| Object in the <strong class="w2d">Prefab</strong> | Use it for | Guide |
-| --- | --- | --- |
-| Group · <strong class="ue">Actor</strong> · Prefab | Organize children, place gameplay logic or reuse a layout | <a href="{{ '/prefabs/choosing-a-prefab-object-type/' | relative_url }}">2.3 · Prefab Object Types &amp; Hierarchy</a> · <a href="{{ '/prefabs/public-parameters-and-per-instance-overrides/' | relative_url }}#place-a-child-layout">2.4 · Parameter Overrides &amp; Nested Prefabs</a> |
-| Image · Sprite · Sequence | A single picture, authored artwork or frame animation | <a href="{{ '/rendering-and-visuals/the-world2d-component-and-its-visual-sources/' | relative_url }}#crop-a-sprite-from-a-texture-atlas">3.1 · Crop a Sprite from a texture atlas</a> · <a href="{{ '/animation/sprite-and-sequence/creating-a-sequence-from-an-atlas-or-texture-array/' | relative_url }}">8.2.1 · Creating a Sequence from an Atlas or Texture Array</a> |
-| Tiled Texture · <strong class="w2d">Tile Layer</strong> | A repeating pattern or individually painted cells | <a href="{{ '/rendering-and-visuals/tiled-textures-repetition-clipping-and-unlimited-axes/' | relative_url }}#repeat-and-clip-a-texture">3.4 · Tiled Textures &amp; Clipping</a> · <a href="{{ '/tiles-and-terrain/editing-tile-layers-in-a-prefab/' | relative_url }}">6.7 · Editing Tile Layers in a Prefab</a> |
-| <strong class="w2d">Image Region</strong> · Image Occlusion Region | A clickable part of a picture or a part that can cover other artwork | <a href="{{ '/interaction-and-picking/creating-and-painting-an-image-region/' | relative_url }}">7.3 · Creating and Painting an Image Region</a> · <a href="{{ '/rendering-and-visuals/layers-sorting-and-draw-order/' | relative_url }}#local-occlusion">3.3 · Local occlusion</a> |
-| Point · Route | One destination or an ordered path | <a href="{{ '/navigation-and-route-following/authoring-points-routes-and-patrol-paths/' | relative_url }}">10.2 · Authoring Points, Routes &amp; Patrol Paths</a> |
-| <strong class="w2d">Shaped Area</strong> · <strong class="w2d">Painted Area</strong> | Queryable geometry, triggers and navigation coverage | <a href="{{ '/interaction-and-picking/shaped-areas-geometry-anchors-bounds-and-infinite-rectangles/' | relative_url }}">7.5 · Shaped Areas: Geometry, Anchors, Bounds &amp; Infinite Rectangles</a> · <a href="{{ '/interaction-and-picking/painted-areas-cells-masks-and-irregular-boundaries/' | relative_url }}">7.6 · Painted Areas: Cells, Masks &amp; Irregular Boundaries</a> |
-| Light | A local light placed in the scene | <a href="{{ '/lighting/local-lights-color-intensity-radius-and-falloff/' | relative_url }}">9.2 · Local Lights: Color, Intensity, Radius &amp; Falloff</a> |
-| Generator | Generated placements driven by its settings | <a href="{{ '/prefabs/choosing-a-prefab-object-type/' | relative_url }}#new-object-menu">2.3 · New Object menu</a> |
-| Spine object | A skeletal visual supplied by World2DSpine | <a href="{{ '/animation/spine/first-playback-in-a-prefab-and-in-game/' | relative_url }}">8.3.2 · First Playback in a Prefab and in Game</a> |

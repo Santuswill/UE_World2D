@@ -1,11 +1,7 @@
 ---
-title: "Sliding, Small Steps, Slopes & Ground Contact"
-chapter: 5
-order: 6
-section: "5.6"
+layout: moved-topic
+title: "Slide along walls and climb small steps"
 permalink: /collision-and-movement/sliding-small-steps-slopes-and-ground-contact/
+destination: /collision-and-movement/floating-and-grounded-movement/
+topic_anchor: slide-along-walls-and-climb-small-steps
 ---
-
-Choose Slide for the control collision response if the player should keep moving along a wall. Walk diagonally into a straight wall. The blocked component of the motion should stop while the movement along the wall continues.
-
-For a grounded body, set Max Step Height for small ledges, Max Floor Angle for walkable inclines and Floor Probe Distance for nearby support. Place a low lip beside a deliberately high step. Tune against both so the runner can cross the lip without climbing a wall.

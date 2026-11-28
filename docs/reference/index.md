@@ -5,11 +5,13 @@ order: 0
 permalink: /reference/
 ---
 
-Look up a node, event, object or shortcut. The links take you to the guide that explains how to use it.
+Look up a Blueprint call, event, asset, object type, editor shortcut or term. Each entry identifies the owning system or links to its usage guide.
 
-- <a href="{{ '/reference/blueprint-node-index/' | relative_url }}">14.1 · Blueprint Node Index</a>
-- <a href="{{ '/reference/blueprint-event-index/' | relative_url }}">14.2 · Blueprint Event Index</a>
-- <a href="{{ '/reference/asset-and-component-index/' | relative_url }}">14.3 · Asset &amp; Component Index</a>
-- <a href="{{ '/reference/prefab-object-type-index/' | relative_url }}">14.4 · Prefab Object Type Index</a>
-- <a href="{{ '/reference/editor-shortcuts/' | relative_url }}">14.5 · Editor Shortcuts</a>
-- <a href="{{ '/reference/glossary/' | relative_url }}">14.6 · Glossary</a>
+## Feature index
+
+| Section | Jump to a task |
+| --- | --- |
+| [14.1 · Blueprint Nodes & Events]({{ '/reference/blueprint-node-index/' | relative_url }}) | [Find a Blueprint node]({{ '/reference/blueprint-node-index/' | relative_url }}#find-a-blueprint-node) · [Find a Blueprint event]({{ '/reference/blueprint-node-index/' | relative_url }}#find-a-blueprint-event) |
+| [14.2 · Assets, Components & Prefab Objects]({{ '/reference/asset-and-component-index/' | relative_url }}) | [Find an asset or component]({{ '/reference/asset-and-component-index/' | relative_url }}#find-an-asset-or-component) · [Choose a Prefab object type]({{ '/reference/asset-and-component-index/' | relative_url }}#choose-a-prefab-object-type) |
+| [14.3 · Editor Shortcuts]({{ '/reference/editor-shortcuts/' | relative_url }}) | [Look up an editing shortcut]({{ '/reference/editor-shortcuts/' | relative_url }}#look-up-an-editing-shortcut) |
+| [14.4 · Glossary]({{ '/reference/glossary/' | relative_url }}) | [Look up a term]({{ '/reference/glossary/' | relative_url }}#look-up-a-term) |

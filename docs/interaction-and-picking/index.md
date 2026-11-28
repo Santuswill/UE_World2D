@@ -5,15 +5,13 @@ order: 0
 permalink: /interaction-and-picking/
 ---
 
-Add a door Image to <code class="name">PF_FirstScene</code>. Paint an Image Region on its handle, then place a Shaped Area at its entrance. Click the handle and walk the Pawn through the doorway. These give you two ways to interact with the same door.
+World2D can respond to a pointer over artwork, a character entering a region, or a physical contact. Each has its own geometry, events and settings.
 
-- <a href="{{ '/interaction-and-picking/choosing-mouse-picking-area-events-or-collision-events/' | relative_url }}">7.1 · Choosing Mouse Picking, Area Events or Collision Events</a>
-- <a href="{{ '/interaction-and-picking/selection-regions-and-hit-testing/' | relative_url }}">7.2 · Selection Regions &amp; Hit Testing</a>
-- <a href="{{ '/interaction-and-picking/creating-and-painting-an-image-region/' | relative_url }}">7.3 · Creating and Painting an Image Region</a>
-- <a href="{{ '/interaction-and-picking/mouse-enter-leave-click-and-hover-highlight/' | relative_url }}">7.4 · Mouse Enter, Leave, Click &amp; Hover Highlight</a>
-- <a href="{{ '/interaction-and-picking/shaped-areas-geometry-anchors-bounds-and-infinite-rectangles/' | relative_url }}">7.5 · Shaped Areas: Geometry, Anchors, Bounds &amp; Infinite Rectangles</a>
-- <a href="{{ '/interaction-and-picking/painted-areas-cells-masks-and-irregular-boundaries/' | relative_url }}">7.6 · Painted Areas: Cells, Masks &amp; Irregular Boundaries</a>
-- <a href="{{ '/interaction-and-picking/area-enter-stay-and-leave-reference-point-or-collision-shape/' | relative_url }}">7.7 · Area Enter, Stay &amp; Leave: Reference Point or Collision Shape</a>
-- <a href="{{ '/interaction-and-picking/interaction-names-structured-data-and-instance-references/' | relative_url }}">7.8 · Interaction Names, Structured Data &amp; Instance References</a>
-- <a href="{{ '/interaction-and-picking/building-a-click-to-inspect-evidence-panel/' | relative_url }}">7.9 · Building a Click-to-Inspect Evidence Panel</a>
-- <a href="{{ '/interaction-and-picking/diagnosing-missed-clicks-ui-blocking-and-missing-highlights/' | relative_url }}">7.10 · Diagnosing Missed Clicks, UI Blocking &amp; Missing Highlights</a>
+## Feature index
+
+| Section | Jump to a task |
+| --- | --- |
+| [7.1 · Picking, Area Detection & Collision]({{ '/interaction-and-picking/choosing-mouse-picking-area-events-or-collision-events/' | relative_url }}) | [Choose an interaction event]({{ '/interaction-and-picking/choosing-mouse-picking-area-events-or-collision-events/' | relative_url }}#choose-an-interaction-event) |
+| [7.2 · Image Picking, Clicks & Highlights]({{ '/interaction-and-picking/selection-regions-and-hit-testing/' | relative_url }}) | [Inspect the pickable outline]({{ '/interaction-and-picking/selection-regions-and-hit-testing/' | relative_url }}#inspect-the-pickable-outline) · [Paint a clickable image region]({{ '/interaction-and-picking/selection-regions-and-hit-testing/' | relative_url }}#paint-a-clickable-image-region) · [Handle hover and click events]({{ '/interaction-and-picking/selection-regions-and-hit-testing/' | relative_url }}#handle-hover-and-click-events) · [Trace a missed click or highlight]({{ '/interaction-and-picking/selection-regions-and-hit-testing/' | relative_url }}#trace-a-missed-click-or-highlight) |
+| [7.3 · Shape Areas, Painted Areas & Triggers]({{ '/interaction-and-picking/shaped-areas-geometry-anchors-bounds-and-infinite-rectangles/' | relative_url }}) | [Define a geometric area]({{ '/interaction-and-picking/shaped-areas-geometry-anchors-bounds-and-infinite-rectangles/' | relative_url }}#define-a-geometric-area) · [Paint an irregular area]({{ '/interaction-and-picking/shaped-areas-geometry-anchors-bounds-and-infinite-rectangles/' | relative_url }}#paint-an-irregular-area) · [Detect entry, stay and exit]({{ '/interaction-and-picking/shaped-areas-geometry-anchors-bounds-and-infinite-rectangles/' | relative_url }}#detect-entry-stay-and-exit) |
+| [7.4 · Interaction Data & Inspection Panels]({{ '/interaction-and-picking/interaction-names-structured-data-and-instance-references/' | relative_url }}) | [Identify the source and read its data]({{ '/interaction-and-picking/interaction-names-structured-data-and-instance-references/' | relative_url }}#identify-the-source-and-read-its-data) · [Populate an evidence panel]({{ '/interaction-and-picking/interaction-names-structured-data-and-instance-references/' | relative_url }}#populate-an-evidence-panel) |

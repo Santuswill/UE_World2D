@@ -5,15 +5,13 @@ order: 0
 permalink: /collision-and-movement/
 ---
 
-Start in <code class="name">PF_FirstScene</code>. Walk the player into Wall, then diagonally along it with Collision Shapes visible. Use this top-down test for blocking, overlaps and sliding. For gravity, make a small side-view Prefab as described in the grounded movement lesson.
+World2D Collision defines the body that makes contact. World2D Movement uses that body for control, sliding and jumping. Start with the symptom or behavior you need.
 
-- <a href="{{ '/collision-and-movement/setting-up-a-moving-body/' | relative_url }}">5.1 · Setting Up a Moving Body</a>
-- <a href="{{ '/collision-and-movement/collision-shapes-profiles-channels-and-responses/' | relative_url }}">5.2 · Collision Shapes, Profiles, Channels &amp; Responses</a>
-- <a href="{{ '/collision-and-movement/collision-on-images-sprites-sequences-tiles-and-shaped-areas/' | relative_url }}">5.3 · Collision on Images, Sprites, Sequences, Tiles &amp; Shaped Areas</a>
-- <a href="{{ '/collision-and-movement/overlap-events-blocking-hits-and-swept-movement/' | relative_url }}">5.4 · Overlap Events, Blocking Hits &amp; Swept Movement</a>
-- <a href="{{ '/collision-and-movement/floating-and-grounded-movement/' | relative_url }}">5.5 · Floating &amp; Grounded Movement</a>
-- <a href="{{ '/collision-and-movement/sliding-small-steps-slopes-and-ground-contact/' | relative_url }}">5.6 · Sliding, Small Steps, Slopes &amp; Ground Contact</a>
-- <a href="{{ '/collision-and-movement/gravity-jump-speed-hold-time-and-estimated-height/' | relative_url }}">5.7 · Gravity, Jump Speed, Hold Time &amp; Estimated Height</a>
-- <a href="{{ '/collision-and-movement/landing-on-and-dropping-through-one-way-platforms/' | relative_url }}">5.8 · Landing on and Dropping Through One-Way Platforms</a>
-- <a href="{{ '/collision-and-movement/speed-movement-angle-and-horizontal-facing/' | relative_url }}">5.9 · Speed, Movement Angle &amp; Horizontal Facing</a>
-- <a href="{{ '/collision-and-movement/collision-recipes-a-pickup-a-trigger-and-a-fast-projectile/' | relative_url }}">5.10 · Collision Recipes: A Pickup, a Trigger &amp; a Fast Projectile</a>
+## Feature index
+
+| Section | Jump to a task |
+| --- | --- |
+| [5.1 · Moving Bodies & Collision Responses]({{ '/collision-and-movement/setting-up-a-moving-body/' | relative_url }}) | [Build a moving body]({{ '/collision-and-movement/setting-up-a-moving-body/' | relative_url }}#build-a-moving-body) · [Choose a collision response]({{ '/collision-and-movement/setting-up-a-moving-body/' | relative_url }}#choose-a-collision-response) · [Find the source of a collision shape]({{ '/collision-and-movement/setting-up-a-moving-body/' | relative_url }}#find-the-source-of-a-collision-shape) |
+| [5.2 · Contacts, Triggers & Sweeps]({{ '/collision-and-movement/overlap-events-blocking-hits-and-swept-movement/' | relative_url }}) | [Bind contact events]({{ '/collision-and-movement/overlap-events-blocking-hits-and-swept-movement/' | relative_url }}#bind-contact-events) · [Configure a pickup, trigger or projectile]({{ '/collision-and-movement/overlap-events-blocking-hits-and-swept-movement/' | relative_url }}#configure-a-pickup-trigger-or-projectile) |
+| [5.3 · Motion Modes, Sliding & Facing]({{ '/collision-and-movement/floating-and-grounded-movement/' | relative_url }}) | [Choose floating or grounded motion]({{ '/collision-and-movement/floating-and-grounded-movement/' | relative_url }}#choose-floating-or-grounded-motion) · [Slide along walls and climb small steps]({{ '/collision-and-movement/floating-and-grounded-movement/' | relative_url }}#slide-along-walls-and-climb-small-steps) · [Read speed and facing for animation]({{ '/collision-and-movement/floating-and-grounded-movement/' | relative_url }}#read-speed-and-facing-for-animation) |
+| [5.4 · Jumps & One-Way Platforms]({{ '/collision-and-movement/gravity-jump-speed-hold-time-and-estimated-height/' | relative_url }}) | [Set jump height and hold time]({{ '/collision-and-movement/gravity-jump-speed-hold-time-and-estimated-height/' | relative_url }}#set-jump-height-and-hold-time) · [Drop through a platform]({{ '/collision-and-movement/gravity-jump-speed-hold-time-and-estimated-height/' | relative_url }}#drop-through-a-platform) |

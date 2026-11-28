@@ -1,11 +1,7 @@
 ---
-title: "Mouse Enter, Leave, Click & Hover Highlight"
-chapter: 7
-order: 4
-section: "7.4"
+layout: moved-topic
+title: "Handle hover and click events"
 permalink: /interaction-and-picking/mouse-enter-leave-click-and-hover-highlight/
+destination: /interaction-and-picking/selection-regions-and-hit-testing/
+topic_anchor: handle-hover-and-click-events
 ---
-
-On the <strong class="w2d">Prefab</strong> instance, bind On <strong class="w2d">Image Region</strong> Mouse Enter, On Image Region Mouse Leave and On Image Region Clicked as needed. A click requires pressing and releasing the same button on the same active region. Pressing inside and releasing outside should cancel it.
-
-Enable Highlight On Hover on the intended region and give the highlight a visible style. Enter and leave across an uncovered edge first. If events arrive but the artwork looks unchanged, check the runtime highlight permission and style rather than enlarging the hit area.

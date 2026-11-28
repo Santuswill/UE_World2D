@@ -5,24 +5,14 @@ order: 0
 permalink: /cameras-and-map-views/
 ---
 
-Play <code class="name">PF_FirstScene</code> with the camera on <code class="name">BP_FirstScenePawn</code>. The wall gives you a fixed landmark: use it to see what changes when you zoom, follow the player or adjust a background layer.
+A World2D camera frames the playable scene. A Map View renders a separate view inside a User Widget. Configure their plane, center and width independently.
 
-## Frame the playable scene
+## Feature index
 
-Start with the fixed view from Getting Started. Turn on follow, use that moving camera to test parallax, then give the camera a boundary.
-
-- <a href="{{ '/cameras-and-map-views/world2d-cameras-view-targets-and-projection-planes/' | relative_url }}">4.1 · World2D Cameras, View Targets &amp; Projection Planes</a>
-- <a href="{{ '/cameras-and-map-views/framing-view-width-and-pixel-size/' | relative_url }}">4.2 · Framing, View Width &amp; Pixel Size</a>
-- <a href="{{ '/cameras-and-map-views/following-a-target-offsets-smoothing-and-dead-zones/' | relative_url }}">4.3 · Following a Target: Offsets, Smoothing &amp; Dead Zones</a>
-- <a href="{{ '/rendering-and-visuals/building-a-multi-layer-parallax-background/' | relative_url }}">4.4 · Building a Multi-Layer Parallax Background</a>
-- <a href="{{ '/cameras-and-map-views/setting-camera-bounds-from-a-prefab-area/' | relative_url }}">4.5 · Setting Camera Bounds from a Prefab Area</a>
-
-## When you need a second view
-
-Start here when you want to show the same Prefab in a map widget. If you only need the gameplay camera, continue to <a href="{{ '/collision-and-movement/' | relative_url }}">Collision &amp; Movement</a>.
-
-- <a href="{{ '/cameras-and-map-views/converting-between-screen-world-plane-and-map-coordinates/' | relative_url }}">4.6 · Converting Between Screen, World, Plane &amp; Map Coordinates</a>
-- <a href="{{ '/cameras-and-map-views/adding-a-map-view-to-a-widget/' | relative_url }}">4.7 · Adding a Map View to a Widget</a>
-- <a href="{{ '/cameras-and-map-views/map-presets-and-per-object-map-representations/' | relative_url }}">4.8 · Map Presets &amp; Per-Object Map Representations</a>
-- <a href="{{ '/cameras-and-map-views/map-markers-icons-widgets-size-and-orientation/' | relative_url }}">4.9 · Map Markers: Icons, Widgets, Size &amp; Orientation</a>
-- <a href="{{ '/cameras-and-map-views/building-a-player-centered-minimap/' | relative_url }}">4.10 · Building a Player-Centered Minimap</a>
+| Section | Jump to a task |
+| --- | --- |
+| <span id="frame-the-playable-scene"></span>[4.1 · Camera Setup & Framing]({{ '/cameras-and-map-views/world2d-cameras-view-targets-and-projection-planes/' | relative_url }}) | [Activate a camera]({{ '/cameras-and-map-views/world2d-cameras-view-targets-and-projection-planes/' | relative_url }}#activate-a-camera) · [Set view width and pixel size]({{ '/cameras-and-map-views/world2d-cameras-view-targets-and-projection-planes/' | relative_url }}#set-view-width-and-pixel-size) |
+| [4.2 · Camera Follow & Bounds]({{ '/cameras-and-map-views/following-a-target-offsets-smoothing-and-dead-zones/' | relative_url }}) | [Follow a moving target]({{ '/cameras-and-map-views/following-a-target-offsets-smoothing-and-dead-zones/' | relative_url }}#follow-a-moving-target) · [Clamp the view to a room]({{ '/cameras-and-map-views/following-a-target-offsets-smoothing-and-dead-zones/' | relative_url }}#clamp-the-view-to-a-room) |
+| [4.3 · Parallax Backgrounds]({{ '/rendering-and-visuals/building-a-multi-layer-parallax-background/' | relative_url }}) | [Build a scrolling background]({{ '/rendering-and-visuals/building-a-multi-layer-parallax-background/' | relative_url }}#build-a-scrolling-background) |
+| [4.4 · Screen, World & Map Coordinates]({{ '/cameras-and-map-views/converting-between-screen-world-plane-and-map-coordinates/' | relative_url }}) | [Convert a pointer position]({{ '/cameras-and-map-views/converting-between-screen-world-plane-and-map-coordinates/' | relative_url }}#convert-a-pointer-position) |
+| <span id="when-you-need-a-second-view"></span>[4.5 · Map Views, Presets & Markers]({{ '/cameras-and-map-views/adding-a-map-view-to-a-widget/' | relative_url }}) | [Add a Map View]({{ '/cameras-and-map-views/adding-a-map-view-to-a-widget/' | relative_url }}#add-a-map-view) · [Choose a map representation]({{ '/cameras-and-map-views/adding-a-map-view-to-a-widget/' | relative_url }}#choose-a-map-representation) · [Attach a map marker]({{ '/cameras-and-map-views/adding-a-map-view-to-a-widget/' | relative_url }}#attach-a-map-marker) · [Center the minimap on the player]({{ '/cameras-and-map-views/adding-a-map-view-to-a-widget/' | relative_url }}#center-the-minimap-on-the-player) |

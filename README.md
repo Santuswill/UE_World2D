@@ -32,7 +32,7 @@ The **Prefab Editor** is where you build a scene. Place artwork, Actors, and int
 
 Find a Blueprint call in the [node index](https://santuswill.github.io/UE_World2D/reference/blueprint-node-index/) or a notification in the [event index](https://santuswill.github.io/UE_World2D/reference/blueprint-event-index/). For skeletal animation, check [Spine exports and runtime availability](https://santuswill.github.io/UE_World2D/animation/spine/extension-setup-supported-versions-and-asset-import/).
 
-## 1.1 · Installation and Project Setup
+## Installation and Project Setup
 
 These steps are for Unreal Engine 5.8.
 
@@ -51,7 +51,7 @@ These steps are for Unreal Engine 5.8.
 
 ![The Content Browser menu with World2D selected and asset types such as World2D Prefab and World2D Sequence listed on the right.](docs/assets/images/getting-started/fig-1.1-01.png)
 
-*FIG-1.1-01 · World2D in the Content Browser asset menu.*
+*World2D in the Content Browser asset menu.*
 
 ### Which plugins does World2D use?
 
@@ -79,6 +79,4 @@ Open **Edit** → **Project Settings**, then select **Plugins** → **World2D**.
 
 ![Unreal Engine Project Settings with World2D selected and the Default layer group expanded to show its layers, including Background and World.](docs/assets/images/getting-started/fig-1.1-02.png)
 
-*FIG-1.1-02 · The Default layer group in World2D project settings.*
-
-Continue with [1.2 · Your First Playable Scene](https://santuswill.github.io/UE_World2D/getting-started/first-scene/).
+*The Default layer group in World2D project settings.*

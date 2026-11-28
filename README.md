@@ -51,8 +51,6 @@ These steps are for Unreal Engine 5.8.
 
 ![The Content Browser menu with World2D selected and asset types such as World2D Prefab and World2D Sequence listed on the right.](docs/assets/images/getting-started/fig-1.1-01.png)
 
-*World2D in the Content Browser asset menu.*
-
 ### Which plugins does World2D use?
 
 Unreal enables three plugins with World2D.
@@ -78,5 +76,3 @@ Open **Edit** → **Project Settings**, then select **Plugins** → **World2D**.
 - **Fallback** — Choose the axis World2D sorts objects along when their layer name has no sorting rule.
 
 ![Unreal Engine Project Settings with World2D selected and the Default layer group expanded to show its layers, including Background and World.](docs/assets/images/getting-started/fig-1.1-02.png)
-
-*The Default layer group in World2D project settings.*

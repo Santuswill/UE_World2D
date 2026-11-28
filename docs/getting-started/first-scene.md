@@ -35,7 +35,10 @@ If the collision preset is grayed out, turn off <strong class="w2d">Use Asset Se
 
 <p class="illustration" id="fig-1.2-02" lang="zh-CN"><code class="figure-id">FIG-1.2-02</code> （建议配图：选中 Floor，显示空的 Texture、1000 × 600 的 Draw Size、Tint 和蓝色地面。）</p>
 
-<p class="illustration" id="fig-1.2-03" lang="zh-CN"><code class="figure-id">FIG-1.2-03</code> （建议配图：选中 Wall，显示与 Floor 同级的对象、墙的碰撞轮廓和 BlockAll。）</p>
+<figure class="guide-figure guide-figure--screenshot" id="fig-1.2-03">
+  <a href="{{ '/assets/images/getting-started/fig-1.2-03.png' | relative_url }}" style="width: 100%;" aria-label="View the floor and wall at full size"><img src="{{ '/assets/images/getting-started/fig-1.2-03.png' | relative_url }}" width="1920" height="1039" style="width: 100%; height: auto;" alt="Floor and Wall are at the same level in the Outliner. With Collision Shapes enabled, an orange outline surrounds the pale yellow wall on the blue floor."></a>
+  <figcaption><code class="figure-id">FIG-1.2-03</code> The wall’s collision outline in the Prefab Editor.</figcaption>
+</figure>
 
 ## Make the player
 

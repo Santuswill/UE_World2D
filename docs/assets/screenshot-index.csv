@@ -4,7 +4,7 @@ FIG-1.1-01,https://santuswill.github.io/UE_World2D/getting-started/installation/
 FIG-1.1-02,https://santuswill.github.io/UE_World2D/getting-started/installation/#fig-1.1-02,已配图：World2D 工程设置中展开的 Default 图层组。
 FIG-1.2-01,https://santuswill.github.io/UE_World2D/getting-started/first-scene/#fig-1.2-01,在 Prefab 上栏圈出 Prefab Settings，并标出右侧 Details 中 Plane 的 Top XY。
 FIG-1.2-02,https://santuswill.github.io/UE_World2D/getting-started/first-scene/#fig-1.2-02,选中 Floor，显示空的 Texture、1000 × 600 的 Draw Size、Tint 和蓝色地面。
-FIG-1.2-03,https://santuswill.github.io/UE_World2D/getting-started/first-scene/#fig-1.2-03,选中 Wall，显示与 Floor 同级的对象、墙的碰撞轮廓和 BlockAll。
+FIG-1.2-03,https://santuswill.github.io/UE_World2D/getting-started/first-scene/#fig-1.2-03,已配图：Floor 和 Wall 在 Outliner 中同级，蓝色地面上的淡黄色墙体显示碰撞轮廓。
 FIG-1.2-04,https://santuswill.github.io/UE_World2D/getting-started/first-scene/#fig-1.2-04,在 Pawn 蓝图的 Components 树中选中碰撞根下的 World2D Component。右侧展开 Source，标出 Direct、Image 和空的 Texture；展开 World2DCommon，标出 40 × 40 的 Draw Size、居中 Pivot 和绿色 Tint。
 FIG-1.2-05,https://santuswill.github.io/UE_World2D/getting-started/first-scene/#fig-1.2-05,试玩时显示绿色方块位于蓝色地面上。
 FIG-1.2-06,https://santuswill.github.io/UE_World2D/getting-started/first-scene/#fig-1.2-06,左边展开 S 键的两个修饰器，右边放玩家蓝图接线，完整显示 Triggered、Action Value、Direction 和 Target。

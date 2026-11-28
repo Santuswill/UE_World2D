@@ -21,4 +21,8 @@ Already have World2D installed? Go straight to [1.2 · Your First Playable Scene
 
 </aside>
 
-<p class="illustration" lang="zh-CN">（建议配图：使用 1.2 的实际试玩画面。让玩家靠在墙的左侧，用一个向上的箭头标出贴墙滑动的方向。）</p>
+<!-- （建议配图：使用 1.2 的实际试玩画面。让玩家靠在墙的左侧，用一个向上的箭头标出贴墙滑动的方向。） -->
+<figure class="guide-figure">
+  <a href="{{ '/assets/images/getting-started/wall-slide.png' | relative_url }}"><img src="{{ '/assets/images/getting-started/wall-slide.png' | relative_url }}" alt="The green player touches the left face of the yellow wall. An arrow points upward along the wall." width="550" height="388" loading="lazy"></a>
+  <figcaption>Hold right and up at the wall. The wall blocks movement to the right, and the player slides up.</figcaption>
+</figure>

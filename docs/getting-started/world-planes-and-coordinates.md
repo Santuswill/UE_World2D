@@ -24,7 +24,11 @@ Use the same plane for the scene and the player. In <code class="name">PF_FirstS
 
 </aside>
 
-<p class="illustration" lang="zh-CN">（建议配图：并排展示 Top XY、Front XZ、Right YZ 下的同一角色。每格只画向右、向上两支箭头，沿用 UE 的红 X、绿 Y、蓝 Z，并在箭头旁标出轴名。）</p>
+<!-- （建议配图：并排展示 Top XY、Front XZ、Right YZ 下的同一角色。每格只画向右、向上两支箭头，沿用 UE 的红 X、绿 Y、蓝 Z，并在箭头旁标出轴名。） -->
+<figure class="guide-figure">
+  <a href="{{ '/assets/images/getting-started/world-planes.png' | relative_url }}"><img src="{{ '/assets/images/getting-started/world-planes.png' | relative_url }}" alt="Three Plane dropdown values with labeled axis diagrams: Top XY uses X right and Y up, Front XZ uses X right and Z up, and Right YZ uses Y right and Z up." width="921" height="294" loading="lazy"></a>
+  <figcaption>Each diagram shows the positive world axes pointing right and up for that Plane setting.</figcaption>
+</figure>
 
 ## Place and size an object
 
@@ -50,6 +54,10 @@ Watch the wall’s bottom-left corner. It now sits exactly where the center used
 
 </aside>
 
-<p class="illustration" lang="zh-CN">（建议配图：两图保持同一视口、同一缩放，在 (200, 0) 画同一个十字。左图标 Pivot (0.5, 0.5)，墙以十字为中心；右图标 Pivot (0, 1)，墙从十字向右、向上延伸。）</p>
+<!-- （建议配图：两图保持同一视口、同一缩放，在 (200, 0) 画同一个十字。左图标 Pivot (0.5, 0.5)，墙以十字为中心；右图标 Pivot (0, 1)，墙从十字向右、向上延伸。） -->
+<figure class="guide-figure">
+  <a href="{{ '/assets/images/getting-started/pivot-at-wall.png' | relative_url }}"><img src="{{ '/assets/images/getting-started/pivot-at-wall.png' | relative_url }}" alt="Two Prefab viewport captures at the same scale. A red cross marks the wall’s fixed anchor at its center and then at its bottom-left corner." width="588" height="425" loading="lazy"></a>
+  <figcaption>The cross marks the same location in both views. Changing Pivot moves the rectangle around that point.</figcaption>
+</figure>
 
 Set <strong class="w2d">Pivot</strong> back to `(0.5, 0.5)` to restore the wall from 1.2.

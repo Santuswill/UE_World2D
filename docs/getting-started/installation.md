@@ -28,7 +28,11 @@ Right-click an empty spot in the <strong class="ue">Content Browser</strong>. If
 
 </aside>
 
-<p class="illustration" lang="zh-CN">（建议配图：左图展开工程目录，在同一层看到 .uproject 和 Plugins，并展开到 World2D.uplugin；右图圈出内容浏览器空白处右键菜单中的 World2D。）</p>
+<!-- （建议配图：左图展开工程目录，在同一层看到 .uproject 和 Plugins，并展开到 World2D.uplugin；右图圈出内容浏览器空白处右键菜单中的 World2D。） -->
+<figure class="guide-figure">
+  <a href="{{ '/assets/images/getting-started/install-world2d.png' | relative_url }}"><img src="{{ '/assets/images/getting-started/install-world2d.png' | relative_url }}" alt="Project folder tree ending in Plugins/World2D/World2D.uplugin, next to the World2D entry in the Content Browser menu." width="810" height="241" loading="lazy"></a>
+  <figcaption>Place World2D inside the Plugins folder, then look for World2D in the asset menu.</figcaption>
+</figure>
 
 ## Which plugins does World2D use?
 
@@ -54,4 +58,8 @@ Open <strong class="ue">Edit</strong> → <strong class="ue">Project Settings</s
 - <strong class="w2d">Tile Editor</strong> — Change the spacing, color, and thickness of the tile editor’s grid lines.
 - <strong class="w2d">Fallback</strong> — Choose the axis World2D sorts objects along when their layer name has no sorting rule.
 
-<p class="illustration" lang="zh-CN">（建议配图：左侧选中 Plugins → World2D，右侧保留九个分类标题；只展开 Layers → Layer Groups → Default，标出下一节会用到的 Background 和 World。）</p>
+<!-- （建议配图：左侧选中 Plugins → World2D，右侧保留九个分类标题；只展开 Layers → Layer Groups → Default，标出下一节会用到的 Background 和 World。） -->
+<figure class="guide-figure">
+  <a href="{{ '/assets/images/getting-started/project-layers.png' | relative_url }}"><img src="{{ '/assets/images/getting-started/project-layers.png' | relative_url }}" alt="World2D Project Settings categories and the Default layer group with Background and World highlighted." width="843" height="399" loading="lazy"></a>
+  <figcaption>In Project Settings, open Plugins → World2D → Layers. Expand the Default group to find Background and World.</figcaption>
+</figure>

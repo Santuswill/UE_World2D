@@ -1,8 +1,8 @@
 ---
 title: "Tint, Opacity & Flash Color"
-chapter: 2
-order: 8
-section: "2.8"
+chapter: 3
+order: 7
+section: "3.7"
 permalink: /rendering-and-visuals/tint-opacity-and-flash-color/
 ---
 

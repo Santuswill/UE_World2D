@@ -1,8 +1,8 @@
 ---
 title: "Tiled Textures: Repetition, Clipping & Unlimited Axes"
-chapter: 2
+chapter: 3
 order: 5
-section: "2.5"
+section: "3.5"
 permalink: /rendering-and-visuals/tiled-textures-repetition-clipping-and-unlimited-axes/
 ---
 
@@ -14,3 +14,5 @@ For a horizontal mountain strip, enable Repeat X and turn off Repeat Y. Set Draw
   <a href="{{ '/assets/images/concepts/repeat-and-clip.png' | relative_url }}"><img src="{{ '/assets/images/concepts/repeat-and-clip.png' | relative_url }}" alt="Two clips contain two and three copies of the same pattern. One repeat stays 100 world units wide." width="596" height="190" loading="lazy"></a>
   <figcaption>Increasing the clip width reveals more copies at the same scale.</figcaption>
 </figure>
+
+Once the pattern repeats cleanly, keep it for <a href="{{ '/rendering-and-visuals/building-a-multi-layer-parallax-background/' | relative_url }}">4.4 · Building a Multi-Layer Parallax Background</a>. There you will compare three strips while the camera follows the player.

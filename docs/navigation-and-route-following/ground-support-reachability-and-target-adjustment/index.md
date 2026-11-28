@@ -1,8 +1,8 @@
 ---
 title: "Ground Support, Reachability & Target Adjustment"
-chapter: 6
+chapter: 10
 order: 7
-section: "6.7"
+section: "10.7"
 permalink: /navigation-and-route-following/ground-support-reachability-and-target-adjustment/
 ---
 

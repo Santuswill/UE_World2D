@@ -1,8 +1,8 @@
 ---
 title: "Draw Size, Pivot, Offset & Component Scale"
-chapter: 2
+chapter: 3
 order: 3
-section: "2.3"
+section: "3.3"
 permalink: /rendering-and-visuals/draw-size-pivot-offset-and-component-scale/
 ---
 

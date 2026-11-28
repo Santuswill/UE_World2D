@@ -1,8 +1,8 @@
 ---
 title: "Sprite and Sequence Sockets & Attachments"
-chapter: 2
-order: 9
-section: "2.9"
+chapter: 3
+order: 8
+section: "3.8"
 permalink: /rendering-and-visuals/sprite-and-sequence-sockets-and-attachments/
 ---
 

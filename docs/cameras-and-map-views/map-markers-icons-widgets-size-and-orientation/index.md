@@ -1,8 +1,8 @@
 ---
 title: "Map Markers: Icons, Widgets, Size & Orientation"
-chapter: 11
-order: 8
-section: "11.8"
+chapter: 4
+order: 9
+section: "4.9"
 permalink: /cameras-and-map-views/map-markers-icons-widgets-size-and-orientation/
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "Shaped Areas: Geometry, Anchors, Bounds & Infinite Rectangles"
-chapter: 10
+chapter: 7
 order: 5
-section: "10.5"
+section: "7.5"
 permalink: /interaction-and-picking/shaped-areas-geometry-anchors-bounds-and-infinite-rectangles/
 ---
 

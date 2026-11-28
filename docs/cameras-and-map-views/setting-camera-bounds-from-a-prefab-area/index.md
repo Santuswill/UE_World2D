@@ -1,10 +1,12 @@
 ---
 title: "Setting Camera Bounds from a Prefab Area"
-chapter: 11
-order: 4
-section: "11.4"
+chapter: 4
+order: 5
+section: "4.5"
 permalink: /cameras-and-map-views/setting-camera-bounds-from-a-prefab-area/
 ---
+
+In <code class="name">PF_FirstScene</code>, draw the camera boundary around the part of Floor you want the player to see. Choose an area larger than the visible frame for the first test so you can watch the camera reach its limit.
 
 Draw a finite rectangular <strong class="w2d">Shaped Area</strong> around the playable scene. On the <strong class="w2d">Prefab</strong> instance, resolve its Area reference and call Get Area Bounds 2D. Check the result before passing the minimum and maximum points to Set Camera Bounds on the active camera.
 

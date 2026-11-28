@@ -1,8 +1,8 @@
 ---
 title: "Object Loading, Removal & Restoration"
-chapter: 3
+chapter: 2
 order: 12
-section: "3.12"
+section: "2.12"
 permalink: /prefabs/object-loading-removal-and-restoration/
 ---
 

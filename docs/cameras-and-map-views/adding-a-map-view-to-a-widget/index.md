@@ -1,8 +1,8 @@
 ---
 title: "Adding a Map View to a Widget"
-chapter: 11
-order: 6
-section: "11.6"
+chapter: 4
+order: 7
+section: "4.7"
 permalink: /cameras-and-map-views/adding-a-map-view-to-a-widget/
 ---
 

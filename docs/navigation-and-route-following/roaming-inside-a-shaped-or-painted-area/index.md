@@ -1,8 +1,8 @@
 ---
 title: "Roaming Inside a Shaped or Painted Area"
-chapter: 6
+chapter: 10
 order: 6
-section: "6.6"
+section: "10.6"
 permalink: /navigation-and-route-following/roaming-inside-a-shaped-or-painted-area/
 ---
 

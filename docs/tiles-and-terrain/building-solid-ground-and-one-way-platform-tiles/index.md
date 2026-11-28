@@ -1,8 +1,8 @@
 ---
 title: "Building Solid Ground and One-Way Platform Tiles"
-chapter: 4
+chapter: 6
 order: 11
-section: "4.11"
+section: "6.11"
 permalink: /tiles-and-terrain/building-solid-ground-and-one-way-platform-tiles/
 ---
 

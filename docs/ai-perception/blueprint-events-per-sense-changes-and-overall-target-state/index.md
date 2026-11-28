@@ -1,8 +1,8 @@
 ---
 title: "Blueprint Events: Per-Sense Changes & Overall Target State"
-chapter: 7
+chapter: 11
 order: 6
-section: "7.6"
+section: "11.6"
 permalink: /ai-perception/blueprint-events-per-sense-changes-and-overall-target-state/
 ---
 

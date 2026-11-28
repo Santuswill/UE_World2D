@@ -1,8 +1,8 @@
 ---
 title: "Visibility, Enabled State & Preview Overlays"
-chapter: 3
+chapter: 2
 order: 6
-section: "3.6"
+section: "2.6"
 permalink: /prefabs/visibility-enabled-state-and-preview-overlays/
 ---
 

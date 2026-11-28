@@ -5,7 +5,7 @@ order: 0
 permalink: /lighting/
 ---
 
-Set the starting brightness of a scene, add local lights and choose which artwork receives light or casts shadows.
+Open <code class="name">PF_FirstScene</code>. Put a neutral-colored Image beside Wall to receive light, then add one Point light. Lower the global lighting and move the light from one side of the image to the other. Use this arrangement to compare illumination, glow and shadows.
 
 - <a href="{{ '/lighting/global-lighting-and-scene-brightness/' | relative_url }}">9.1 · Global Lighting &amp; Scene Brightness</a>
 - <a href="{{ '/lighting/local-lights-color-intensity-radius-and-falloff/' | relative_url }}">9.2 · Local Lights: Color, Intensity, Radius &amp; Falloff</a>

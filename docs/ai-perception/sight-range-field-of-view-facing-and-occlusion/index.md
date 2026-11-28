@@ -1,8 +1,8 @@
 ---
 title: "Sight: Range, Field of View, Facing & Occlusion"
-chapter: 7
+chapter: 11
 order: 2
-section: "7.2"
+section: "11.2"
 permalink: /ai-perception/sight-range-field-of-view-facing-and-occlusion/
 ---
 

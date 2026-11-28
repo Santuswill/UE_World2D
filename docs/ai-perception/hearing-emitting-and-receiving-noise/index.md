@@ -1,8 +1,8 @@
 ---
 title: "Hearing: Emitting and Receiving Noise"
-chapter: 7
+chapter: 11
 order: 3
-section: "7.3"
+section: "11.3"
 permalink: /ai-perception/hearing-emitting-and-receiving-noise/
 ---
 

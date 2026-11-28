@@ -1,8 +1,8 @@
 ---
 title: "Interaction Names, Structured Data & Instance References"
-chapter: 10
+chapter: 7
 order: 8
-section: "10.8"
+section: "7.8"
 permalink: /interaction-and-picking/interaction-names-structured-data-and-instance-references/
 ---
 

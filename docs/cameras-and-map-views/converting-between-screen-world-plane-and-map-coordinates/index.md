@@ -1,8 +1,8 @@
 ---
 title: "Converting Between Screen, World, Plane & Map Coordinates"
-chapter: 11
-order: 5
-section: "11.5"
+chapter: 4
+order: 6
+section: "4.6"
 permalink: /cameras-and-map-views/converting-between-screen-world-plane-and-map-coordinates/
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "Layers, Sorting & Draw Order"
-chapter: 2
+chapter: 3
 order: 4
-section: "2.4"
+section: "3.4"
 permalink: /rendering-and-visuals/layers-sorting-and-draw-order/
 ---
 

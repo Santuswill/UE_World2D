@@ -1,8 +1,8 @@
 ---
 title: "Occlusion Regions & Showing Occluded Characters"
-chapter: 2
-order: 7
-section: "2.7"
+chapter: 3
+order: 6
+section: "3.6"
 permalink: /rendering-and-visuals/occlusion-regions-and-showing-occluded-characters/
 ---
 

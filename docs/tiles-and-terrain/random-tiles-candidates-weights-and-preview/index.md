@@ -1,8 +1,8 @@
 ---
 title: "Random Tiles: Candidates, Weights & Preview"
-chapter: 4
+chapter: 6
 order: 8
-section: "4.8"
+section: "6.8"
 permalink: /tiles-and-terrain/random-tiles-candidates-weights-and-preview/
 ---
 

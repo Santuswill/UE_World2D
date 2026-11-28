@@ -1,8 +1,8 @@
 ---
 title: "Prefab Graphs, Object Events & Instance Events"
-chapter: 3
+chapter: 2
 order: 10
-section: "3.10"
+section: "2.10"
 permalink: /prefabs/prefab-graphs-object-events-and-instance-events/
 ---
 

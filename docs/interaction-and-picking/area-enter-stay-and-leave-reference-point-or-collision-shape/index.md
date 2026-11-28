@@ -1,8 +1,8 @@
 ---
 title: "Area Enter, Stay & Leave: Reference Point or Collision Shape"
-chapter: 10
+chapter: 7
 order: 7
-section: "10.7"
+section: "7.7"
 permalink: /interaction-and-picking/area-enter-stay-and-leave-reference-point-or-collision-shape/
 ---
 

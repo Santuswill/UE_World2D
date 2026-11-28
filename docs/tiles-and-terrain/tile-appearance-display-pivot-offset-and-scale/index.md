@@ -1,8 +1,8 @@
 ---
 title: "Tile Appearance: Display Pivot, Offset & Scale"
-chapter: 4
+chapter: 6
 order: 5
-section: "4.5"
+section: "6.5"
 permalink: /tiles-and-terrain/tile-appearance-display-pivot-offset-and-scale/
 ---
 

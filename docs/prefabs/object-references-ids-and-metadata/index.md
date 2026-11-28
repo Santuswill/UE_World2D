@@ -1,8 +1,8 @@
 ---
 title: "Object References, IDs & Metadata"
-chapter: 3
+chapter: 2
 order: 9
-section: "3.9"
+section: "2.9"
 permalink: /prefabs/object-references-ids-and-metadata/
 ---
 

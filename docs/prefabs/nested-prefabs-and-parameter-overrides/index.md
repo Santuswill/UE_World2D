@@ -1,8 +1,8 @@
 ---
 title: "Nested Prefabs & Parameter Overrides"
-chapter: 3
+chapter: 2
 order: 11
-section: "3.11"
+section: "2.11"
 permalink: /prefabs/nested-prefabs-and-parameter-overrides/
 ---
 

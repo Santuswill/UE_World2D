@@ -1,8 +1,8 @@
 ---
 title: "Images, Sprites & Source Regions"
-chapter: 2
+chapter: 3
 order: 2
-section: "2.2"
+section: "3.2"
 permalink: /rendering-and-visuals/images-sprites-and-source-regions/
 ---
 

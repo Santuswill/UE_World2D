@@ -1,8 +1,8 @@
 ---
 title: "Editing Objects: Select, Duplicate, Focus, Measure & Drop to Ground"
-chapter: 3
+chapter: 2
 order: 5
-section: "3.5"
+section: "2.5"
 permalink: /prefabs/editing-objects-select-duplicate-focus-measure-and-drop-to-ground/
 ---
 

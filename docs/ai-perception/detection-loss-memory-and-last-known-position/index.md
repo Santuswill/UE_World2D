@@ -1,8 +1,8 @@
 ---
 title: "Detection, Loss, Memory & Last Known Position"
-chapter: 7
+chapter: 11
 order: 5
-section: "7.5"
+section: "11.5"
 permalink: /ai-perception/detection-loss-memory-and-last-known-position/
 ---
 

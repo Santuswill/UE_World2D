@@ -1,8 +1,8 @@
 ---
 title: "Visualizing Senses & Diagnosing Missed Detections"
-chapter: 7
+chapter: 11
 order: 8
-section: "7.8"
+section: "11.8"
 permalink: /ai-perception/visualizing-senses-and-diagnosing-missed-detections/
 ---
 

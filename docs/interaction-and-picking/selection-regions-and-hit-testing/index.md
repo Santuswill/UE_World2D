@@ -1,8 +1,8 @@
 ---
 title: "Selection Regions & Hit Testing"
-chapter: 10
+chapter: 7
 order: 2
-section: "10.2"
+section: "7.2"
 permalink: /interaction-and-picking/selection-regions-and-hit-testing/
 ---
 

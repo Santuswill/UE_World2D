@@ -1,8 +1,8 @@
 ---
 title: "Public Parameters & Per-Instance Overrides"
-chapter: 3
+chapter: 2
 order: 8
-section: "3.8"
+section: "2.8"
 permalink: /prefabs/public-parameters-and-per-instance-overrides/
 ---
 

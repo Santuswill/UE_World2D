@@ -1,8 +1,8 @@
 ---
 title: "Terrain Sets: Neighbor Rules, Empty, Any & Variants"
-chapter: 4
+chapter: 6
 order: 9
-section: "4.9"
+section: "6.9"
 permalink: /tiles-and-terrain/terrain-sets-neighbor-rules-empty-any-and-variants/
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "Route Entry: Specified Index, Nearest Point & Nearest Position"
-chapter: 6
+chapter: 10
 order: 5
-section: "6.5"
+section: "10.5"
 permalink: /navigation-and-route-following/route-entry-specified-index-nearest-point-and-nearest-position/
 ---
 

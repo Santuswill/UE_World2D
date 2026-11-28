@@ -40,7 +40,7 @@
       <script>if (window.matchMedia('(min-width: 48.01rem)').matches) document.querySelector('.chapter-menu').open = true;</script>
     </nav>
     <main id="main" tabindex="-1">
-      <h1>{% if page.chapter and page.order > 0 %}{% if page.section %}{{ page.section }}{% else %}{{ page.chapter }}.{{ page.order }}{% endif %} · {% endif %}{{ page.title | escape }}</h1>
+      <h1>{% if page.chapter %}{% if page.section %}{{ page.section }}{% elsif page.order > 0 %}{{ page.chapter }}.{{ page.order }}{% else %}{{ page.chapter }}{% endif %} · {% endif %}{{ page.title | escape }}</h1>
       <article>{{ content }}</article>
       {% if page.chapter %}
       {% assign sections = site.pages | where: "chapter", page.chapter | sort: "order" %}

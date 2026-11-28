@@ -1,8 +1,8 @@
 ---
 title: "Hierarchies, Local Transforms & Attachments"
-chapter: 3
+chapter: 2
 order: 4
-section: "3.4"
+section: "2.4"
 permalink: /prefabs/hierarchies-local-transforms-and-attachments/
 ---
 

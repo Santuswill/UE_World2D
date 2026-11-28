@@ -5,7 +5,7 @@ order: 0
 permalink: /collision-and-movement/
 ---
 
-Give a moving character a body. Check contacts first, then tune wall sliding, steps, jumping and one-way platforms.
+Start in <code class="name">PF_FirstScene</code>. Walk the player into Wall, then diagonally along it with Collision Shapes visible. Use this top-down test for blocking, overlaps and sliding. For gravity, make a small side-view Prefab as described in the grounded movement lesson.
 
 - <a href="{{ '/collision-and-movement/setting-up-a-moving-body/' | relative_url }}">5.1 · Setting Up a Moving Body</a>
 - <a href="{{ '/collision-and-movement/collision-shapes-profiles-channels-and-responses/' | relative_url }}">5.2 · Collision Shapes, Profiles, Channels &amp; Responses</a>

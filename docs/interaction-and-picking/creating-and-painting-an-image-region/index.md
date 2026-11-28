@@ -1,8 +1,8 @@
 ---
 title: "Creating and Painting an Image Region"
-chapter: 10
+chapter: 7
 order: 3
-section: "10.3"
+section: "7.3"
 permalink: /interaction-and-picking/creating-and-painting-an-image-region/
 ---
 

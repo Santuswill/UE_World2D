@@ -1,8 +1,8 @@
 ---
 title: "Following a Route: Once, Loop & Ping-Pong"
-chapter: 6
+chapter: 10
 order: 4
-section: "6.4"
+section: "10.4"
 permalink: /navigation-and-route-following/following-a-route-once-loop-and-ping-pong/
 ---
 

@@ -5,7 +5,7 @@ order: 0
 permalink: /tools-and-diagnostics/
 ---
 
-Start from what you can observe. Inspect the geometry, read a diagnostic or capture a slow moment before changing the asset.
+Use <code class="name">PF_FirstScene</code> as a known starting point. Check the visible wall in the editor, run the same scene with the collision overlay, and compare the two before using the tools on a larger Prefab.
 
 - <a href="{{ '/tools-and-diagnostics/visual-debugging-draw-bounds-selection-regions-and-collision-shapes/' | relative_url }}">12.1 · Visual Debugging: Draw Bounds, Selection Regions &amp; Collision Shapes</a>
 - <a href="{{ '/tools-and-diagnostics/runtime-console-commands-by-system/' | relative_url }}">12.2 · Runtime Console Commands by System</a>

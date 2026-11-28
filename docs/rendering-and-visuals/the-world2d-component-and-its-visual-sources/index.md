@@ -1,8 +1,8 @@
 ---
 title: "The World2D Component & Its Visual Sources"
-chapter: 2
+chapter: 3
 order: 1
-section: "2.1"
+section: "3.1"
 permalink: /rendering-and-visuals/the-world2d-component-and-its-visual-sources/
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "Building Patrol, Chase, Search & Return Behavior"
-chapter: 7
+chapter: 11
 order: 7
-section: "7.7"
+section: "11.7"
 permalink: /ai-perception/building-patrol-chase-search-and-return-behavior/
 ---
 

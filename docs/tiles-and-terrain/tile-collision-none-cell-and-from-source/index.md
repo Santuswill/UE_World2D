@@ -1,8 +1,8 @@
 ---
 title: "Tile Collision: None, Cell & From Source"
-chapter: 4
+chapter: 6
 order: 10
-section: "4.10"
+section: "6.10"
 permalink: /tiles-and-terrain/tile-collision-none-cell-and-from-source/
 ---
 

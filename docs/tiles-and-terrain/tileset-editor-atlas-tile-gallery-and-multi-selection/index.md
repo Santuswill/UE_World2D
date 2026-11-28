@@ -1,8 +1,8 @@
 ---
 title: "TileSet Editor: Atlas, Tile Gallery & Multi-Selection"
-chapter: 4
+chapter: 6
 order: 2
-section: "4.2"
+section: "6.2"
 permalink: /tiles-and-terrain/tileset-editor-atlas-tile-gallery-and-multi-selection/
 ---
 

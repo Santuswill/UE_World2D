@@ -1,8 +1,8 @@
 ---
 title: "Diagnosing Missed Clicks, UI Blocking & Missing Highlights"
-chapter: 10
+chapter: 7
 order: 10
-section: "10.10"
+section: "7.10"
 permalink: /interaction-and-picking/diagnosing-missed-clicks-ui-blocking-and-missing-highlights/
 ---
 

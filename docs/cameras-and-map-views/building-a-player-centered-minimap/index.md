@@ -1,8 +1,8 @@
 ---
 title: "Building a Player-Centered Minimap"
-chapter: 11
-order: 9
-section: "11.9"
+chapter: 4
+order: 10
+section: "4.10"
 permalink: /cameras-and-map-views/building-a-player-centered-minimap/
 ---
 

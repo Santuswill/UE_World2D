@@ -1,8 +1,8 @@
 ---
 title: "Tile Palettes, Brushes & Per-Brush Overrides"
-chapter: 4
+chapter: 6
 order: 6
-section: "4.6"
+section: "6.6"
 permalink: /tiles-and-terrain/tile-palettes-brushes-and-per-brush-overrides/
 ---
 

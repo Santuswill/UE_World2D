@@ -1,8 +1,8 @@
 ---
 title: "From Source Art to a Painted Tile Layer"
-chapter: 4
+chapter: 6
 order: 1
-section: "4.1"
+section: "6.1"
 permalink: /tiles-and-terrain/from-source-art-to-a-painted-tile-layer/
 ---
 

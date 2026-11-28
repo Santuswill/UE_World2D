@@ -31,17 +31,19 @@ Build levels in the <strong class="w2d">Prefab Editor</strong>, animate characte
 
 ## Browse by System
 
+Start with <code class="name">PF_FirstScene</code> from Getting Started. Open it again in Prefabs to learn the editor, then use the same floor, wall and player to try rendering, camera follow and collision.
+
 - <a href="{{ '/getting-started/' | relative_url }}">1. Getting Started</a>
-- <a href="{{ '/rendering-and-visuals/' | relative_url }}">2. Rendering &amp; Visuals</a>
-- <a href="{{ '/prefabs/' | relative_url }}">3. Prefabs</a>
-- <a href="{{ '/tiles-and-terrain/' | relative_url }}">4. Tiles &amp; Terrain</a>
+- <a href="{{ '/prefabs/' | relative_url }}">2. Prefabs</a>
+- <a href="{{ '/rendering-and-visuals/' | relative_url }}">3. Rendering &amp; Visuals</a>
+- <a href="{{ '/cameras-and-map-views/' | relative_url }}">4. Cameras &amp; Map Views</a>
 - <a href="{{ '/collision-and-movement/' | relative_url }}">5. Collision &amp; Movement</a>
-- <a href="{{ '/navigation-and-route-following/' | relative_url }}">6. Navigation &amp; Route Following</a>
-- <a href="{{ '/ai-perception/' | relative_url }}">7. AI Perception</a>
+- <a href="{{ '/tiles-and-terrain/' | relative_url }}">6. Tiles &amp; Terrain</a>
+- <a href="{{ '/interaction-and-picking/' | relative_url }}">7. Interaction &amp; Picking</a>
 - <a href="{{ '/animation/' | relative_url }}">8. Animation</a>
 - <a href="{{ '/lighting/' | relative_url }}">9. Lighting</a>
-- <a href="{{ '/interaction-and-picking/' | relative_url }}">10. Interaction &amp; Picking</a>
-- <a href="{{ '/cameras-and-map-views/' | relative_url }}">11. Cameras &amp; Map Views</a>
+- <a href="{{ '/navigation-and-route-following/' | relative_url }}">10. Navigation &amp; Route Following</a>
+- <a href="{{ '/ai-perception/' | relative_url }}">11. AI Perception</a>
 - <a href="{{ '/tools-and-diagnostics/' | relative_url }}">12. Tools &amp; Diagnostics</a>
 - <a href="{{ '/example-project/' | relative_url }}">13. Example Project</a>
 - <a href="{{ '/reference/' | relative_url }}">14. Reference</a>

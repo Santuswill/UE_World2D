@@ -1,8 +1,8 @@
 ---
 title: "Mouse Enter, Leave, Click & Hover Highlight"
-chapter: 10
+chapter: 7
 order: 4
-section: "10.4"
+section: "7.4"
 permalink: /interaction-and-picking/mouse-enter-leave-click-and-hover-highlight/
 ---
 

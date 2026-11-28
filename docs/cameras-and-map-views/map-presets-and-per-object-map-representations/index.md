@@ -1,8 +1,8 @@
 ---
 title: "Map Presets & Per-Object Map Representations"
-chapter: 11
-order: 7
-section: "11.7"
+chapter: 4
+order: 8
+section: "4.8"
 permalink: /cameras-and-map-views/map-presets-and-per-object-map-representations/
 ---
 

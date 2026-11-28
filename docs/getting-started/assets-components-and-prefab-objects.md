@@ -27,3 +27,5 @@ Open <code class="name">BP_FirstScenePawn</code>. To change the green square's s
 For a heart that drops into the scene, use an <strong class="ue">Actor</strong> with a World2D visual and a collision component. When the player overlaps it, restore health and remove that heart. Every heart can share the same spinning <strong class="w2d">Sequence</strong>.
 
 If the heart is drawn into a background and clicking it just opens a description, add an <strong class="w2d">Image Region</strong> over it. Put the description in the region's <strong class="w2d">Data</strong> and read it on click. <strong class="w2d">Data</strong> uses Unreal's <strong class="ue">Instanced Struct</strong>, so you can choose a struct with the fields your item needs. UE 5.8 includes this type even when the legacy <strong class="ue">Struct Utils</strong> plugin is off.
+
+Keep this scene for <a href="{{ '/prefabs/' | relative_url }}">2. Prefabs</a>. You will use its Outliner and viewport to try new features on the same floor, wall and player.

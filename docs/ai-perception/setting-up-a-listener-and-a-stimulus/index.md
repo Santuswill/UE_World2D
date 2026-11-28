@@ -1,8 +1,8 @@
 ---
 title: "Setting Up a Listener and a Stimulus"
-chapter: 7
+chapter: 11
 order: 1
-section: "7.1"
+section: "11.1"
 permalink: /ai-perception/setting-up-a-listener-and-a-stimulus/
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "Moving to a Target"
-chapter: 6
+chapter: 10
 order: 3
-section: "6.3"
+section: "10.3"
 permalink: /navigation-and-route-following/moving-to-a-target/
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "Painted Areas: Cells, Masks & Irregular Boundaries"
-chapter: 10
+chapter: 7
 order: 6
-section: "10.6"
+section: "7.6"
 permalink: /interaction-and-picking/painted-areas-cells-masks-and-irregular-boundaries/
 ---
 

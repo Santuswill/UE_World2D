@@ -1,8 +1,8 @@
 ---
 title: "Tile Placement: Grid, Anchor & Placement Offset"
-chapter: 4
+chapter: 6
 order: 4
-section: "4.4"
+section: "6.4"
 permalink: /tiles-and-terrain/tile-placement-grid-anchor-and-placement-offset/
 ---
 

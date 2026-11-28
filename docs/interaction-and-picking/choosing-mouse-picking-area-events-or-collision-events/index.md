@@ -1,8 +1,8 @@
 ---
 title: "Choosing Mouse Picking, Area Events or Collision Events"
-chapter: 10
+chapter: 7
 order: 1
-section: "10.1"
+section: "7.1"
 permalink: /interaction-and-picking/choosing-mouse-picking-area-events-or-collision-events/
 ---
 

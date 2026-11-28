@@ -1,8 +1,8 @@
 ---
 title: "Building a Click-to-Inspect Evidence Panel"
-chapter: 10
+chapter: 7
 order: 9
-section: "10.9"
+section: "7.9"
 permalink: /interaction-and-picking/building-a-click-to-inspect-evidence-panel/
 ---
 

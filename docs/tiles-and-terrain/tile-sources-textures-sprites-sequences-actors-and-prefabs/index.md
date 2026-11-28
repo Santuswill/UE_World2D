@@ -1,8 +1,8 @@
 ---
 title: "Tile Sources: Textures, Sprites, Sequences, Actors & Prefabs"
-chapter: 4
+chapter: 6
 order: 3
-section: "4.3"
+section: "6.3"
 permalink: /tiles-and-terrain/tile-sources-textures-sprites-sequences-actors-and-prefabs/
 ---
 

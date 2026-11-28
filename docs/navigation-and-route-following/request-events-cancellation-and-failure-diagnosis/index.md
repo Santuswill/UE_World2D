@@ -1,8 +1,8 @@
 ---
 title: "Request Events, Cancellation & Failure Diagnosis"
-chapter: 6
+chapter: 10
 order: 8
-section: "6.8"
+section: "10.8"
 permalink: /navigation-and-route-following/request-events-cancellation-and-failure-diagnosis/
 ---
 

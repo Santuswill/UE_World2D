@@ -1,8 +1,8 @@
 ---
 title: "Framing, View Width & Pixel Size"
-chapter: 11
+chapter: 4
 order: 2
-section: "11.2"
+section: "4.2"
 permalink: /cameras-and-map-views/framing-view-width-and-pixel-size/
 ---
 

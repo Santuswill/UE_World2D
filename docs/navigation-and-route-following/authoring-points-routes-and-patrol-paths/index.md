@@ -1,10 +1,12 @@
 ---
 title: "Authoring Points, Routes & Patrol Paths"
-chapter: 6
+chapter: 10
 order: 2
-section: "6.2"
+section: "10.2"
 permalink: /navigation-and-route-following/authoring-points-routes-and-patrol-paths/
 ---
+
+In <code class="name">PF_FirstScene</code>, place a guard beside Floor and draw three route points that it can reach. Keep the first path on open ground so a blocked move is easy to distinguish from a wrong reference.
 
 Use a Point for a destination and a Route for an ordered series of positions. In the <strong class="w2d">Prefab</strong>, create a Route and place its points along the path the agent should follow. The points are local to the Route object. Moving the Route moves the path as a group.
 

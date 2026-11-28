@@ -1,8 +1,8 @@
 ---
 title: "Configuring Senses & Filtering Targets"
-chapter: 7
+chapter: 11
 order: 4
-section: "7.4"
+section: "11.4"
 permalink: /ai-perception/configuring-senses-and-filtering-targets/
 ---
 

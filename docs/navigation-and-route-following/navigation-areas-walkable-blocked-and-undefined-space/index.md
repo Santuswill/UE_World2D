@@ -1,8 +1,8 @@
 ---
 title: "Navigation Areas: Walkable, Blocked & Undefined Space"
-chapter: 6
+chapter: 10
 order: 1
-section: "6.1"
+section: "10.1"
 permalink: /navigation-and-route-following/navigation-areas-walkable-blocked-and-undefined-space/
 ---
 

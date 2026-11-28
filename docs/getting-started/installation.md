@@ -29,7 +29,7 @@ Right-click an empty spot in the <strong class="ue">Content Browser</strong>. If
 </aside>
 
 <figure class="guide-figure guide-figure--screenshot" id="fig-1.1-01">
-  <a href="{{ '/assets/images/getting-started/fig-1.1-01.png' | relative_url }}" aria-label="View the World2D asset menu at full size"><img src="{{ '/assets/images/getting-started/fig-1.1-01.png' | relative_url }}" width="686" height="483" alt="The Content Browser menu with World2D selected and asset types such as World2D Prefab and World2D Sequence listed on the right."></a>
+  <a href="{{ '/assets/images/getting-started/fig-1.1-01.png' | relative_url }}" style="width: calc(min(100%, 686px) * 2 / 3);" aria-label="View the World2D asset menu at full size"><img src="{{ '/assets/images/getting-started/fig-1.1-01.png' | relative_url }}" width="686" height="483" alt="The Content Browser menu with World2D selected and asset types such as World2D Prefab and World2D Sequence listed on the right."></a>
   <figcaption><code class="figure-id">FIG-1.1-01</code> World2D in the Content Browser asset menu.</figcaption>
 </figure>
 

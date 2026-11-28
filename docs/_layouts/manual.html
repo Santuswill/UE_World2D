@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>{{ page.title | escape }} · {{ site.title | escape }}</title>
+  <link rel="stylesheet" href="{{ '/assets/manual.css' | relative_url }}">
+</head>
+<body>
+  {% assign sections = site.pages | where: "chapter", page.chapter | sort: "order" %}
+  {% assign chapter_home = sections | first %}
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead"><div class="mast-inner">
+    <a class="brand" href="{{ '/' | relative_url }}">World2D</a><span class="site-label">Documentation</span>
+    <a class="repo" href="https://github.com/Santuswill/UE_World2D">GitHub ↗</a>
+  </div></header>
+  <div class="shell">
+    <nav class="chapters" aria-label="Chapter navigation">
+      <a class="chapter-name" href="{{ chapter_home.url | relative_url }}"{% if page.order == 0 %} aria-current="page"{% endif %}>{{ page.chapter }}. {{ chapter_home.title }}</a>
+      <ol>
+        {% for item in sections %}
+          {% if item.order > 0 %}<li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}><span>{{ item.chapter }}.{{ item.order }}</span>{{ item.title | escape }}</a></li>{% endif %}
+        {% endfor %}
+      </ol>
+    </nav>
+    <main id="main" tabindex="-1">
+      <h1>{% if page.order > 0 %}{{ page.chapter }}.{{ page.order }} · {% endif %}{{ page.title | escape }}</h1>
+      <article>{{ content }}</article>
+      <nav class="pager" aria-label="Adjacent pages">
+        {% for item in sections %}
+          {% if item.url == page.url %}
+            {% unless forloop.first %}
+              {% assign prev_index = forloop.index0 | minus: 1 %}{% assign prev_page = sections[prev_index] %}
+              <a rel="prev" href="{{ prev_page.url | relative_url }}"><small>← Previous</small>{{ prev_page.title | escape }}</a>
+            {% endunless %}
+            {% unless forloop.last %}
+              {% assign next_page = sections[forloop.index] %}
+              <a rel="next" href="{{ next_page.url | relative_url }}"><small>Next →</small>{{ next_page.title | escape }}</a>
+            {% endunless %}
+          {% endif %}
+        {% endfor %}
+      </nav>
+    </main>
+  </div>
+</body>
+</html>

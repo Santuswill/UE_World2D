@@ -1,0 +1,11 @@
+title: World2D Documentation
+url: https://santuswill.github.io
+baseurl: /UE_World2D
+markdown: kramdown
+kramdown:
+  input: GFM
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: manual

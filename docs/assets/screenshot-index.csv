@@ -1,6 +1,6 @@
 ﻿ID,Page,建议配图
 FIG-1-01,https://santuswill.github.io/UE_World2D/getting-started/#fig-1-01,使用 1.2 的实际试玩画面。让玩家靠在墙的左侧，用一个向上的箭头标出贴墙滑动的方向。
-FIG-1.1-01,https://santuswill.github.io/UE_World2D/getting-started/installation/#fig-1.1-01,左图展开工程目录，在同一层看到 .uproject 和 Plugins，并展开到 World2D.uplugin；右图圈出内容浏览器空白处右键菜单中的 World2D。
+FIG-1.1-01,https://santuswill.github.io/UE_World2D/getting-started/installation/#fig-1.1-01,已配图：内容浏览器右键菜单中的 World2D 资产类型。
 FIG-1.1-02,https://santuswill.github.io/UE_World2D/getting-started/installation/#fig-1.1-02,左侧选中 Plugins → World2D，右侧保留九个分类标题；只展开 Layers → Layer Groups → Default，标出下一节会用到的 Background 和 World。
 FIG-1.2-01,https://santuswill.github.io/UE_World2D/getting-started/first-scene/#fig-1.2-01,在 Prefab 上栏圈出 Prefab Settings，并标出右侧 Details 中 Plane 的 Top XY。
 FIG-1.2-02,https://santuswill.github.io/UE_World2D/getting-started/first-scene/#fig-1.2-02,选中 Floor，显示空的 Texture、1000 × 600 的 Draw Size、Tint 和蓝色地面。

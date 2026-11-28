@@ -64,6 +64,8 @@ th { background: var(--panel); }
 .guide-figure a { display: block; width: fit-content; max-width: 100%; cursor: zoom-in; }
 .guide-figure img { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: .4rem; box-sizing: border-box; }
 .guide-figure figcaption { margin-top: .45rem; color: var(--muted); font-size: .92rem; }
+.guide-figure--screenshot { text-align: center; }
+.guide-figure--screenshot a { margin-inline: auto; }
 .pager { display: flex; justify-content: space-between; gap: 1.4rem; margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--line); }
 .pager a { max-width: 48%; }
 .pager small { display: block; }

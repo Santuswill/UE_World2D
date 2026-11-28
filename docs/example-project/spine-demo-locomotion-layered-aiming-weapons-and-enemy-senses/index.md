@@ -8,6 +8,10 @@ permalink: /example-project/spine-demo-locomotion-layered-aiming-weapons-and-ene
 
 Use the Spine character to trace locomotion, aim and equipment from the animation graph through the projectile Blueprint.
 
+<figure class="guide-figure guide-figure--screenshot" id="fig-13.5-01">
+  <a href="{{ '/assets/images/example-project/orbital-relay.png' | relative_url }}" style="width: 100%;"><img src="{{ '/assets/images/example-project/orbital-relay.png' | relative_url }}" width="1920" height="1080" style="width: 100%; height: auto;" alt="The player fires at a flying dragon beside a supply crate in Orbital Relay."></a>
+</figure>
+
 <h2 id="inspect-the-player-and-enemy-blueprints">Inspect the player and enemy Blueprints</h2>
 
 Open `Content/Levels/Spine/L_Spine` and its layout, `PF_Spine`.
@@ -17,5 +21,3 @@ Open `Content/Levels/Spine/L_Spine` and its layout, `PF_Spine`.
 | Locomotion and aiming | `ABP_Spine_Player`, `BP_Spine_Player` | Hold aim on one point while walking backward. Compare the legs, aiming arm and muzzle direction. |
 | Weapon and projectile | `BP_Spine_Player`, `BP_Spine_GunBullet` | Follow the weapon attachment and the swept hit while firing on the move. |
 | Patrol, detection and pursuit | `BP_Spine_Dragon`, `BP_Spine_Dragon_Fly` | Compare how ground and flying enemies reach the player. Try the extraction arrow before and after clearing them. |
-
-<div id="fig-13.5-01"></div>

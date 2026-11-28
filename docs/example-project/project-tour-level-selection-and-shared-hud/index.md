@@ -8,13 +8,15 @@ permalink: /example-project/project-tour-level-selection-and-shared-hud/
 
 All paths below start at the World2DDemo <code class="name">Content</code> folder.
 
+<figure class="guide-figure guide-figure--screenshot" id="fig-13.1-01">
+  <a href="{{ '/assets/images/example-project/level-select.png' | relative_url }}" style="width: 100%;"><img src="{{ '/assets/images/example-project/level-select.png' | relative_url }}" width="1920" height="1080" style="width: 100%; height: auto;" alt="The World2D level selection menu lists the four playable demos."></a>
+</figure>
+
 <h2 id="find-the-level-menu-and-shared-hud">Find the level menu and shared HUD</h2>
 
 Open <code class="name">StartMenu/L_StartMenu_LevelSelect</code>, the project’s startup map. <code class="name">StartMenu/BP_StartMenu_Controller</code> creates the selection menu. Open <code class="name">StartMenu/WBP_StartMenu_LevelSelect</code> to find the four playable map references. For the hover description, follow <code class="name">StartMenu/WBP_LevelButton</code> to <code class="name">StartMenu/WBP_StartMenu_LevelTooltip</code>.
 
 The shared HUD is <code class="name">Shared/WBP_LevelHUD</code>. Look there for the common instructions and Retry/Levels controls. Look in the selected level’s controller for its task text and starting <strong class="w2d">Prefab</strong>. That division lets a new level supply its own goal while keeping navigation familiar.
-
-<div id="fig-13.1-01"></div>
 
 <h2 id="find-a-feature-in-the-demo">Find a feature in the demo</h2>
 

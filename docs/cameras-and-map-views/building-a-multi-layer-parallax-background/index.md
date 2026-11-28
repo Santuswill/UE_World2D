@@ -7,7 +7,7 @@ permalink: /rendering-and-visuals/building-a-multi-layer-parallax-background/
 ---
 Keep the camera following the player from the previous lesson. In Project Settings → Plugins → World2D → Layers, add three background layers behind the world artwork in the active Layer Group. Give clouds a horizontal Parallax Factor of 0.1, distant islands 0.35 and near islands 0.75. Leave the normal world layer at 1.
 
-Open <code class="name">PF_FirstScene</code>. Add one Tiled Texture on each of those layers and give each strip a recognizable feature. Enable Repeat X and leave Draw Size X at 0 for an unlimited horizontal strip. For tile size and clipping, see <a href="{{ '/rendering-and-visuals/tiled-textures-repetition-clipping-and-unlimited-axes/' | relative_url }}">3.5 · Tiled Textures: Repetition, Clipping &amp; Unlimited Axes</a>.
+Open <code class="name">PF_FirstScene</code>. Add one Tiled Texture on each of those layers and give each strip a recognizable feature. Enable Repeat X and leave Draw Size X at 0 for an unlimited horizontal strip. For tile size and clipping, see <a href="{{ '/rendering-and-visuals/tiled-textures-repetition-clipping-and-unlimited-axes/' | relative_url }}#repeat-and-clip-a-texture">3.4 · Tiled Textures &amp; Clipping</a>.
 
 Enable parallax on the active World2D Camera and walk sideways past Wall. The near islands should travel across the screen faster than the clouds. As a comparison, set the three horizontal factors to 1: the strips should now move together. Keep Wall and its collider on the normal world layer.
 

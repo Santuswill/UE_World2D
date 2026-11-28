@@ -57,4 +57,7 @@ Open <strong class="ue">Edit</strong> → <strong class="ue">Project Settings</s
 - <strong class="w2d">Tile Editor</strong> — Change the spacing, color, and thickness of the tile editor’s grid lines.
 - <strong class="w2d">Fallback</strong> — Choose the axis World2D sorts objects along when their layer name has no sorting rule.
 
-<p class="illustration" id="fig-1.1-02" lang="zh-CN"><code class="figure-id">FIG-1.1-02</code> （建议配图：左侧选中 Plugins → World2D，右侧保留九个分类标题；只展开 Layers → Layer Groups → Default，标出下一节会用到的 Background 和 World。）</p>
+<figure class="guide-figure guide-figure--screenshot" id="fig-1.1-02">
+  <a href="{{ '/assets/images/getting-started/fig-1.1-02.png' | relative_url }}" style="width: 100%;" aria-label="View the World2D project settings at full size"><img src="{{ '/assets/images/getting-started/fig-1.1-02.png' | relative_url }}" width="1920" height="1039" style="width: 100%; height: auto;" alt="Unreal Engine Project Settings with World2D selected and the Default layer group expanded to show its layers, including Background and World."></a>
+  <figcaption><code class="figure-id">FIG-1.1-02</code> The Default layer group in World2D project settings.</figcaption>
+</figure>

@@ -9,44 +9,25 @@ Build levels in the <strong class="w2d">Prefab Editor</strong>, animate characte
 
 <p><a class="start-link" href="{{ '/getting-started/' | relative_url }}">Getting Started →</a></p>
 
-## Key Features
-
-### Dedicated 2D Rendering
-
-- <strong class="w2d">2D Rendering Pipeline</strong> — Draw sprites, tiles, and animated characters directly in the game viewport.
-- <strong class="w2d">Draw Order & Occlusion</strong> — Control visibility with layers, sorting rules, and painted occlusion regions.
-- <strong class="w2d">2D Lighting</strong> — Light scenes with ambient light, local lights, shadows, and emissive artwork.
-- <strong class="w2d">Scrolling Backgrounds</strong> — Build seamless parallax layers with repeating textures.
+<h2 id="key-features"><span id="browse-by-system">Key Features</span></h2>
 
 ### Integrated 2D Development
 
-- <strong class="w2d">Prefab Editor</strong> — Compose reusable levels from artwork, Actors, and interactive regions.
-- <strong class="w2d">Tiles & Terrain</strong> — Paint maps with terrain rules, weighted variations, and per-tile collision.
-- <strong class="w2d">Animation</strong> — Drive directional sprites, blends, state machines, and one-shot actions from Blueprints.
-- <strong class="w2d">Spine Support</strong> — Blend skeletal animations, layer actions, and attach equipment with World2DSpine.
-- <strong class="w2d">Collision & Movement</strong> — Build top-down movement, side-view jumps, and one-way platforms.
-- <strong class="w2d">Navigation & Perception</strong> — Give characters patrol routes, roaming areas, sight, and hearing.
-- <strong class="w2d">Cameras & Minimaps</strong> — Frame the action and show the same world in a live minimap.
-- <strong class="w2d">Checkpoints</strong> — Save and restore Prefab instance state, including collected items and defeated enemies.
+- <a href="{{ '/prefabs/' | relative_url }}"><strong class="w2d">Prefab Editor</strong></a> — Compose reusable levels from artwork, Actors, and interactive regions.
+- <a href="{{ '/collision-and-movement/' | relative_url }}"><strong class="w2d">Collision &amp; Movement</strong></a> — Build top-down movement, side-view jumps, and one-way platforms.
+- <a href="{{ '/tiles-and-terrain/' | relative_url }}"><strong class="w2d">Tiles &amp; Terrain</strong></a> — Paint maps with terrain rules, weighted variations, and per-tile collision.
+- <a href="{{ '/animation/sprite-and-sequence/' | relative_url }}"><strong class="w2d">Animation</strong></a> — Drive directional sprites, blends, state machines, and one-shot actions from Blueprints.
+- <a href="{{ '/animation/spine/' | relative_url }}"><strong class="w2d">Spine Support</strong></a> — Blend skeletal animations, layer actions, and attach equipment with World2DSpine.
+- <a href="{{ '/navigation-and-route-following/' | relative_url }}"><strong class="w2d">Navigation</strong></a> &amp; <a href="{{ '/ai-perception/' | relative_url }}"><strong class="w2d">Perception</strong></a> — Give characters patrol routes, roaming areas, sight, and hearing.
+- <a href="{{ '/prefabs/saving-instance-state-and-building-checkpoints/' | relative_url }}"><strong class="w2d">Checkpoints</strong></a> — Save and restore Prefab instance state, including collected items and defeated enemies.
 
-## Browse by System
+### Dedicated 2D Rendering
 
-Start with <code class="name">PF_FirstScene</code> from Getting Started. Open it again in Prefabs to learn the editor, then use the same floor, wall and player to try rendering, camera follow and collision.
-
-- <a href="{{ '/getting-started/' | relative_url }}">1. Getting Started</a>
-- <a href="{{ '/prefabs/' | relative_url }}">2. Prefabs</a>
-- <a href="{{ '/rendering-and-visuals/' | relative_url }}">3. Rendering &amp; Visuals</a>
-- <a href="{{ '/cameras-and-map-views/' | relative_url }}">4. Cameras &amp; Map Views</a>
-- <a href="{{ '/collision-and-movement/' | relative_url }}">5. Collision &amp; Movement</a>
-- <a href="{{ '/tiles-and-terrain/' | relative_url }}">6. Tiles &amp; Terrain</a>
-- <a href="{{ '/interaction-and-picking/' | relative_url }}">7. Interaction &amp; Picking</a>
-- <a href="{{ '/animation/' | relative_url }}">8. Animation</a>
-- <a href="{{ '/lighting/' | relative_url }}">9. Lighting</a>
-- <a href="{{ '/navigation-and-route-following/' | relative_url }}">10. Navigation &amp; Route Following</a>
-- <a href="{{ '/ai-perception/' | relative_url }}">11. AI Perception</a>
-- <a href="{{ '/tools-and-diagnostics/' | relative_url }}">12. Tools &amp; Diagnostics</a>
-- <a href="{{ '/example-project/' | relative_url }}">13. Example Project</a>
-- <a href="{{ '/reference/' | relative_url }}">14. Reference</a>
+- <a href="{{ '/rendering-and-visuals/' | relative_url }}"><strong class="w2d">2D Rendering Pipeline</strong></a> — Draw sprites, tiles, and animated characters directly in the game viewport.
+- <a href="{{ '/rendering-and-visuals/layers-sorting-and-draw-order/' | relative_url }}"><strong class="w2d">Draw Order &amp; Occlusion</strong></a> — Control visibility with layers, sorting rules, and painted occlusion regions.
+- <a href="{{ '/cameras-and-map-views/' | relative_url }}"><strong class="w2d">Cameras &amp; Minimaps</strong></a> — Frame the action and show the same world in a live minimap.
+- <a href="{{ '/rendering-and-visuals/building-a-multi-layer-parallax-background/' | relative_url }}"><strong class="w2d">Scrolling Backgrounds</strong></a> — Build seamless parallax layers with repeating textures.
+- <a href="{{ '/lighting/' | relative_url }}"><strong class="w2d">2D Lighting</strong></a> — Light scenes with ambient light, local lights, shadows, and emissive artwork.
 
 ## Explore the Examples
 

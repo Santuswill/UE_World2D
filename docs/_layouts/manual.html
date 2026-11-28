@@ -18,7 +18,7 @@
     <nav class="chapters" aria-label="Chapter navigation">
       <details class="chapter-menu">
         <summary>Contents</summary>
-        <a class="nav-home" href="{{ '/' | relative_url }}#browse-by-system">Browse by system</a>
+        <a class="nav-home" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
         {% for ch in chapters %}
           <a class="chapter-name" href="{{ ch.url | relative_url }}"{% if page.url == ch.url %} aria-current="page"{% endif %}>{{ ch.chapter }}. {{ ch.title | escape }}</a>
           {% if ch.chapter == page.chapter %}

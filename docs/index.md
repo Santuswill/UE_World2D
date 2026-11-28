@@ -28,3 +28,26 @@ Build levels in the <strong class="w2d">Prefab Editor</strong>, animate characte
 - <strong class="w2d">Navigation & Perception</strong> — Give characters patrol routes, roaming areas, sight, and hearing.
 - <strong class="w2d">Cameras & Minimaps</strong> — Frame the action and show the same world in a live minimap.
 - <strong class="w2d">Checkpoints</strong> — Save and restore Prefab instance state, including collected items and defeated enemies.
+
+## Browse by System
+
+- <a href="{{ '/getting-started/' | relative_url }}">1. Getting Started</a>
+- <a href="{{ '/rendering-and-visuals/' | relative_url }}">2. Rendering &amp; Visuals</a>
+- <a href="{{ '/prefabs/' | relative_url }}">3. Prefabs</a>
+- <a href="{{ '/tiles-and-terrain/' | relative_url }}">4. Tiles &amp; Terrain</a>
+- <a href="{{ '/collision-and-movement/' | relative_url }}">5. Collision &amp; Movement</a>
+- <a href="{{ '/navigation-and-route-following/' | relative_url }}">6. Navigation &amp; Route Following</a>
+- <a href="{{ '/ai-perception/' | relative_url }}">7. AI Perception</a>
+- <a href="{{ '/animation/' | relative_url }}">8. Animation</a>
+- <a href="{{ '/lighting/' | relative_url }}">9. Lighting</a>
+- <a href="{{ '/interaction-and-picking/' | relative_url }}">10. Interaction &amp; Picking</a>
+- <a href="{{ '/cameras-and-map-views/' | relative_url }}">11. Cameras &amp; Map Views</a>
+- <a href="{{ '/tools-and-diagnostics/' | relative_url }}">12. Tools &amp; Diagnostics</a>
+- <a href="{{ '/example-project/' | relative_url }}">13. Example Project</a>
+- <a href="{{ '/reference/' | relative_url }}">14. Reference</a>
+
+## Explore the Examples
+
+<a href="{{ '/example-project/platformer-tile-collision-gravity-flight-and-checkpoints/' | relative_url }}">Platformer</a> · <a href="{{ '/example-project/roguelike-waves-pickups-upgrades-and-minimap/' | relative_url }}">Roguelike</a> · <a href="{{ '/example-project/detective-story-image-regions-evidence-data-and-cursor-lighting/' | relative_url }}">Detective Story</a> · <a href="{{ '/example-project/spine-demo-locomotion-layered-aiming-weapons-and-enemy-senses/' | relative_url }}">Spine</a>
+
+Find a Blueprint call in the <a href="{{ '/reference/blueprint-node-index/' | relative_url }}">node index</a> or a notification in the <a href="{{ '/reference/blueprint-event-index/' | relative_url }}">event index</a>. For skeletal animation, check <a href="{{ '/animation/spine/extension-setup-supported-versions-and-asset-import/' | relative_url }}">Spine exports and runtime availability</a>.

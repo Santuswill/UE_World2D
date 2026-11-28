@@ -16,19 +16,31 @@
   </div></header>
   <div class="shell">
     <nav class="chapters" aria-label="Chapter navigation">
-      <a class="nav-home" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
-      {% for chapter_home in chapters %}
-      {% assign sections = site.pages | where: "chapter", chapter_home.chapter | sort: "order" %}
-      <a class="chapter-name" href="{{ chapter_home.url | relative_url }}"{% if page.url == chapter_home.url %} aria-current="page"{% endif %}>{{ chapter_home.chapter }}. {{ chapter_home.title | escape }}</a>
-      <ol>
-        {% for item in sections %}
-          {% if item.order > 0 %}<li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}><span>{{ item.chapter }}.{{ item.order }}</span>{{ item.title | escape }}</a></li>{% endif %}
+      <details class="chapter-menu">
+        <summary>Contents</summary>
+        <a class="nav-home" href="{{ '/' | relative_url }}#browse-by-system">Browse by system</a>
+        {% for ch in chapters %}
+          <a class="chapter-name" href="{{ ch.url | relative_url }}"{% if page.url == ch.url %} aria-current="page"{% endif %}>{{ ch.chapter }}. {{ ch.title | escape }}</a>
+          {% if ch.chapter == page.chapter %}
+            {% assign sections = site.pages | where: "chapter", ch.chapter | sort: "order" %}
+            {% assign active_parts = page.section | split: "." %}
+            <ol>
+            {% for item in sections %}
+              {% if item.order > 0 %}
+                {% assign parts = item.section | split: "." %}
+                {% if parts.size < 3 or active_parts[1] == parts[1] %}
+                  <li{% if parts.size == 3 %} class="subtopic"{% endif %}><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}><span>{% if item.section %}{{ item.section }}{% else %}{{ item.chapter }}.{{ item.order }}{% endif %}</span>{{ item.title | escape }}</a></li>
+                {% endif %}
+              {% endif %}
+            {% endfor %}
+            </ol>
+          {% endif %}
         {% endfor %}
-      </ol>
-      {% endfor %}
+      </details>
+      <script>if (window.matchMedia('(min-width: 48.01rem)').matches) document.querySelector('.chapter-menu').open = true;</script>
     </nav>
     <main id="main" tabindex="-1">
-      <h1>{% if page.chapter and page.order > 0 %}{{ page.chapter }}.{{ page.order }} · {% endif %}{{ page.title | escape }}</h1>
+      <h1>{% if page.chapter and page.order > 0 %}{% if page.section %}{{ page.section }}{% else %}{{ page.chapter }}.{{ page.order }}{% endif %} · {% endif %}{{ page.title | escape }}</h1>
       <article>{{ content }}</article>
       {% if page.chapter %}
       {% assign sections = site.pages | where: "chapter", page.chapter | sort: "order" %}
@@ -38,10 +50,22 @@
             {% unless forloop.first %}
               {% assign prev_index = forloop.index0 | minus: 1 %}{% assign prev_page = sections[prev_index] %}
               <a rel="prev" href="{{ prev_page.url | relative_url }}"><small>← Previous</small>{{ prev_page.title | escape }}</a>
+            {% else %}
+              {% assign earlier = page.chapter | minus: 1 %}
+              {% if earlier > 0 %}
+                {% assign earlier_pages = site.pages | where: "chapter", earlier | sort: "order" %}
+                {% assign last_page = earlier_pages | last %}
+                <a rel="prev" href="{{ last_page.url | relative_url }}"><small>← Previous</small>{{ last_page.title | escape }}</a>
+              {% endif %}
             {% endunless %}
             {% unless forloop.last %}
               {% assign next_page = sections[forloop.index] %}
               <a rel="next" href="{{ next_page.url | relative_url }}"><small>Next →</small>{{ next_page.title | escape }}</a>
+            {% else %}
+              {% assign following = page.chapter | plus: 1 %}
+              {% assign next_chapters = chapters | where: "chapter", following %}
+              {% assign next_chapter = next_chapters | first %}
+              {% if next_chapter %}<a rel="next" href="{{ next_chapter.url | relative_url }}"><small>Next chapter →</small>{{ next_chapter.title | escape }}</a>{% endif %}
             {% endunless %}
           {% endif %}
         {% endfor %}

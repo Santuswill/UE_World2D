@@ -28,7 +28,7 @@ Right-click an empty spot in the <strong class="ue">Content Browser</strong>. If
 
 </aside>
 
-<p class="illustration" lang="zh-CN">（建议配图：左图展开工程目录，在同一层看到 .uproject 和 Plugins，并展开到 World2D.uplugin；右图圈出内容浏览器空白处右键菜单中的 World2D。）</p>
+<p class="illustration" id="fig-1.1-01" lang="zh-CN"><code class="figure-id">FIG-1.1-01</code> （建议配图：左图展开工程目录，在同一层看到 .uproject 和 Plugins，并展开到 World2D.uplugin；右图圈出内容浏览器空白处右键菜单中的 World2D。）</p>
 
 ## Which plugins does World2D use?
 
@@ -54,4 +54,4 @@ Open <strong class="ue">Edit</strong> → <strong class="ue">Project Settings</s
 - <strong class="w2d">Tile Editor</strong> — Change the spacing, color, and thickness of the tile editor’s grid lines.
 - <strong class="w2d">Fallback</strong> — Choose the axis World2D sorts objects along when their layer name has no sorting rule.
 
-<p class="illustration" lang="zh-CN">（建议配图：左侧选中 Plugins → World2D，右侧保留九个分类标题；只展开 Layers → Layer Groups → Default，标出下一节会用到的 Background 和 World。）</p>
+<p class="illustration" id="fig-1.1-02" lang="zh-CN"><code class="figure-id">FIG-1.1-02</code> （建议配图：左侧选中 Plugins → World2D，右侧保留九个分类标题；只展开 Layers → Layer Groups → Default，标出下一节会用到的 Background 和 World。）</p>

@@ -31,7 +31,11 @@ The <strong class="ue">Pawn</strong>'s <code>Direct</code> → <code>Image</code
 
 If the collision preset is grayed out, turn off <strong class="w2d">Use Asset Settings</strong> in the <strong class="w2d">Collision</strong> section first. Above the Prefab viewport, turn on <strong class="w2d">Collision Shapes</strong>. The pale wall should have a collision outline and the blue floor should have none. Click <strong class="ue">Save</strong>.
 
-<p class="illustration" lang="zh-CN">（建议配图：第一张圈出上栏 Prefab Settings 和右侧 Details → Prefab → Plane 的 Top XY。第二张选中 Floor，保留 Texture 为 None、Draw Size 为 1000 × 600、Tint 色块和蓝色地面。第三张选中 Wall，拍到同级的两个对象、墙的碰撞轮廓和右侧 BlockAll。）</p>
+<p class="illustration" id="fig-1.2-01" lang="zh-CN"><code class="figure-id">FIG-1.2-01</code> （建议配图：在 Prefab 上栏圈出 Prefab Settings，并标出右侧 Details 中 Plane 的 Top XY。）</p>
+
+<p class="illustration" id="fig-1.2-02" lang="zh-CN"><code class="figure-id">FIG-1.2-02</code> （建议配图：选中 Floor，显示空的 Texture、1000 × 600 的 Draw Size、Tint 和蓝色地面。）</p>
+
+<p class="illustration" id="fig-1.2-03" lang="zh-CN"><code class="figure-id">FIG-1.2-03</code> （建议配图：选中 Wall，显示与 Floor 同级的对象、墙的碰撞轮廓和 BlockAll。）</p>
 
 ## Make the player
 
@@ -47,7 +51,9 @@ If the collision preset is grayed out, turn off <strong class="w2d">Use Asset Se
 
 With <strong class="w2d">World2D Component</strong> selected, open <strong class="w2d">World2DCommon</strong> in <strong class="ue">Details</strong>. Set <strong class="w2d">Draw Size</strong> to `(40, 40)`, <strong class="w2d">Pivot</strong> to `(0.5, 0.5)`, and <strong class="w2d">Tint</strong> to bright green. Keep <strong class="w2d">Size Mode</strong> at `World Units` and <strong class="w2d">Layer Name</strong> at <code class="name">World</code>. The square is now centered on the Pawn's circular collision shape.
 
-<p class="illustration" lang="zh-CN">（建议配图：在 Pawn 蓝图的 Components 树中选中碰撞根下的 World2D Component。右侧展开 Source，标出 Direct、Image 和空的 Texture；展开 World2DCommon，标出 40 × 40 的 Draw Size、居中 Pivot 和绿色 Tint。配一张试玩时绿色方块位于蓝色地面上的小图。）</p>
+<p class="illustration" id="fig-1.2-04" lang="zh-CN"><code class="figure-id">FIG-1.2-04</code> （建议配图：在 Pawn 蓝图的 Components 树中选中碰撞根下的 World2D Component。右侧展开 Source，标出 Direct、Image 和空的 Texture；展开 World2DCommon，标出 40 × 40 的 Draw Size、居中 Pivot 和绿色 Tint。）</p>
+
+<p class="illustration" id="fig-1.2-05" lang="zh-CN"><code class="figure-id">FIG-1.2-05</code> （建议配图：试玩时显示绿色方块位于蓝色地面上。）</p>
 
 ## Connect WASD
 
@@ -64,7 +70,7 @@ In the <strong class="ue">Content Browser</strong>, right-click and choose <stro
 
 Open <code class="name">BP_FirstScenePawn</code> and switch to <strong class="ue">Event Graph</strong>. Right-click the graph, search for <code class="name">IA_FirstSceneMove</code>, and add its input event. Drag <strong class="w2d">World2D Movement</strong> from <strong class="ue">Components</strong> into the graph. Drag from its blue pin and choose <strong class="w2d">Add Movement Input 2D</strong>. Connect <strong class="ue">Triggered</strong> to the white execution input and <strong class="ue">Action Value</strong> to <strong class="w2d">Direction</strong>. Leave <strong class="w2d">Scale Value</strong> at `1`. Click <strong class="ue">Compile</strong>, then <strong class="ue">Save</strong>.
 
-<p class="illustration" lang="zh-CN">（建议配图：左边展开 S 键的两个修饰器，右边放玩家蓝图接线，完整显示 Triggered、Action Value、Direction 和 Target。）</p>
+<p class="illustration" id="fig-1.2-06" lang="zh-CN"><code class="figure-id">FIG-1.2-06</code> （建议配图：左边展开 S 键的两个修饰器，右边放玩家蓝图接线，完整显示 Triggered、Action Value、Direction 和 Target。）</p>
 
 ## Start the scene
 
@@ -75,7 +81,7 @@ In the <strong class="ue">Content Browser</strong>, create a <strong class="ue">
 | Then 0 | Call <strong class="ue">Add Mapping Context</strong> on the <strong class="ue">Enhanced Input Local Player Subsystem</strong>. Use <code class="name">IMC_FirstScene</code> with priority `0`. |
 | Then 1 | Call <strong class="w2d">Spawn World 2D Prefab</strong>. Choose <code class="name">PF_FirstScene</code>, set <strong class="w2d">Origin</strong> to `(0, 0, 0)`, and leave <strong class="w2d">Scale</strong> at `1`. |
 
-<p class="illustration" lang="zh-CN">（建议配图：展示完整的 BeginPlay 蓝图，让读者能直接看到两条执行线、Mapping Context 和 Prefab 资产。）</p>
+<p class="illustration" id="fig-1.2-07" lang="zh-CN"><code class="figure-id">FIG-1.2-07</code> （建议配图：展示完整的 BeginPlay 蓝图，让读者能直接看到两条执行线、Mapping Context 和 Prefab 资产。）</p>
 
 1. Compile and save the controller. Create a <strong class="ue">Blueprint Class</strong> with <strong class="ue">GameModeBase</strong> as its parent and name it <code class="name">GM_FirstScene</code>. Open it and click <strong class="ue">Class Defaults</strong>. In <strong class="ue">Details</strong>, set <strong class="ue">Default Pawn Class</strong> to <code class="name">BP_FirstScenePawn</code> and <strong class="ue">Player Controller Class</strong> to <code class="name">BP_FirstSceneController</code>. Compile and save.
 2. In the <strong class="ue">Level Editor</strong>, choose <strong class="ue">File → New Level → Empty Level</strong>. Drag a <strong class="ue">Player Start</strong> from <strong class="ue">Place Actors</strong> into the level. Select it and set <strong class="ue">Details → Transform → Location</strong> to `(0, 0, 0)`.

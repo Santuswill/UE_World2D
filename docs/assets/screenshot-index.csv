@@ -1,0 +1,66 @@
+﻿ID,Page,建议配图
+FIG-1-01,https://santuswill.github.io/UE_World2D/getting-started/#fig-1-01,使用 1.2 的实际试玩画面。让玩家靠在墙的左侧，用一个向上的箭头标出贴墙滑动的方向。
+FIG-1.1-01,https://santuswill.github.io/UE_World2D/getting-started/installation/#fig-1.1-01,左图展开工程目录，在同一层看到 .uproject 和 Plugins，并展开到 World2D.uplugin；右图圈出内容浏览器空白处右键菜单中的 World2D。
+FIG-1.1-02,https://santuswill.github.io/UE_World2D/getting-started/installation/#fig-1.1-02,左侧选中 Plugins → World2D，右侧保留九个分类标题；只展开 Layers → Layer Groups → Default，标出下一节会用到的 Background 和 World。
+FIG-1.2-01,https://santuswill.github.io/UE_World2D/getting-started/first-scene/#fig-1.2-01,在 Prefab 上栏圈出 Prefab Settings，并标出右侧 Details 中 Plane 的 Top XY。
+FIG-1.2-02,https://santuswill.github.io/UE_World2D/getting-started/first-scene/#fig-1.2-02,选中 Floor，显示空的 Texture、1000 × 600 的 Draw Size、Tint 和蓝色地面。
+FIG-1.2-03,https://santuswill.github.io/UE_World2D/getting-started/first-scene/#fig-1.2-03,选中 Wall，显示与 Floor 同级的对象、墙的碰撞轮廓和 BlockAll。
+FIG-1.2-04,https://santuswill.github.io/UE_World2D/getting-started/first-scene/#fig-1.2-04,在 Pawn 蓝图的 Components 树中选中碰撞根下的 World2D Component。右侧展开 Source，标出 Direct、Image 和空的 Texture；展开 World2DCommon，标出 40 × 40 的 Draw Size、居中 Pivot 和绿色 Tint。
+FIG-1.2-05,https://santuswill.github.io/UE_World2D/getting-started/first-scene/#fig-1.2-05,试玩时显示绿色方块位于蓝色地面上。
+FIG-1.2-06,https://santuswill.github.io/UE_World2D/getting-started/first-scene/#fig-1.2-06,左边展开 S 键的两个修饰器，右边放玩家蓝图接线，完整显示 Triggered、Action Value、Direction 和 Target。
+FIG-1.2-07,https://santuswill.github.io/UE_World2D/getting-started/first-scene/#fig-1.2-07,展示完整的 BeginPlay 蓝图，让读者能直接看到两条执行线、Mapping Context 和 Prefab 资产。
+FIG-1.4-01,https://santuswill.github.io/UE_World2D/getting-started/assets-components-and-prefab-objects/#fig-1.4-01,并排展示两处操作。左侧在场景 Prefab 中选中 Wall，圈出 Tint；右侧在 Pawn 蓝图中选中 World2D Movement，圈出 Max Control Speed。
+FIG-2.1-01,https://santuswill.github.io/UE_World2D/rendering-and-visuals/the-world2d-component-and-its-visual-sources/#fig-2.1-01,选中 Actor 的 World2D Component，在右侧标出 Animation Mode、Source Type 和 Draw Size。
+FIG-2.2-01,https://santuswill.github.io/UE_World2D/rendering-and-visuals/images-sprites-and-source-regions/#fig-2.2-01,在 Sprite 编辑器里选中同一图集的一块，标出 Atlas Origin、Atlas Size 和 Draw Size。
+FIG-2.4-01,https://santuswill.github.io/UE_World2D/rendering-and-visuals/layers-sorting-and-draw-order/#fig-2.4-01,展开同一 Layer Group，显示两个 Layer 的顺序以及 World 层的排序轴。
+FIG-2.6-01,https://santuswill.github.io/UE_World2D/rendering-and-visuals/building-a-multi-layer-parallax-background/#fig-2.6-01,三层背景并排显示 Layer Name 与 Parallax Factor，附同一画面中的近、中、远景。
+FIG-2.7-01,https://santuswill.github.io/UE_World2D/rendering-and-visuals/occlusion-regions-and-showing-occluded-characters/#fig-2.7-01,在一张房屋图片上显示屋顶遮挡掩膜和角色走到屋顶后方的效果。
+FIG-2.9-01,https://santuswill.github.io/UE_World2D/rendering-and-visuals/sprite-and-sequence-sockets-and-attachments/#fig-2.9-01,在手部 socket 的预览中保留附属物，标出 socket 名称和当前帧。
+FIG-3.2-01,https://santuswill.github.io/UE_World2D/prefabs/the-prefab-editor-viewport-outliner-details-and-graph/#fig-3.2-01,同一 Prefab 选中 Door 时的 Outliner、视口和 Details，标出 Graph 和 Prefab Settings 的入口。
+FIG-3.4-01,https://santuswill.github.io/UE_World2D/prefabs/hierarchies-local-transforms-and-attachments/#fig-3.4-01,显示一个父对象、两个子对象的 Outliner 层级，选中子项并标出局部 Transform。
+FIG-3.5-01,https://santuswill.github.io/UE_World2D/prefabs/editing-objects-select-duplicate-focus-measure-and-drop-to-ground/#fig-3.5-01,并排显示 M 测量一段平台和 End 落地后的接触点，保留视口坐标。
+FIG-3.7-01,https://santuswill.github.io/UE_World2D/prefabs/spawning-a-prefab-from-blueprint/#fig-3.7-01,展示控制器 BeginPlay 到 Spawn World 2D Prefab 和保存返回实例的接线。
+FIG-3.8-01,https://santuswill.github.io/UE_World2D/prefabs/public-parameters-and-per-instance-overrides/#fig-3.8-01,并排显示模板中公开的参数和一个放置实例对该参数的覆盖。
+FIG-3.10-01,https://santuswill.github.io/UE_World2D/prefabs/prefab-graphs-object-events-and-instance-events/#fig-3.10-01,展示一个具体区域的事件和实例级监听事件，标出事件提供的源对象。
+FIG-3.13-01,https://santuswill.github.io/UE_World2D/prefabs/saving-instance-state-and-building-checkpoints/#fig-3.13-01,检查点蓝图中捕获状态、保存出生点、死亡时恢复状态的两段接线。
+FIG-4.1-01,https://santuswill.github.io/UE_World2D/tiles-and-terrain/from-source-art-to-a-painted-tile-layer/#fig-4.1-01,同一张组合图显示 TileSet 中的地块、Palette 笔刷和 Tile Layer 中画出的一行。
+FIG-4.2-01,https://santuswill.github.io/UE_World2D/tiles-and-terrain/tileset-editor-atlas-tile-gallery-and-multi-selection/#fig-4.2-01,同一 TileSet 分别选中单个 Tile、框选多个 Tile 和点击背景，保留右侧 Details。
+FIG-4.5-01,https://santuswill.github.io/UE_World2D/tiles-and-terrain/tile-appearance-display-pivot-offset-and-scale/#fig-4.5-01,同一格树木在修改 Display Pivot 和 Scale 2D 前后的对照，保留格子边界。
+FIG-4.7-01,https://santuswill.github.io/UE_World2D/tiles-and-terrain/editing-tile-layers-in-a-prefab/#fig-4.7-01,Prefab 中选中地面 Tile Layer，显示 Palette 当前笔刷、网格和落笔位置。
+FIG-4.8-01,https://santuswill.github.io/UE_World2D/tiles-and-terrain/random-tiles-candidates-weights-and-preview/#fig-4.8-01,展开一个 Random Tile 的候选项和权重，旁边显示实际铺出的一片地面。
+FIG-4.9-01,https://santuswill.github.io/UE_World2D/tiles-and-terrain/terrain-sets-neighbor-rules-empty-any-and-variants/#fig-4.9-01,显示一条边缘规则及其匹配邻格，标出 Empty、Any 和指定 Terrain 的区别。
+FIG-4.11-01,https://santuswill.github.io/UE_World2D/tiles-and-terrain/building-solid-ground-and-one-way-platform-tiles/#fig-4.11-01,对照 Sprite 的 One-Way Top、Tile 的 From Source 和 Prefab 中平台上表面轮廓。
+FIG-5.1-01,https://santuswill.github.io/UE_World2D/collision-and-movement/setting-up-a-moving-body/#fig-5.1-01,显示移动 Pawn 的组件树、碰撞根、视觉子组件及平面设置。
+FIG-5.7-01,https://santuswill.github.io/UE_World2D/collision-and-movement/gravity-jump-speed-hold-time-and-estimated-height/#fig-5.7-01,Grounded 角色的跳跃设置中标出 Jump Speed、Jump Hold Time 和 Estimated Jump Height。
+FIG-5.10-01,https://santuswill.github.io/UE_World2D/collision-and-movement/collision-recipes-a-pickup-a-trigger-and-a-fast-projectile/#fig-5.10-01,并列展示红心 On Begin Overlap 和单发子弹 On Block，各保留过滤目标与结算的接线。
+FIG-6.2-01,https://santuswill.github.io/UE_World2D/navigation-and-route-following/authoring-points-routes-and-patrol-paths/#fig-6.2-01,在 Prefab 里选中 Route，标出节点顺序以及巡逻 Actor 绑定 Route 引用的位置。
+FIG-6.8-01,https://santuswill.github.io/UE_World2D/navigation-and-route-following/request-events-cancellation-and-failure-diagnosis/#fig-6.8-01,展示异步移动节点的完成与失败输出，并标出可以读到的 Result。
+FIG-7.1-01,https://santuswill.github.io/UE_World2D/ai-perception/setting-up-a-listener-and-a-stimulus/#fig-7.1-01,左右展示守卫的 Sight 监听配置和玩家的 Sight 刺激配置，保留 Plane 和启用状态。
+FIG-7.8-01,https://santuswill.github.io/UE_World2D/ai-perception/visualizing-senses-and-diagnosing-missed-detections/#fig-7.8-01,在 PIE 中显示一个守卫的感知调试扇形、朝向和被识别的目标。
+FIG-8.2.1-01,https://santuswill.github.io/UE_World2D/animation/sprite-and-sequence/creating-a-sequence-from-an-atlas-or-texture-array/#fig-8.2.1-01,Sequence 编辑器显示一张规则图集、行列数和当前选中的帧。
+FIG-8.2.3-01,https://santuswill.github.io/UE_World2D/animation/sprite-and-sequence/frame-specific-regions-sockets-and-notifications/#fig-8.2.3-01,在 Sequence 时间轴标出脚步通知和手部 socket 的关键帧。
+FIG-8.2.5-01,https://santuswill.github.io/UE_World2D/animation/sprite-and-sequence/animation-blueprints-variables-graphs-and-outputs/#fig-8.2.5-01,显示最小的 Play → Output 动画图和组件 Details 中使用该 Animation Class 的位置。
+FIG-8.2.7-01,https://santuswill.github.io/UE_World2D/animation/sprite-and-sequence/one-shot-sequences-action-slots-priority-and-interruption/#fig-8.2.7-01,左侧显示基础播放经过 Action Slot 接 Output，右侧显示调用节点上的 Slot 和 Priority。
+FIG-8.3.1-01,https://santuswill.github.io/UE_World2D/animation/spine/extension-setup-supported-versions-and-asset-import/#fig-8.3.1-01,骨架资产的导入结果，标出导出版本、Atlas 页纹理和动画下拉列表。
+FIG-8.3.4-01,https://santuswill.github.io/UE_World2D/animation/spine/locomotion-with-blend-1d-forward-and-backward-movement/#fig-8.3.4-01,展开 Blend 1D 速度轴，标出后退、待机、前进三个样本的位置。
+FIG-8.3.5-01,https://santuswill.github.io/UE_World2D/animation/spine/state-machines-grounded-airborne-and-death/#fig-8.3.5-01,展示 Grounded、Airborne 和 Death 三个状态及 Death 的非循环设置。
+FIG-8.3.7-01,https://santuswill.github.io/UE_World2D/animation/spine/driving-an-aim-target-from-the-mouse/#fig-8.3.7-01,显示鼠标转世界位置并传给 Set IK Target 的节点，保留约束名。
+FIG-8.3.8-01,https://santuswill.github.io/UE_World2D/animation/spine/bones-slots-sockets-and-attaching-components/#fig-8.3.8-01,骨架中 Muzzle 的父级和偏移，以及子组件 Details 的 Parent Socket 下拉项。
+FIG-9.2-01,https://santuswill.github.io/UE_World2D/lighting/local-lights-color-intensity-radius-and-falloff/#fig-9.2-01,同一张组合图显示一个局部灯的半径、衰减设置和地面亮区。
+FIG-9.3-01,https://santuswill.github.io/UE_World2D/lighting/lighting-regions-priorities-and-blending/#fig-9.3-01,显示两个照明区域交叠的边界，标出 Priority 和 Blend Distance。
+FIG-9.7-01,https://santuswill.github.io/UE_World2D/lighting/building-a-dark-room-with-a-cursor-controlled-light/#fig-9.7-01,房间中光斑位于鼠标下方，旁边显示从鼠标坐标到 World2D 光源位置的关键节点。
+FIG-10.3-01,https://santuswill.github.io/UE_World2D/interaction-and-picking/creating-and-painting-an-image-region/#fig-10.3-01,选中 Image 下的一个 Image Region，只显示该物件的绘制掩膜和 Interaction Name。
+FIG-10.5-01,https://santuswill.github.io/UE_World2D/interaction-and-picking/shaped-areas-geometry-anchors-bounds-and-infinite-rectangles/#fig-10.5-01,选中矩形 Shaped Area，在 Details 中标出 Anchor、两个角点和 Extent Mode。
+FIG-10.9-01,https://santuswill.github.io/UE_World2D/interaction-and-picking/building-a-click-to-inspect-evidence-panel/#fig-10.9-01,在证物 Image Region 的 Data 中展开双语字段，同图显示读取该物件的面板。
+FIG-10.10-01,https://santuswill.github.io/UE_World2D/interaction-and-picking/diagnosing-missed-clicks-ui-blocking-and-missing-highlights/#fig-10.10-01,对照区域轮廓、Highlight On Hover 和遮住场景的 HUD 面板 Hit Test 设置。
+FIG-11.4-01,https://santuswill.github.io/UE_World2D/cameras-and-map-views/setting-camera-bounds-from-a-prefab-area/#fig-11.4-01,同一张组合图展示 Prefab 的边界矩形，以及 Get Area Bounds 2D 到 Set Camera Bounds 的接线。
+FIG-11.6-01,https://santuswill.github.io/UE_World2D/cameras-and-map-views/adding-a-map-view-to-a-widget/#fig-11.6-01,在 UMG Designer 中选中 Map View，保留其矩形布局、Plane 和 Ortho Width。
+FIG-11.9-01,https://santuswill.github.io/UE_World2D/cameras-and-map-views/building-a-player-centered-minimap/#fig-11.9-01,Roguelike 实际视口和右上角小地图同时入镜，标出玩家指针以及主视口外的敌人点。
+FIG-12.3-01,https://santuswill.github.io/UE_World2D/tools-and-diagnostics/performance-statistics-and-captures/#fig-12.3-01,显示一次性能采集的 Output Log，标出对象数量增长与慢帧信息。
+FIG-12.4-01,https://santuswill.github.io/UE_World2D/tools-and-diagnostics/asset-validation-blueprint-errors-and-graph-navigation/#fig-12.4-01,展示一个可导航的编译错误，以及点击该错误后定位到的节点或引脚。
+FIG-12.5-01,https://santuswill.github.io/UE_World2D/tools-and-diagnostics/content-browser-tools-and-batch-rename/#fig-12.5-01,批量重命名窗口显示所选模式、原名和新名预览。
+FIG-13.1-01,https://santuswill.github.io/UE_World2D/example-project/project-tour-level-selection-and-shared-hud/#fig-13.1-01,选关界面的关卡按钮和悬浮简介，保留底图与关卡名。
+FIG-13.2-01,https://santuswill.github.io/UE_World2D/example-project/platformer-tile-collision-gravity-flight-and-checkpoints/#fig-13.2-01,截取玩家刚激活检查点的画面，保留附近可用于验证恢复状态的金币。
+FIG-13.3-01,https://santuswill.github.io/UE_World2D/example-project/roguelike-waves-pickups-upgrades-and-minimap/#fig-13.3-01,截取三张强化卡的选择界面，保留升级前后的数值和右上角小地图。
+FIG-13.4-01,https://santuswill.github.io/UE_World2D/example-project/detective-story-image-regions-evidence-data-and-cursor-lighting/#fig-13.4-01,截取一个普通证物的查看面板，保留场景和 Case File 入口，不展示案件答案。
+FIG-13.5-01,https://santuswill.github.io/UE_World2D/example-project/spine-demo-locomotion-layered-aiming-weapons-and-enemy-senses/#fig-13.5-01,截取角色边移动边瞄准的画面，保留武器朝向和敌人的视野扇形。

@@ -3,13 +3,21 @@ title: World2D for Unreal Engine
 permalink: /
 ---
 
-World2D brings a dedicated 2D rendering pipeline and an integrated 2D game development toolkit to Unreal Engine. Its renderer draws artwork directly in the game viewport, giving you control over layers, draw order, lighting, and occlusion.
+World2D gives Unreal Engine a dedicated 2D rendering pipeline. It draws sprites, tiles, and animated characters directly in the game viewport, with control over layers, draw order, lighting, and occlusion.
 
-Build levels in the <strong class="w2d">Prefab Editor</strong>, animate characters, define how they move and collide, and give them routes and senses through <strong class="ue">Blueprint</strong>. These systems share the same 2D world and work with Unreal Actors and components across side-scrolling action games, top-down adventures, roguelikes, and strategy games.
+The <strong class="w2d">Prefab Editor</strong> is where you build a scene. Place artwork, Actors, and interactive regions together, then use <strong class="ue">Blueprint</strong> to animate characters, move them through the scene, and give them routes and senses. These systems share the same 2D world and work with Unreal Actors and components across side-scrolling action games, top-down adventures, roguelikes, and strategy games.
 
 <p><a class="start-link" href="{{ '/getting-started/' | relative_url }}">Getting Started →</a></p>
 
 <h2 id="key-features"><span id="browse-by-system">Key Features</span></h2>
+
+### Dedicated 2D Rendering
+
+- <a href="{{ '/rendering-and-visuals/' | relative_url }}"><strong class="w2d">2D Rendering Pipeline</strong></a> — Draw sprites, tiles, and animated characters directly in the game viewport.
+- <a href="{{ '/rendering-and-visuals/layers-sorting-and-draw-order/' | relative_url }}"><strong class="w2d">Draw Order &amp; Occlusion</strong></a> — Control visibility with layers, sorting rules, and painted occlusion regions.
+- <a href="{{ '/cameras-and-map-views/' | relative_url }}"><strong class="w2d">Cameras &amp; Minimaps</strong></a> — Frame the action and show the same world in a live minimap.
+- <a href="{{ '/rendering-and-visuals/building-a-multi-layer-parallax-background/' | relative_url }}"><strong class="w2d">Scrolling Backgrounds</strong></a> — Build seamless parallax layers with repeating textures.
+- <a href="{{ '/lighting/' | relative_url }}"><strong class="w2d">2D Lighting</strong></a> — Light scenes with ambient light, local lights, shadows, and emissive artwork.
 
 ### Integrated 2D Development
 
@@ -20,14 +28,6 @@ Build levels in the <strong class="w2d">Prefab Editor</strong>, animate characte
 - <a href="{{ '/animation/spine/' | relative_url }}"><strong class="w2d">Spine Support</strong></a> — Blend skeletal animations, layer actions, and attach equipment with World2DSpine.
 - <a href="{{ '/navigation-and-route-following/' | relative_url }}"><strong class="w2d">Navigation</strong></a> &amp; <a href="{{ '/ai-perception/' | relative_url }}"><strong class="w2d">Perception</strong></a> — Give characters patrol routes, roaming areas, sight, and hearing.
 - <a href="{{ '/prefabs/saving-instance-state-and-building-checkpoints/' | relative_url }}"><strong class="w2d">Checkpoints</strong></a> — Save and restore Prefab instance state, including collected items and defeated enemies.
-
-### Dedicated 2D Rendering
-
-- <a href="{{ '/rendering-and-visuals/' | relative_url }}"><strong class="w2d">2D Rendering Pipeline</strong></a> — Draw sprites, tiles, and animated characters directly in the game viewport.
-- <a href="{{ '/rendering-and-visuals/layers-sorting-and-draw-order/' | relative_url }}"><strong class="w2d">Draw Order &amp; Occlusion</strong></a> — Control visibility with layers, sorting rules, and painted occlusion regions.
-- <a href="{{ '/cameras-and-map-views/' | relative_url }}"><strong class="w2d">Cameras &amp; Minimaps</strong></a> — Frame the action and show the same world in a live minimap.
-- <a href="{{ '/rendering-and-visuals/building-a-multi-layer-parallax-background/' | relative_url }}"><strong class="w2d">Scrolling Backgrounds</strong></a> — Build seamless parallax layers with repeating textures.
-- <a href="{{ '/lighting/' | relative_url }}"><strong class="w2d">2D Lighting</strong></a> — Light scenes with ambient light, local lights, shadows, and emissive artwork.
 
 ## Explore the Examples
 

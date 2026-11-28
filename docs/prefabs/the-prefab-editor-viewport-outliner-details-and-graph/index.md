@@ -18,7 +18,10 @@ Double-click a <strong class="w2d">World2D Prefab</strong> in the <strong class=
 
 To check which settings you are editing, select an Image and find its <strong class="w2d">Draw Size</strong> in <strong class="ue">Details</strong>. Click <strong class="w2d">Prefab Settings</strong> and the same panel now shows <strong class="w2d">Plane</strong>. [Figure 1.2-03]({{ '/getting-started/first-scene/' | relative_url }}#fig-1.2-03) shows this second view with the floor and wall still visible.
 
-<p class="illustration" id="fig-3.2-01" lang="zh-CN"><code class="figure-id">FIG-3.2-01</code> （建议配图：同一 Prefab 选中 Door 时的 Outliner、视口和 Details，标出 Graph 和 Prefab Settings 的入口。）</p>
+<figure class="guide-figure guide-figure--screenshot" id="fig-3.2-01">
+  <a href="{{ '/assets/images/prefabs/fig-3.2-01.png' | relative_url }}" style="width: 100%;" aria-label="View the New Object menu at full size"><img src="{{ '/assets/images/prefabs/fig-3.2-01.png' | relative_url }}" width="1920" height="1039" style="width: 100%; height: auto;" alt="The PF_Platformer Prefab Editor with the Outliner’s New Object menu open. Image is highlighted above the Complex, Spatial and Spine groups."></a>
+  <figcaption><code class="figure-id">FIG-3.2-01</code> Right-click in the World2D Outliner to open the New Object menu.</figcaption>
+</figure>
 
 ## Viewport shortcuts
 

@@ -16,7 +16,7 @@ FIG-2.4-01,https://santuswill.github.io/UE_World2D/rendering-and-visuals/layers-
 FIG-2.6-01,https://santuswill.github.io/UE_World2D/rendering-and-visuals/building-a-multi-layer-parallax-background/#fig-2.6-01,三层背景并排显示 Layer Name 与 Parallax Factor，附同一画面中的近、中、远景。
 FIG-2.7-01,https://santuswill.github.io/UE_World2D/rendering-and-visuals/occlusion-regions-and-showing-occluded-characters/#fig-2.7-01,在一张房屋图片上显示屋顶遮挡掩膜和角色走到屋顶后方的效果。
 FIG-2.9-01,https://santuswill.github.io/UE_World2D/rendering-and-visuals/sprite-and-sequence-sockets-and-attachments/#fig-2.9-01,在手部 socket 的预览中保留附属物，标出 socket 名称和当前帧。
-FIG-3.2-01,https://santuswill.github.io/UE_World2D/prefabs/the-prefab-editor-viewport-outliner-details-and-graph/#fig-3.2-01,同一 Prefab 选中 Door 时的 Outliner、视口和 Details，标出 Graph 和 Prefab Settings 的入口。
+FIG-3.2-01,https://santuswill.github.io/UE_World2D/prefabs/the-prefab-editor-viewport-outliner-details-and-graph/#fig-3.2-01,已配图：PF_Platformer 的 World2D Outliner 展开 New Object 菜单，Image 高亮并显示对象类型分组。
 FIG-3.4-01,https://santuswill.github.io/UE_World2D/prefabs/choosing-a-prefab-object-type/#fig-3.4-01,显示一个父对象、两个子对象的 Outliner 层级，选中子项并标出局部 Transform。
 FIG-3.5-01,https://santuswill.github.io/UE_World2D/prefabs/the-prefab-editor-viewport-outliner-details-and-graph/#fig-3.5-01,并排显示 M 测量一段平台和 End 落地后的接触点，保留视口坐标。
 FIG-3.7-01,https://santuswill.github.io/UE_World2D/prefabs/prefab-assets-placements-and-runtime-instances/#fig-3.7-01,展示控制器 BeginPlay 到 Spawn World 2D Prefab 和保存返回实例的接线。

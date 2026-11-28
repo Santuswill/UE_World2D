@@ -5,11 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <title>{{ page.title | escape }} · {{ site.title | escape }}</title>
-  <link rel="stylesheet" href="{{ '/assets/manual.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/manual.css' | relative_url }}?rev={{ site.github.build_revision | slice: 0, 8 }}">
 </head>
 <body>
-  {% assign sections = site.pages | where: "chapter", page.chapter | sort: "order" %}
-  {% assign chapter_home = sections | first %}
+  {% assign chapters = site.pages | where: "order", 0 | sort: "chapter" %}
   <a class="skip" href="#main">Skip to content</a>
   <header class="masthead"><div class="mast-inner">
     <a class="brand" href="{{ '/' | relative_url }}">World2D</a><span class="site-label">Documentation</span>
@@ -17,16 +16,22 @@
   </div></header>
   <div class="shell">
     <nav class="chapters" aria-label="Chapter navigation">
-      <a class="chapter-name" href="{{ chapter_home.url | relative_url }}"{% if page.order == 0 %} aria-current="page"{% endif %}>{{ page.chapter }}. {{ chapter_home.title }}</a>
+      <a class="nav-home" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
+      {% for chapter_home in chapters %}
+      {% assign sections = site.pages | where: "chapter", chapter_home.chapter | sort: "order" %}
+      <a class="chapter-name" href="{{ chapter_home.url | relative_url }}"{% if page.url == chapter_home.url %} aria-current="page"{% endif %}>{{ chapter_home.chapter }}. {{ chapter_home.title | escape }}</a>
       <ol>
         {% for item in sections %}
           {% if item.order > 0 %}<li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}><span>{{ item.chapter }}.{{ item.order }}</span>{{ item.title | escape }}</a></li>{% endif %}
         {% endfor %}
       </ol>
+      {% endfor %}
     </nav>
     <main id="main" tabindex="-1">
-      <h1>{% if page.order > 0 %}{{ page.chapter }}.{{ page.order }} · {% endif %}{{ page.title | escape }}</h1>
+      <h1>{% if page.chapter and page.order > 0 %}{{ page.chapter }}.{{ page.order }} · {% endif %}{{ page.title | escape }}</h1>
       <article>{{ content }}</article>
+      {% if page.chapter %}
+      {% assign sections = site.pages | where: "chapter", page.chapter | sort: "order" %}
       <nav class="pager" aria-label="Adjacent pages">
         {% for item in sections %}
           {% if item.url == page.url %}
@@ -41,6 +46,7 @@
           {% endif %}
         {% endfor %}
       </nav>
+      {% endif %}
     </main>
   </div>
 </body>

@@ -1,24 +1,30 @@
 ---
-title: Getting Started
-chapter: 1
-order: 0
+title: World2D for Unreal Engine
 permalink: /
 ---
 
-Build a small scene from three colored rectangles. Use Blueprints to move the green player with WASD and slide along the wall.
+World2D brings a dedicated 2D rendering pipeline and an integrated 2D game development toolkit to Unreal Engine. Its renderer draws artwork directly in the game viewport, giving you control over layers, draw order, lighting, and occlusion.
 
-## In this chapter
+Build levels in the <strong class="w2d">Prefab Editor</strong>, animate characters, define how they move and collide, and give them routes and senses through <strong class="ue">Blueprint</strong>. These systems share the same 2D world and work with Unreal Actors and components across side-scrolling action games, top-down adventures, roguelikes, and strategy games.
 
-- [1.1 · Installation and Project Setup]({{ '/getting-started/installation/' | relative_url }}) — Install World2D and find its settings.
-- [1.2 · Your First Playable Scene]({{ '/getting-started/first-scene/' | relative_url }}) — Build the floor, wall, and player, then connect WASD.
-- [1.3 · World Planes and Coordinates]({{ '/getting-started/world-planes-and-coordinates/' | relative_url }}) — Choose a plane, measure the wall, and see what changes when you move its pivot.
-- [1.4 · Choosing Assets, Components and Prefab Objects]({{ '/getting-started/assets-components-and-prefab-objects/' | relative_url }}) — Decide what to use for scenery, a player, or a pickup.
+<p><a class="start-link" href="{{ '/getting-started/' | relative_url }}">Getting Started →</a></p>
 
-<aside class="callout tip" markdown="1">
-<span class="label">Tip</span>
+## Key Features
 
-Already have World2D installed? Go straight to [1.2 · Your First Playable Scene]({{ '/getting-started/first-scene/' | relative_url }}).
+### Dedicated 2D Rendering
 
-</aside>
+- <strong class="w2d">2D Rendering Pipeline</strong> — Draw sprites, tiles, and animated characters directly in the game viewport.
+- <strong class="w2d">Draw Order & Occlusion</strong> — Control visibility with layers, sorting rules, and painted occlusion regions.
+- <strong class="w2d">2D Lighting</strong> — Light scenes with ambient light, local lights, shadows, and emissive artwork.
+- <strong class="w2d">Scrolling Backgrounds</strong> — Build seamless parallax layers with repeating textures.
 
-<p class="illustration" lang="zh-CN">（建议配图：使用 1.2 的实际试玩画面。让玩家靠在墙的左侧，用一个向上的箭头标出贴墙滑动的方向。）</p>
+### Integrated 2D Development
+
+- <strong class="w2d">Prefab Editor</strong> — Compose reusable levels from artwork, Actors, and interactive regions.
+- <strong class="w2d">Tiles & Terrain</strong> — Paint maps with terrain rules, weighted variations, and per-tile collision.
+- <strong class="w2d">Animation</strong> — Drive directional sprites, blends, state machines, and one-shot actions from Blueprints.
+- <strong class="w2d">Spine Support</strong> — Blend skeletal animations, layer actions, and attach equipment with World2DSpine.
+- <strong class="w2d">Collision & Movement</strong> — Build top-down movement, side-view jumps, and one-way platforms.
+- <strong class="w2d">Navigation & Perception</strong> — Give characters patrol routes, roaming areas, sight, and hearing.
+- <strong class="w2d">Cameras & Minimaps</strong> — Frame the action and show the same world in a live minimap.
+- <strong class="w2d">Checkpoints</strong> — Save and restore Prefab instance state, including collected items and defeated enemies.

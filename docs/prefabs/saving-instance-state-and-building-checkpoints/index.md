@@ -1,8 +1,8 @@
 ---
-title: "Saving Instance State & Building Checkpoints"
+title: "Instance State & Checkpoints"
 chapter: 2
-order: 13
-section: "2.13"
+order: 7
+section: "2.7"
 permalink: /prefabs/saving-instance-state-and-building-checkpoints/
 ---
 

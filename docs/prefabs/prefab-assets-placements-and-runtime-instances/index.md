@@ -1,5 +1,5 @@
 ---
-title: "Prefab Assets, Placements & Runtime Instances"
+title: "Prefab Assets & Instances"
 chapter: 2
 order: 1
 section: "2.1"
@@ -16,4 +16,14 @@ A <strong class="w2d">Prefab asset</strong> defines the contents of a room. A <s
 
 ## Create a shared layout
 
-In the <strong class="ue">Content Browser</strong>, right-click an empty spot and choose <strong class="w2d">World2D</strong> → <strong class="w2d">World2D Prefab</strong>. Name the asset, open it, then use <strong class="w2d">World2D Outliner</strong> → <strong class="w2d">New Object</strong> to add its contents. To see the same layout twice, [spawn two instances]({{ '/prefabs/spawning-a-prefab-from-blueprint/' | relative_url }}) at different origins. Use each return value for changes to its own room.
+In the <strong class="ue">Content Browser</strong>, right-click an empty spot and choose <strong class="w2d">World2D</strong> → <strong class="w2d">World2D Prefab</strong>. Name the asset, open it, then use <strong class="w2d">World2D Outliner</strong> → <strong class="w2d">New Object</strong> to add its contents. Save the asset before spawning it.
+
+## Spawn and keep the instance
+
+1. Open the controller’s <strong class="ue">Event Graph</strong>. From <strong class="ue">Event BeginPlay</strong>, add <strong class="w2d">Spawn World 2D Prefab</strong> and select the Prefab in <strong class="w2d">Asset</strong>.
+2. Set <strong class="w2d">Origin</strong> to the world position where the Prefab’s pivot should land. Set <strong class="w2d">Scale</strong> to `1.0` for the authored size. Scale must be positive.
+3. Promote <strong class="ue">Return Value</strong> to a variable such as `RoomInstance`. Check <strong class="ue">Is Valid</strong> before binding to events or querying objects on that instance.
+
+Each call creates another room. If two copies overlap, check whether the level already contains a placement or another Blueprint calls the spawn node at the same origin. If a child Actor needs a value in its Construction Script, use [Spawn Prefab With Parameters]({{ '/prefabs/public-parameters-and-per-instance-overrides/' | relative_url }}).
+
+<p class="illustration" id="fig-3.7-01" lang="zh-CN"><code class="figure-id">FIG-3.7-01</code> （建议配图：展示控制器 BeginPlay 到 Spawn World 2D Prefab 和保存返回实例的接线。）</p>

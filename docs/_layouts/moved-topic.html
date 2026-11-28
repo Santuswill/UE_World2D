@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{{ page.title | escape }} · World2D Documentation</title>
+  {% assign target = page.destination | relative_url %}
+  <link rel="canonical" href="{{ page.destination | absolute_url }}">
+  <script>
+    const target = new URL({{ target | jsonify }}, location.origin);
+    target.hash = location.hash || {{ page.topic_anchor | jsonify }};
+    location.replace(target.href);
+  </script>
+  <meta http-equiv="refresh" content="0; url={{ target }}#{{ page.topic_anchor }}">
+</head>
+<body>
+  <p>This topic has moved to <a href="{{ target }}#{{ page.topic_anchor }}">{{ page.title | escape }}</a>.</p>
+</body>
+</html>

@@ -8,6 +8,10 @@ permalink: /animation/sprite-and-sequence/animation-blueprints-variables-graphs-
 
 Use a World2D Animation Blueprint for clips selected by movement, actions or other gameplay variables.
 
+<figure class="guide-figure guide-figure--screenshot" id="idle-move-preview">
+  <a href="{{ '/assets/images/animation/idle-move-state-machine.png' | relative_url }}" style="width: 100%;"><img src="{{ '/assets/images/animation/idle-move-state-machine.png' | relative_url }}" width="1920" height="1039" style="width: 100%; height: auto;" alt="Animation Blueprint preview showing transitions between Idle and Move, with Move active and the preview Speed set to 30."></a>
+</figure>
+
 <h2 id="connect-a-pose-to-output">Connect a pose to Output</h2>
 
 Create a World2D <strong class="w2d">Animation Blueprint</strong> and open its animation graph. Start with a single Play node connected to Output. Compile it and assign its <strong class="w2d">Animation Class</strong> to the World2D component in Animation Blueprint mode. This gives you a working pose before you add conditions.

@@ -38,7 +38,18 @@ For example, let a hurt reaction interrupt an attack by giving it higher priorit
 
 Use a child <strong class="w2d">Animation Blueprint</strong> when a character shares its parent’s behavior but needs an allowed graph override. Make the shared locomotion logic in the parent, compile it, then open the child and override the part that actually differs.
 
-Use an animation configuration instance for exposed values such as an alternative animation or threshold. Choose its parent configuration or animation class and override only the needed value. Test the base and variant side by side. A new transition shared by both characters belongs in their common graph.
+<h2 id="create-an-animation-blueprint-instance">Create and use an Animation Blueprint Instance</h2>
+
+An **Animation Blueprint Instance** asset lets several characters share a state machine while supplying their own animation clips or parameter values. In World2DDemo, open `/Game/Levels/Roguelike/ABPI_Rogue_Enemy` to see how the enemy uses the idle and movement logic from `ABP_Pawn_Rogue`.
+
+<figure class="guide-figure guide-figure--screenshot" id="rogue-enemy-animation-instance">
+  <a href="{{ '/assets/images/animation/rogue-enemy-animation-instance.png' | relative_url }}" style="width: 100%;"><img src="{{ '/assets/images/animation/rogue-enemy-animation-instance.png' | relative_url }}" width="1920" height="1030" style="width: 100%; height: auto;" alt="ABPI_Rogue_Enemy previews the monster at −90°. Anim_Idle and Anim_Move are checked and assigned monster animations, while Angle and Speed are inherited."></a>
+</figure>
+
+1. **Create the asset.** Compile the shared World2D Animation Blueprint. In the Content Browser, right-click it and choose **Create Animation Instance**. The new asset takes its **Animation Class** from that Blueprint. To build on another variant, use the same command on an existing Instance. Its overrides are inherited through **Parent Instance**.
+2. **Override the clips.** Open the Instance and tick the checkbox beside each parameter you want to change. In `ABPI_Rogue_Enemy`, **Anim_Idle** uses `DirectAnim_TopDown_Monster_Idle` and **Anim_Move** uses `DirectAnim_TopDown_Monster_Move`. **Angle** and **Speed** are unchecked and inherit their defaults. Clear a checkbox to return that parameter to its inherited value.
+3. **Preview a facing.** In the left pane, choose **Anim_Move** under **Preview Animation Parameter**. Change the preview **Angle** to see which pose the directional asset supplies. This angle affects the preview only. Save the Instance.
+4. **Use it on a character.** In the character Blueprint, select the **World2D Component**, set **Animation Mode** to **Animation Blueprint**, and assign the Instance to **Configuration**. In Play mode, move the character and stop to check that the shared graph selects the monster’s move and idle clips.
 
 <h2 id="diagnose-a-missing-pose">Diagnose a missing pose</h2>
 

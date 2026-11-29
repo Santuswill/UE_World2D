@@ -18,13 +18,6 @@ A Sequence plays images in order. A Directional Animation picks a Sprite or Sequ
 
 <span id="in-this-section"></span>
 
-<h2 id="choose-a-frame-animation-asset">Choose the asset to edit</h2>
-
-| Task | Asset | Example in World2DDemo |
-| --- | --- | --- |
-| Change the frames, timing or hand socket for one action | **World2D Sequence** | `/Game/Levels/Roguelike/Sequences/Sequence_Hero_Idle_DownRight` |
-| Change the artwork shown when a character turns | **World2D Directional Animation** | `/Game/Levels/Roguelike/Animations/DirectAnim_TopDown_Hero_Idle` |
-
 <h2 id="import-atlas-frames-or-separate-images">Sequence · choose the frame sources</h2>
 
 Create a **World2D Sequence** in the Content Browser and double-click it. In **Details → Source**, choose the **Source Type** that matches your artwork.

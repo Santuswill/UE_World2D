@@ -12,6 +12,10 @@ A Sequence plays images in order. A Directional Animation picks a Sprite or Sequ
   <a href="{{ '/assets/images/animation/sequence-editor-preview.png' | relative_url }}" style="width: 100%;"><img src="{{ '/assets/images/animation/sequence-editor-preview.png' | relative_url }}" width="1920" height="1030" style="width: 100%; height: auto;" alt="World2D Sequence editor showing a four-frame character animation, its timeline and Texture Array source settings."></a>
 </figure>
 
+<figure class="guide-figure guide-figure--screenshot" id="directional-animation-editor">
+  <a href="{{ '/assets/images/animation/directional-animation-editor.png' | relative_url }}" style="width: 100%;"><img src="{{ '/assets/images/animation/directional-animation-editor.png' | relative_url }}" width="1920" height="1030" style="width: 100%; height: auto;" alt="World2D Directional Animation editor showing the 225-degree sector selected on an eight-direction wheel and a preview of the down-left character animation."></a>
+</figure>
+
 <span id="in-this-section"></span>
 
 <h2 id="choose-a-frame-animation-asset">Choose the asset to edit</h2>
@@ -49,10 +53,6 @@ Create a **World2D Sequence** in the Content Browser and double-click it. In **D
 <div id="fig-8.2.3-01"></div>
 
 <h2 id="edit-a-directional-animation">Directional Animation · assign and preview facings</h2>
-
-<figure class="guide-figure guide-figure--screenshot" id="directional-animation-editor">
-  <a href="{{ '/assets/images/animation/directional-animation-editor.png' | relative_url }}" style="width: 100%;"><img src="{{ '/assets/images/animation/directional-animation-editor.png' | relative_url }}" width="1920" height="1030" style="width: 100%; height: auto;" alt="World2D Directional Animation editor showing the 225-degree sector selected on an eight-direction wheel and a preview of the down-left character animation."></a>
-</figure>
 
 1. Create a **World2D Directional Animation** in the Content Browser and open it. Set **Directions** to the number of facings you have. Four sectors start at 0° (right), 90° (up), 180° (left) and 270° (down). Changing the count rebuilds the wheel and keeps assignments at matching angles.
 2. Left-click a sector. In **Direction Details → Animation**, assign a **World2D Sprite** for a still pose or a **World2D Sequence** for an animated one. Use **Center Angle** to move that sector. To reuse right-facing art for the left sector, assign the same asset and set **Mirror** to `X = -1, Y = 1`.

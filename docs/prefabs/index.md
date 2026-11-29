@@ -13,6 +13,10 @@ A <strong class="w2d">Prefab</strong> stores a reusable 2D layout. In the Prefab
 
 Double-click the Prefab asset in the **Content Browser** and open **Designer** to see the layout, arrange objects and adjust their layers. To check what the player will see, start **Play in Editor** with a **World2D Camera** set to the same plane as the Prefab. [4.1 · Activate a World2D Camera]({{ '/cameras-and-map-views/world2d-cameras-view-targets-and-projection-planes/' | relative_url }}#activate-a-camera)
 
+<figure class="guide-figure guide-figure--screenshot" id="prefab-editor-overview">
+  <a href="{{ '/assets/images/prefabs/prefab-editor-overview.png' | relative_url }}" style="width: 100%;"><img src="{{ '/assets/images/prefabs/prefab-editor-overview.png' | relative_url }}" width="1920" height="1080" style="width: 100%; height: auto;" alt="The Prefab Editor showing the PF_Platformer level with the New Object menu open in the World2D Outliner."></a>
+</figure>
+
 ## Feature index
 
 | Section | Jump to a task |

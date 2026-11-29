@@ -8,6 +8,10 @@ permalink: /animation/sprite-and-sequence/
 
 Author the frames in a Sequence asset, then assign the Sequence or a directional asset in the World2D component’s Source settings.
 
+<figure class="guide-figure guide-figure--screenshot" id="sequence-editor-preview">
+  <a href="{{ '/assets/images/animation/sequence-editor-preview.png' | relative_url }}" style="width: 100%;"><img src="{{ '/assets/images/animation/sequence-editor-preview.png' | relative_url }}" width="1920" height="1030" style="width: 100%; height: auto;" alt="World2D Sequence editor showing a four-frame character animation, its timeline and Texture Array source settings."></a>
+</figure>
+
 <h2 id="choose-a-frame-animation-asset">Choose a frame animation asset</h2>
 
 Use a <strong class="w2d">Sequence</strong> for an ordered list of frames. Use a <strong class="w2d">Directional Animation</strong> when the displayed Sprite or Sequence should change with facing. In the Actor Blueprint, select <strong class="w2d">World2D Component</strong> → <strong class="ue">Details</strong> → <strong class="w2d">Source</strong> and choose <strong class="w2d">Direct</strong> for either playback source.

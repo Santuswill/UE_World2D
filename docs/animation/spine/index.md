@@ -52,6 +52,10 @@ Exports from different series can coexist when their adapters are available. The
 
 Open the imported skeleton, choose a skin with visible attachments and preview one looping clip. Then create a Spine object in a <strong class="w2d">Prefab</strong> or add a World2DSpine component to an <strong class="ue">Actor</strong>. Choose Direct, assign the Skeleton Asset and select that same clip as Initial Animation.
 
+<figure class="guide-figure guide-figure--screenshot">
+  <a href="{{ '/assets/images/animation/spine-skin-clip-preview.png' | relative_url }}" style="width: 100%;"><img src="{{ '/assets/images/animation/spine-skin-clip-preview.png' | relative_url }}" width="1920" height="1039" style="width: 100%; height: auto;" alt="Spineboy in the skeleton preview with the Skins menu above the viewport and the walk clip selected in the Animation timeline below."></a>
+</figure>
+
 Compare the skeleton preview, the Prefab preview and Play. If only the game is blank, check the instance, camera plane and layer. If all three are blank, inspect atlas textures and skin selection first. Choose a default skin when the setup pose has no visible attachment.
 
 <h2 id="choose-direct-playback-or-a-graph">Choose direct playback or a graph</h2>

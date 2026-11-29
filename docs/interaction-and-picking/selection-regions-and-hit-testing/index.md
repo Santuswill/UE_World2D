@@ -20,7 +20,9 @@ Select the parent Image in the <strong class="w2d">Prefab</strong>. Add an <stro
 
 Keep one region per independently clickable item. For a stack of tapes where each tape has its own description, paint separate regions and test the gaps. The region is tied to the image, so moving the parent keeps the hit area aligned.
 
-<div id="fig-10.3-01"></div>
+<figure class="guide-figure guide-figure--screenshot" id="fig-10.3-01">
+  <a href="{{ '/assets/images/interaction-and-picking/dispatch-call-sheet-region.png' | relative_url }}" style="width: 100%;"><img src="{{ '/assets/images/interaction-and-picking/dispatch-call-sheet-region.png' | relative_url }}" width="1920" height="1030" style="width: 100%; height: auto;" alt="In the PF_Story_Studio Prefab, the Dispatch call sheet ImageRegion is selected under Studio, and its painted mask covers the sheet on the desk."></a>
+</figure>
 
 <h2 id="handle-hover-and-click-events">Handle hover and click events</h2>
 

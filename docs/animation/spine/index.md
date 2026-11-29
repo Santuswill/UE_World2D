@@ -8,6 +8,10 @@ permalink: /animation/spine/
 
 Enable World2DSpine to import a skeleton, preview its skin and clips, and assign it to a component or a Prefab object.
 
+<figure class="guide-figure guide-figure--screenshot">
+  <a href="{{ '/assets/images/animation/spine-skin-clip-preview.png' | relative_url }}" style="width: 100%;"><img src="{{ '/assets/images/animation/spine-skin-clip-preview.png' | relative_url }}" width="1920" height="1039" style="width: 100%; height: auto;" alt="Spineboy in the skeleton preview with the Skins menu above the viewport and the walk clip selected in the Animation timeline below."></a>
+</figure>
+
 <h2 id="install-world2dspine">Install World2D Spine</h2>
 
 World2D Spine 1.0.0 is a source plugin for Unreal Engine 5.8. It uses World2D and the Unreal C++ toolchain. [Install World2D (§1.1)]({{ '/getting-started/installation/' | relative_url }})
@@ -51,10 +55,6 @@ Exports from different series can coexist when their adapters are available. The
 <h2 id="preview-a-skin-and-initial-clip">Preview a skin and initial clip</h2>
 
 Open the imported skeleton, choose a skin with visible attachments and preview one looping clip. Then create a Spine object in a <strong class="w2d">Prefab</strong> or add a World2DSpine component to an <strong class="ue">Actor</strong>. Choose Direct, assign the Skeleton Asset and select that same clip as Initial Animation.
-
-<figure class="guide-figure guide-figure--screenshot">
-  <a href="{{ '/assets/images/animation/spine-skin-clip-preview.png' | relative_url }}" style="width: 100%;"><img src="{{ '/assets/images/animation/spine-skin-clip-preview.png' | relative_url }}" width="1920" height="1039" style="width: 100%; height: auto;" alt="Spineboy in the skeleton preview with the Skins menu above the viewport and the walk clip selected in the Animation timeline below."></a>
-</figure>
 
 Compare the skeleton preview, the Prefab preview and Play. If only the game is blank, check the instance, camera plane and layer. If all three are blank, inspect atlas textures and skin selection first. Choose a default skin when the setup pose has no visible attachment.
 

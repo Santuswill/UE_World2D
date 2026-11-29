@@ -1,8 +1,8 @@
 ---
 title: "Spine Demo"
 chapter: 13
-order: 5
-section: "13.5"
+order: 4
+section: "13.4"
 permalink: /example-project/spine-demo-locomotion-layered-aiming-weapons-and-enemy-senses/
 ---
 

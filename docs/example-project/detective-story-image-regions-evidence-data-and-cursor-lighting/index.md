@@ -1,8 +1,8 @@
 ---
 title: "Detective Story"
 chapter: 13
-order: 4
-section: "13.4"
+order: 3
+section: "13.3"
 permalink: /example-project/detective-story-image-regions-evidence-data-and-cursor-lighting/
 ---
 

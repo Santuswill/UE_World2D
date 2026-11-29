@@ -1,8 +1,8 @@
 ---
 title: "Roguelike"
 chapter: 13
-order: 3
-section: "13.3"
+order: 2
+section: "13.2"
 permalink: /example-project/roguelike-waves-pickups-upgrades-and-minimap/
 ---
 

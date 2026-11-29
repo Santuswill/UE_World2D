@@ -1,32 +1,7 @@
 ---
-title: "Level Selection, Shared HUD & Feature Index"
-chapter: 13
-order: 1
-section: "13.1"
+layout: moved-topic
+title: "Example Project"
 permalink: /example-project/project-tour-level-selection-and-shared-hud/
+destination: /example-project/
+topic_anchor: fig-13.1-01
 ---
-
-All paths below start at the World2DDemo <code class="name">Content</code> folder.
-
-<figure class="guide-figure guide-figure--screenshot" id="fig-13.1-01">
-  <a href="{{ '/assets/images/example-project/level-select.png' | relative_url }}" style="width: 100%;"><img src="{{ '/assets/images/example-project/level-select.png' | relative_url }}" width="1920" height="1080" style="width: 100%; height: auto;" alt="The World2D level selection menu lists the four playable demos."></a>
-</figure>
-
-<h2 id="find-the-level-menu-and-shared-hud">Find the level menu and shared HUD</h2>
-
-Open <code class="name">StartMenu/L_StartMenu_LevelSelect</code>, the project’s startup map. <code class="name">StartMenu/BP_StartMenu_Controller</code> creates the selection menu. Open <code class="name">StartMenu/WBP_StartMenu_LevelSelect</code> to find the four playable map references. For the hover description, follow <code class="name">StartMenu/WBP_LevelButton</code> to <code class="name">StartMenu/WBP_StartMenu_LevelTooltip</code>.
-
-The shared HUD is <code class="name">Shared/WBP_LevelHUD</code>. Look there for the common instructions and Retry/Levels controls. Look in the selected level’s controller for its task text and starting <strong class="w2d">Prefab</strong>. That division lets a new level supply its own goal while keeping navigation familiar.
-
-<h2 id="find-a-feature-in-the-demo">Find a feature in the demo</h2>
-
-| To see this feature in use | Open in the demo | Read next |
-| --- | --- | --- |
-| Saved objects and a respawn point | <code class="name">Levels/Platformer/Objects/BP_Plat_Checkpoint</code> | <a href="{{ '/prefabs/saving-instance-state-and-building-checkpoints/' | relative_url }}">2.7 · Instance State &amp; Checkpoints</a> |
-| A Route driving a patrol | <code class="name">Levels/Platformer/Objects/BP_Plat_Patroller</code> | <a href="{{ '/navigation-and-route-following/authoring-points-routes-and-patrol-paths/' | relative_url }}#choose-route-traversal">10.2 · Choose route traversal</a> |
-| A collectible with overlap | <code class="name">Levels/Roguelike/BP_Rogue_Heart</code> | <a href="{{ '/collision-and-movement/overlap-events-blocking-hits-and-swept-movement/' | relative_url }}#configure-a-pickup-trigger-or-projectile">5.2 · Configure a pickup, trigger or projectile</a> |
-| A map larger than the gameplay view | <code class="name">Levels/Roguelike/UI/WBP_Rogue_Minimap</code> | <a href="{{ '/cameras-and-map-views/adding-a-map-view-to-a-widget/' | relative_url }}#center-the-minimap-on-the-player">4.5 · Center the minimap on the player</a> |
-| Evidence stored on interactive artwork | <code class="name">Levels/Story/PF_Story_Control</code> | <a href="{{ '/interaction-and-picking/interaction-names-structured-data-and-instance-references/' | relative_url }}#populate-an-evidence-panel">7.4 · Populate an evidence panel</a> |
-| A cursor light on a room image | <code class="name">Levels/Story/BP_Story_Controller</code><br><code class="name">Levels/Story/BP_Story_View</code> | <a href="{{ '/lighting/local-lights-color-intensity-radius-and-falloff/' | relative_url }}#move-a-light-with-the-cursor">9.2 · Move a light with the cursor</a> |
-| Locomotion under a firing animation | <code class="name">Levels/Spine/ABP_Spine_Player</code> | <a href="{{ '/animation/spine/locomotion-with-blend-1d-forward-and-backward-movement/' | relative_url }}#layer-aiming-and-firing">8.5 · Layer aiming and firing</a> |
-| A swept projectile hit | <code class="name">Levels/Spine/BP_Spine_GunBullet</code> | <a href="{{ '/collision-and-movement/overlap-events-blocking-hits-and-swept-movement/' | relative_url }}#bind-contact-events">5.2 · Bind contact events</a> |

@@ -59,7 +59,7 @@ FIG-11.9-01,https://santuswill.github.io/UE_World2D/cameras-and-map-views/adding
 FIG-12.3-01,https://santuswill.github.io/UE_World2D/tools-and-diagnostics/performance-statistics-and-captures/#fig-12.3-01,显示一次性能采集的 Output Log，标出对象数量增长与慢帧信息。
 FIG-12.4-01,https://santuswill.github.io/UE_World2D/tools-and-diagnostics/asset-validation-blueprint-errors-and-graph-navigation/#fig-12.4-01,展示一个可导航的编译错误，以及点击该错误后定位到的节点或引脚。
 FIG-12.5-01,https://santuswill.github.io/UE_World2D/tools-and-diagnostics/asset-validation-blueprint-errors-and-graph-navigation/#fig-12.5-01,批量重命名窗口显示所选模式、原名和新名预览。
-FIG-13.1-01,https://santuswill.github.io/UE_World2D/example-project/project-tour-level-selection-and-shared-hud/#fig-13.1-01,选关界面的关卡按钮和悬浮简介，保留底图与关卡名。
+FIG-13.1-01,https://santuswill.github.io/UE_World2D/example-project/#fig-13.1-01,选关界面的关卡按钮和悬浮简介，保留底图与关卡名。
 FIG-13.2-01,https://santuswill.github.io/UE_World2D/example-project/platformer-tile-collision-gravity-flight-and-checkpoints/#fig-13.2-01,截取玩家刚激活检查点的画面，保留附近可用于验证恢复状态的金币。
 FIG-13.3-01,https://santuswill.github.io/UE_World2D/example-project/roguelike-waves-pickups-upgrades-and-minimap/#fig-13.3-01,截取三张强化卡的选择界面，保留升级前后的数值和右上角小地图。
 FIG-13.4-01,https://santuswill.github.io/UE_World2D/example-project/detective-story-image-regions-evidence-data-and-cursor-lighting/#fig-13.4-01,截取一个普通证物的查看面板，保留场景和 Case File 入口，不展示案件答案。

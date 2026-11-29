@@ -40,6 +40,6 @@ Keep marker size legible as the map zooms out. If the same Actor appears twice, 
 
 Place a rectangular <strong class="w2d">Map View</strong> in the top-right corner of the HUD. Set its follow target to the player and choose an Ortho Width a little larger than the gameplay camera’s. Give the player a directional pointer and each enemy a fixed red dot.
 
-Walk away from a stationary enemy. The player stays centered while the dot moves toward an edge of the map. Spawn and remove an enemy and confirm its marker appears and disappears with it. See <a href="{{ '/example-project/roguelike-waves-pickups-upgrades-and-minimap/' | relative_url }}#inspect-waves-upgrades-and-minimap">13.3 · Inspect waves, upgrades and minimap</a> for the sample widget and its wave status.
+Walk away from a stationary enemy. The player stays centered while the dot moves toward an edge of the map. Spawn and remove an enemy and confirm its marker appears and disappears with it. See <a href="{{ '/example-project/roguelike-waves-pickups-upgrades-and-minimap/' | relative_url }}#inspect-waves-upgrades-and-minimap">13.2 · Inspect waves, upgrades and minimap</a> for the sample widget and its wave status.
 
 <div id="fig-11.9-01"></div>

@@ -1,8 +1,8 @@
 ---
 title: "Platformer"
 chapter: 13
-order: 2
-section: "13.2"
+order: 1
+section: "13.1"
 permalink: /example-project/platformer-tile-collision-gravity-flight-and-checkpoints/
 ---
 

@@ -7,6 +7,12 @@ permalink: /prefabs/
 
 A <strong class="w2d">Prefab</strong> stores a reusable 2D layout. In the Prefab Editor you place artwork, Actors, routes and trigger areas, then connect their behavior in a Blueprint graph. Each placement gets its own runtime instance, so two rooms can share a layout and track different doors, pickups and checkpoints.
 
+<h2 id="where-to-edit-and-preview">Where to edit and preview a 2D scene</h2>
+
+**Use the Prefab Editor as your main 2D workspace.** World2D draws its artwork through a dedicated 2D render pass. In Unreal’s Level Editor, you can position a Prefab placement, but the ordinary level viewport does not show its World2D artwork.
+
+Double-click the Prefab asset in the **Content Browser** and open **Designer** to see the layout, arrange objects and adjust their layers. To check what the player will see, start **Play in Editor** with a **World2D Camera** set to the same plane as the Prefab. [4.1 · Activate a World2D Camera]({{ '/cameras-and-map-views/world2d-cameras-view-targets-and-projection-planes/' | relative_url }}#activate-a-camera)
+
 ## Feature index
 
 | Section | Jump to a task |

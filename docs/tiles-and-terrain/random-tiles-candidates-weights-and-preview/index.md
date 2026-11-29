@@ -42,6 +42,10 @@ On a square Standard grid, **Match Sides** and **Match Corners** limit which nei
 3. Use **Rect (3)** to paint a solid patch at least three cells wide and high. Check the center, straight edge and corner. Right-click with **Pen (1)** to erase one edge cell and watch the adjoining tiles update. Save the Prefab.
 4. If terrain painting is unavailable, check the layer mode, assigned set and grid projection. If an edge or corner uses the wrong tile, compare its actual neighbors with the candidate’s markings and the set’s **Match Mode**.
 
+<figure class="guide-figure guide-figure--screenshot" id="terrain-layer-paint-preview">
+  <a href="{{ '/assets/images/tiles-and-terrain/tile-paint-overview.png' | relative_url }}" style="width: 100%;"><img src="{{ '/assets/images/tiles-and-terrain/tile-paint-overview.png' | relative_url }}" width="1920" height="1039" style="width: 100%; height: auto;" alt="PF_Platformer in Tile Paint mode with TileLayer_Ground selected, the Ground terrain brush active and painted platforms visible on the grid."></a>
+</figure>
+
 <span id="fig-4.8-01"></span><span id="weight-random-tile-candidates"></span>
 
 For weighted palette brushes, see [6.3 · Create a weighted Random Tile]({{ '/tiles-and-terrain/tile-palettes-brushes-and-per-brush-overrides/' | relative_url }}#weight-random-tile-candidates).

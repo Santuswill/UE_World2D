@@ -1,8 +1,8 @@
 ---
 title: "Tiled Textures & Clipping"
 chapter: 3
-order: 4
-section: "3.4"
+order: 5
+section: "3.5"
 permalink: /rendering-and-visuals/tiled-textures-repetition-clipping-and-unlimited-axes/
 ---
 

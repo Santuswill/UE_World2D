@@ -14,7 +14,7 @@ In an Actor Blueprint, open <strong class="ue">Components</strong> → <strong c
 | --- | --- | --- |
 | `Image` | A single texture or a solid-color rectangle | Assign <strong class="w2d">Texture</strong>. Under <strong class="w2d">World2DCommon</strong>, set <strong class="w2d">Draw Size</strong> and <strong class="w2d">Tint</strong>. Leave Texture empty to draw a rectangle. |
 | `Tiled Texture` | A repeating floor, backdrop or horizontal strip | Assign <strong class="w2d">Texture</strong>. In <strong class="w2d">Tiling</strong>, set <strong class="w2d">Tile World Size</strong> for one repeat and <strong class="w2d">Draw Size</strong> for the whole strip. [Repeat and clip a texture]({{ '/rendering-and-visuals/tiled-textures-repetition-clipping-and-unlimited-axes/' | relative_url }}). |
-| `Sprite` | Reusable artwork with its own crop, pivot and sockets | Assign a World2D <strong class="w2d">Sprite</strong>. Edit the Sprite asset to change the picture or pivot for all components using it. [Crop an atlas frame](#crop-a-sprite-from-a-texture-atlas). |
+| `Sprite` | Reusable artwork with its own crop, pivot and sockets | Assign a World2D <strong class="w2d">Sprite</strong>. Edit the Sprite asset to change the picture or pivot for all components using it. [Create and configure a World2D Sprite]({{ '/rendering-and-visuals/images-sprites-and-source-regions/' | relative_url }}). |
 | `Sequence` | A frame animation | Assign <strong class="w2d">Sequence</strong>. Enable <strong class="w2d">Auto Play Sequence</strong> to start on initialization and <strong class="w2d">Loop Sequence</strong> for continuous playback. Adjust <strong class="w2d">Sequence Play Rate</strong> for this instance. |
 | `Prefab` | A reusable arrangement that follows the component | Assign <strong class="w2d">Prefab</strong> and set any <strong class="w2d">Prefab Parameter Overrides</strong>. The child Prefab’s pivot follows the component. In Blueprint, <strong class="w2d">Get Prefab Instance</strong> returns that child. [Public parameters]({{ '/prefabs/public-parameters-and-per-instance-overrides/' | relative_url }}). |
 | `Widget` | A UMG panel drawn in the 2D scene | Set <strong class="w2d">Widget Class</strong> to a User Widget Blueprint and set <strong class="w2d">Draw Size</strong> for its layout. Enable <strong class="w2d">Widget Interaction</strong> for pointer input. [Scene widget setup]({{ '/rendering-and-visuals/world2d-widgets-and-screen-space-ui/' | relative_url }}#place-a-widget-in-the-scene). |
@@ -24,10 +24,7 @@ For a quick visibility check, choose <strong class="w2d">Image</strong>, leave <
 
 <div id="fig-2.1-01"></div>
 
-## Crop a Sprite from a texture atlas
+<span id="crop-a-sprite-from-a-texture-atlas"></span>
+<span id="fig-2.2-01"></span>
 
-1. In the <strong class="ue">Content Browser</strong>, create a <strong class="w2d">World2D Sprite</strong> and open it. Set <strong class="w2d">Texture Type</strong> to <strong class="w2d">Texture Atlas</strong> and assign the atlas to <strong class="w2d">Texture</strong>.
-2. Set <strong class="w2d">Atlas Origin</strong> to the frame’s top-left pixel. Set <strong class="w2d">Atlas Size</strong> to its width and height in pixels. If a neighboring frame appears along one edge, adjust this rectangle.
-3. Set the Sprite’s <strong class="w2d">Draw Size</strong> and <strong class="w2d">Pivot</strong>, then save. On the Actor’s World2D component, select <strong class="w2d">Sprite</strong> as the source and assign the saved asset.
-
-<div id="fig-2.2-01"></div>
+For the atlas picker and pixel coordinates, see [3.2 · Create a Sprite from a texture or atlas]({{ '/rendering-and-visuals/images-sprites-and-source-regions/' | relative_url }}#crop-a-sprite-from-a-texture-atlas).

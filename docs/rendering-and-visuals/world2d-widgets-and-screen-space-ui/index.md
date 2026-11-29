@@ -1,8 +1,8 @@
 ---
 title: "Scene Widgets & Screen-Space UI"
 chapter: 3
-order: 6
-section: "3.6"
+order: 7
+section: "3.7"
 permalink: /rendering-and-visuals/world2d-widgets-and-screen-space-ui/
 ---
 

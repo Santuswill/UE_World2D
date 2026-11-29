@@ -1,8 +1,8 @@
 ---
 title: "Layer Sorting & Local Occlusion"
 chapter: 3
-order: 3
-section: "3.3"
+order: 4
+section: "3.4"
 permalink: /rendering-and-visuals/layers-sorting-and-draw-order/
 ---
 

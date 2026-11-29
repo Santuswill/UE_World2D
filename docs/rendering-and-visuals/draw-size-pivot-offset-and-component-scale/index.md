@@ -1,8 +1,8 @@
 ---
 title: "Size, Alignment & Sockets"
 chapter: 3
-order: 2
-section: "3.2"
+order: 3
+section: "3.3"
 permalink: /rendering-and-visuals/draw-size-pivot-offset-and-component-scale/
 ---
 
@@ -19,7 +19,7 @@ Set the picture’s dimensions and anchor before positioning an attachment. For 
 
 ## Sprite and Sequence sockets
 
-1. Open the Sprite asset, add a named socket such as `Hand`, and position it at the grip. For a Sequence, set socket keys on the frames where the grip moves. A shared Socket Set keeps the attachment names consistent across animations.
+1. [Place a hand socket in the Sprite editor]({{ '/rendering-and-visuals/images-sprites-and-source-regions/' | relative_url }}#place-a-hand-socket-and-preview-an-item). For a Sequence, set socket keys on the frames where the grip moves. A shared Socket Set keeps the attachment names consistent across animations.
 2. In the Actor Blueprint, attach the item’s component to the character’s World2D component at `Hand`. Start with a zero relative location so the item’s pivot lands on the socket. In the Prefab Editor, use [Attach to a socket]({{ '/prefabs/choosing-a-prefab-object-type/' | relative_url }}#attach-to-a-socket).
 3. Preview one loop slowly. If the item follows the hand but disappears behind the body, check the socket’s front/behind setting and the child’s <strong class="w2d">Render Placement</strong>.
 

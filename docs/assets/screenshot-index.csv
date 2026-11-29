@@ -11,7 +11,7 @@ FIG-1.2-06,https://santuswill.github.io/UE_World2D/getting-started/first-scene/#
 FIG-1.2-07,https://santuswill.github.io/UE_World2D/getting-started/first-scene/#fig-1.2-07,展示完整的 BeginPlay 蓝图，让读者能直接看到两条执行线、Mapping Context 和 Prefab 资产。
 FIG-1.4-01,https://santuswill.github.io/UE_World2D/getting-started/assets-components-and-prefab-objects/#fig-1.4-01,并排展示两处操作。左侧在场景 Prefab 中选中 Wall，圈出 Tint；右侧在 Pawn 蓝图中选中 World2D Movement，圈出 Max Control Speed。
 FIG-2.1-01,https://santuswill.github.io/UE_World2D/rendering-and-visuals/the-world2d-component-and-its-visual-sources/#fig-2.1-01,选中 Actor 的 World2D Component，在右侧标出 Animation Mode、Source Type 和 Draw Size。
-FIG-2.2-01,https://santuswill.github.io/UE_World2D/rendering-and-visuals/the-world2d-component-and-its-visual-sources/#fig-2.2-01,在 Sprite 编辑器里选中同一图集的一块，标出 Atlas Origin、Atlas Size 和 Draw Size。
+FIG-2.2-01,https://santuswill.github.io/UE_World2D/rendering-and-visuals/images-sprites-and-source-regions/#fig-2.2-01,在 Sprite 编辑器里选中同一图集的一块，标出 Atlas Origin、Atlas Size 和 Draw Size。
 FIG-2.4-01,https://santuswill.github.io/UE_World2D/rendering-and-visuals/layers-sorting-and-draw-order/#fig-2.4-01,展开同一 Layer Group，显示两个 Layer 的顺序以及 World 层的排序轴。
 FIG-2.6-01,https://santuswill.github.io/UE_World2D/rendering-and-visuals/building-a-multi-layer-parallax-background/#fig-2.6-01,三层背景并排显示 Layer Name 与 Parallax Factor，附同一画面中的近、中、远景。
 FIG-2.7-01,https://santuswill.github.io/UE_World2D/rendering-and-visuals/layers-sorting-and-draw-order/#fig-2.7-01,在一张房屋图片上显示屋顶遮挡掩膜和角色走到屋顶后方的效果。

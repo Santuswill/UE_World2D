@@ -15,6 +15,10 @@ Build reusable tiles and painting tools in the Content Browser. To lay out a lev
 | **World2D Tile Palette** | Collects tiles from one or more Tile Sets for painting. Use a **Random Tile** brush to vary grass by weight, or save a **Stamp** to paint a group of cells together. [6.3 · Create brushes]({{ '/tiles-and-terrain/tile-palettes-brushes-and-per-brush-overrides/' | relative_url }}#create-brushes-and-placement-overrides) |
 | **World2D Terrain Set** | Defines terrain types and rules that choose a tile from its neighbors. Use it to paint a patch of ground and have its edges and corners follow the shape of the patch. [6.4 · Match terrain neighbors]({{ '/tiles-and-terrain/random-tiles-candidates-weights-and-preview/' | relative_url }}#match-terrain-neighbors) |
 
+<figure class="guide-figure guide-figure--screenshot" id="tile-paint-overview">
+  <a href="{{ '/assets/images/tiles-and-terrain/tile-paint-overview.png' | relative_url }}" style="width: 100%;"><img src="{{ '/assets/images/tiles-and-terrain/tile-paint-overview.png' | relative_url }}" width="1920" height="1039" style="width: 100%; height: auto;" alt="Tile Paint mode in the Prefab Editor with TileLayer_Ground selected, the Tile Browser on the left and painted platforms on the grid."></a>
+</figure>
+
 ## Feature index
 
 | Section | Jump to a task |

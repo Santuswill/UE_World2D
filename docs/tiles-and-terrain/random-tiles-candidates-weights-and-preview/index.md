@@ -8,6 +8,10 @@ permalink: /tiles-and-terrain/random-tiles-candidates-weights-and-preview/
 
 Use weights to vary a brush stroke, or use a Terrain Set when the surrounding cells determine the tile.
 
+<figure class="guide-figure guide-figure--screenshot" id="terrain-set-editor">
+  <a href="{{ '/assets/images/tiles-and-terrain/terrain-set-editor.png' | relative_url }}" style="width: 100%;"><img src="{{ '/assets/images/tiles-and-terrain/terrain-set-editor.png' | relative_url }}" width="1920" height="1040" style="width: 100%; height: auto;" alt="Terrain Set editor showing color-coded tile neighbors in Match Corners and Sides mode."></a>
+</figure>
+
 <h2 id="weight-random-tile-candidates">Weight random tile candidates</h2>
 
 Create a Random Tile in the palette and add its candidate tiles. Give the common tile a larger weight and an accent tile a smaller one. Weights describe relative chances. A 3-to-1 split favors the first candidate but does not promise a fixed pattern of four cells.

@@ -8,6 +8,10 @@ permalink: /tiles-and-terrain/tile-palettes-brushes-and-per-brush-overrides/
 
 Edit brush definitions in the palette. Paint their results onto the selected TileLayer in the Prefab Editor.
 
+<figure class="guide-figure guide-figure--screenshot" id="tile-palette-editor">
+  <a href="{{ '/assets/images/tiles-and-terrain/tile-palette-editor.png' | relative_url }}" style="width: 100%;"><img src="{{ '/assets/images/tiles-and-terrain/tile-palette-editor.png' | relative_url }}" width="1920" height="1036" style="width: 100%; height: auto;" alt="Tile Palette editor showing a Random Tile brush and the weights of its four candidates."></a>
+</figure>
+
 <h2 id="create-brushes-and-placement-overrides">Create brushes and placement overrides</h2>
 
 Put frequently used tiles beside each other in a <strong class="w2d">Tile Palette</strong>. Make a brush for a single tile or a stamp for a group you often place together. Try the brush on an empty patch before painting over existing work.

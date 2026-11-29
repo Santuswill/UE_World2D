@@ -50,6 +50,10 @@ Create a **World2D Sequence** in the Content Browser and double-click it. In **D
 
 <h2 id="edit-a-directional-animation">Directional Animation · assign and preview facings</h2>
 
+<figure class="guide-figure guide-figure--screenshot" id="directional-animation-editor">
+  <a href="{{ '/assets/images/animation/directional-animation-editor.png' | relative_url }}" style="width: 100%;"><img src="{{ '/assets/images/animation/directional-animation-editor.png' | relative_url }}" width="1920" height="1030" style="width: 100%; height: auto;" alt="World2D Directional Animation editor showing the 225-degree sector selected on an eight-direction wheel and a preview of the down-left character animation."></a>
+</figure>
+
 1. Create a **World2D Directional Animation** in the Content Browser and open it. Set **Directions** to the number of facings you have. Four sectors start at 0° (right), 90° (up), 180° (left) and 270° (down). Changing the count rebuilds the wheel and keeps assignments at matching angles.
 2. Left-click a sector. In **Direction Details → Animation**, assign a **World2D Sprite** for a still pose or a **World2D Sequence** for an animated one. Use **Center Angle** to move that sector. To reuse right-facing art for the left sector, assign the same asset and set **Mirror** to `X = -1, Y = 1`.
 3. Right-drag on the wheel or enter a **Preview Angle**. Watch **Animation Preview** as you cross from one sector to the next. If every facing is rotated by the same amount, adjust **Angle Offset**. If the artwork flickers near a sector boundary, increase **Hysteresis**.

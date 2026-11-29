@@ -8,6 +8,10 @@ permalink: /rendering-and-visuals/images-sprites-and-source-regions/
 
 Use a **World2D Sprite** when several Actors, Prefab objects or tiles need to share the same picture, pivot, attachment points or regions. Save those settings once on the asset, then assign it wherever the artwork appears.
 
+<figure class="guide-figure guide-figure--screenshot" id="sprite-editor-preview">
+  <a href="{{ '/assets/images/rendering-and-visuals/sprite-editor-preview.png' | relative_url }}" style="width: 100%;"><img src="{{ '/assets/images/rendering-and-visuals/sprite-editor-preview.png' | relative_url }}" width="1920" height="1039" style="width: 100%; height: auto;" alt="World2D Sprite editor showing a character cropped from a texture atlas, with the pivot at its feet and the atlas settings in Details."></a>
+</figure>
+
 ## Which Sprite goes in this field?
 
 | If you are editing… | Asset the field accepts | Where its settings apply |

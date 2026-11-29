@@ -27,7 +27,7 @@ FIG-4.1-01,https://santuswill.github.io/UE_World2D/tiles-and-terrain/from-source
 FIG-4.2-01,https://santuswill.github.io/UE_World2D/tiles-and-terrain/from-source-art-to-a-painted-tile-layer/#fig-4.2-01,同一 TileSet 分别选中单个 Tile、框选多个 Tile 和点击背景，保留右侧 Details。
 FIG-4.5-01,https://santuswill.github.io/UE_World2D/tiles-and-terrain/tile-placement-grid-anchor-and-placement-offset/#fig-4.5-01,同一格树木在修改 Display Pivot 和 Scale 2D 前后的对照，保留格子边界。
 FIG-4.7-01,https://santuswill.github.io/UE_World2D/tiles-and-terrain/tile-palettes-brushes-and-per-brush-overrides/#fig-4.7-01,Prefab 中选中地面 Tile Layer，显示 Palette 当前笔刷、网格和落笔位置。
-FIG-4.8-01,https://santuswill.github.io/UE_World2D/tiles-and-terrain/random-tiles-candidates-weights-and-preview/#fig-4.8-01,展开一个 Random Tile 的候选项和权重，旁边显示实际铺出的一片地面。
+FIG-4.8-01,https://santuswill.github.io/UE_World2D/tiles-and-terrain/tile-palettes-brushes-and-per-brush-overrides/#fig-4.8-01,展开一个 Random Tile 的候选项和权重，旁边显示实际铺出的一片地面。
 FIG-4.9-01,https://santuswill.github.io/UE_World2D/tiles-and-terrain/random-tiles-candidates-weights-and-preview/#fig-4.9-01,显示一条边缘规则及其匹配邻格，标出 Empty、Any 和指定 Terrain 的区别。
 FIG-4.11-01,https://santuswill.github.io/UE_World2D/tiles-and-terrain/tile-collision-none-cell-and-from-source/#fig-4.11-01,对照 Sprite 的 One-Way Top、Tile 的 From Source 和 Prefab 中平台上表面轮廓。
 FIG-5.1-01,https://santuswill.github.io/UE_World2D/collision-and-movement/setting-up-a-moving-body/#fig-5.1-01,显示移动 Pawn 的组件树、碰撞根、视觉子组件及平面设置。

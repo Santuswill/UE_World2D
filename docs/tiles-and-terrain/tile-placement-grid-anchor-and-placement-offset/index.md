@@ -1,14 +1,14 @@
 ---
-title: "Grid Placement & Tile Appearance"
+title: "Prefab Grids, Tile Placement & Alignment"
 chapter: 6
-order: 2
-section: "6.2"
+order: 1
+section: "6.1"
 permalink: /tiles-and-terrain/tile-placement-grid-anchor-and-placement-offset/
 ---
 
 The Prefab grid locates a cell. Placement fields align a tile to that cell, and display fields position the artwork inside the placement.
 
-<h2 id="choose-grid-projection-and-anchor">Choose grid projection and anchor</h2>
+<h2 id="choose-grid-projection-and-anchor">Set the grid and placement anchor</h2>
 
 In <strong class="w2d">Prefab Settings</strong> → <strong class="w2d">Grid</strong>, set the projection and grid size before painting a layer.
 
@@ -21,7 +21,7 @@ In <strong class="w2d">Prefab Settings</strong> → <strong class="w2d">Grid</st
 
 In the tile’s placement settings, <strong class="w2d">Placement Anchor</strong> chooses the point of the placement frame aligned to the cell. <strong class="w2d">Placement Offset</strong> shifts that frame. For a tree, try a bottom-center anchor at the base of the trunk. Artwork can extend beyond that cell. <strong class="w2d">Footprint</strong> describes the authored dimensions without reserving neighboring cells or generating collision.
 
-<h2 id="adjust-the-display-pivot-and-scale">Adjust the display pivot and scale</h2>
+<h2 id="adjust-the-display-pivot-and-scale">Align and scale the artwork</h2>
 
 The Display settings adjust the picture inside its placement. Display Pivot picks the point that stays fixed while you scale. Offset moves the artwork after scaling, in tile-local centimeters. Positive X moves right and positive Y moves up.
 

@@ -1,8 +1,8 @@
 ---
-title: "TileSets, Sources & Atlas Editing"
+title: "Tile Sets, Atlas Regions & Tile Sources"
 chapter: 6
-order: 1
-section: "6.1"
+order: 2
+section: "6.2"
 permalink: /tiles-and-terrain/from-source-art-to-a-painted-tile-layer/
 ---
 
@@ -12,15 +12,15 @@ Open the TileSet to choose the artwork or gameplay object that each tile supplie
   <a href="{{ '/assets/images/tiles-and-terrain/tile-set-editor.png' | relative_url }}" style="width: 100%;"><img src="{{ '/assets/images/tiles-and-terrain/tile-set-editor.png' | relative_url }}" width="1920" height="1038" style="width: 100%; height: auto;" alt="Tile Set editor showing the selected atlas region and its tile properties."></a>
 </figure>
 
-<h2 id="create-a-tileset-and-layer">Create a TileSet and layer</h2>
+<h2 id="create-a-tileset-and-layer">Create a Tile Set from an atlas</h2>
 
-Think of a <strong class="w2d">TileSet</strong> as the list of tiles, a <strong class="w2d">Tile Palette</strong> as the tray of brushes you paint with, and a <strong class="w2d">Tile Layer</strong> as the cells in a particular scene. Editing a tile definition can affect many cells. Painting a different tile in one cell changes that placement.
+Create a **World2D Tile Set** in the Content Browser, open it and assign the atlas texture. In the atlas view, select a cell or drag a rectangle, then right-click and choose **Create Tile**. Use **Create Grid** to create tiles across a selection using the atlas grid. Select a resulting tile and check its source rectangle in **Details**.
 
-Create a TileSet and add one piece of artwork. Add that tile to a palette. In a <strong class="w2d">Prefab</strong>, create a Tile Layer, choose the intended grid and paint a short row with the palette entry. Start with one tile so that spacing problems are easy to see.
+Save the Tile Set to share its definitions across brushes and layers. To paint these tiles in a Prefab, continue to [6.3 · Paint a Manual layer]({{ '/tiles-and-terrain/tile-palettes-brushes-and-per-brush-overrides/' | relative_url }}#paint-and-erase-cells).
 
 <div id="fig-4.1-01"></div>
 
-<h2 id="edit-tiles-in-the-atlas-or-gallery">Edit tiles in the atlas or gallery</h2>
+<h2 id="edit-tiles-in-the-atlas-or-gallery">Edit tile regions in the atlas and gallery</h2>
 
 Open the <strong class="w2d">TileSet</strong> and select a tile to see its <strong class="ue">Details</strong> on the right. Click the empty background to edit the TileSet itself. Use the atlas view to compare a tile with its source pixels. Turn on Tile Gallery to arrange the tiles you have already created into a regular display.
 

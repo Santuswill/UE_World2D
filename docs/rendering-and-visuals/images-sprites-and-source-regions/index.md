@@ -12,14 +12,13 @@ Use a **World2D Sprite** when several Actors, Prefab objects or tiles need to sh
   <a href="{{ '/assets/images/rendering-and-visuals/sprite-editor-preview.png' | relative_url }}" style="width: 100%;"><img src="{{ '/assets/images/rendering-and-visuals/sprite-editor-preview.png' | relative_url }}" width="1920" height="1039" style="width: 100%; height: auto;" alt="World2D Sprite editor showing a character cropped from a texture atlas, with the pivot at its feet and the atlas settings in Details."></a>
 </figure>
 
-## Which Sprite goes in this field?
+<span id="which-sprite-goes-in-this-field"></span>
 
-| If you are editing… | Asset the field accepts | Where its settings apply |
-| --- | --- | --- |
-| A World2D Component with **Source Type → Sprite** | **World2D Sprite** (`UWorld2DSprite`) | World2D reads the asset’s image, sockets, picking and collision regions, and lighting settings. |
-| A Paper 2D Sprite Component | **Paper Sprite** (`UPaperSprite`) | Paper 2D reads the asset’s source region, pivot, sockets, render geometry and collision settings. |
+## Differences between World2D Sprite and Paper Sprite
 
-The two fields accept different asset types. To reuse artwork from a Paper Sprite in World2D, find its **Source Texture**, create a World2D Sprite from that texture and match its crop and pivot. Recreate any sockets or regions you need in the new asset. [Epic’s Paper 2D Sprite Editor reference](https://dev.epicgames.com/documentation/en-us/unreal-engine/paper-2d-sprite-editor-in-unreal-engine)
+**Paper Sprite** (`UPaperSprite`) is Unreal Engine’s native sprite asset for Paper 2D components. **In a World2D Prefab’s Sprite object, World2D Sprite (`UWorld2DSprite`) fully replaces Paper Sprite.** It is designed for the World2D Prefab editor and renders through the World2D Camera when the Prefab is placed in a scene.
+
+World2D Sprite gives you more control over how the same artwork behaves in a Prefab. For example, a tree can have one region for picking its canopy, another for blocking movement at the trunk, and a third for casting shadows. Sprites can also share named attachment points through a Socket Set.
 
 <h2 id="crop-a-sprite-from-a-texture-atlas">Create a Sprite from a texture or atlas</h2>
 

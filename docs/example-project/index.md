@@ -5,9 +5,11 @@ order: 0
 permalink: /example-project/
 ---
 
-The demo contains a front end and four playable examples. Use the feature index to find an asset directly, or open a level guide to trace its gameplay from Prefab to Blueprint.
+The four demos in this chapter are distributed as a separate Unreal Engine project. [Download the editable example project](https://drive.google.com/file/d/1gmHnyA4FoHrw0Kp7Idx5vbLlEB-LaM0h/view?usp=sharing) to explore the maps and Blueprints, or [download the playable Windows demo](https://drive.google.com/file/d/1IsBHePgJe5rovmdvX885FTPa9wwCqjdE/view?usp=sharing) to try the levels without the editor.
 
-All paths below start at the World2DDemo <code class="name">Content</code> folder.
+To run the examples in Unreal Editor, extract the project archive and open <code class="name">World2DDemo.uproject</code>. In the Content Browser, open <code class="name">Content/StartMenu/L_StartMenu_LevelSelect</code> and press **Play** to choose a level.
+
+All asset paths below are relative to the example project’s <code class="name">Content</code> folder.
 
 <figure class="guide-figure guide-figure--screenshot" id="fig-13.1-01">
   <a href="{{ '/assets/images/example-project/level-select.png' | relative_url }}" style="width: 100%;"><img src="{{ '/assets/images/example-project/level-select.png' | relative_url }}" width="1920" height="1080" style="width: 100%; height: auto;" alt="The World2D level selection menu lists the four playable demos."></a>

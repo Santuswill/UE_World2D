@@ -14,7 +14,7 @@ Use the story scene to see how a painted image region supplies evidence to a bil
 
 <h2 id="inspect-evidence-and-cursor-lighting">Inspect evidence and cursor lighting</h2>
 
-Open `World2DDemo.uproject` from the [separate example project](https://drive.google.com/file/d/1gmHnyA4FoHrw0Kp7Idx5vbLlEB-LaM0h/view?usp=sharing). In its Content Browser, `/Game/` refers to the project’s **Content** folder. Open the map at `/Game/Levels/Story/L_Story_LastBroadcast`.
+First, [install World2D in the example project]({{ '/example-project/' | relative_url }}#set-up-the-example-project). Open `World2DDemo.uproject` from the [separate example project](https://drive.google.com/file/d/1gmHnyA4FoHrw0Kp7Idx5vbLlEB-LaM0h/view?usp=sharing). In its Content Browser, `/Game/` refers to the project’s **Content** folder. Open the map at `/Game/Levels/Story/L_Story_LastBroadcast`.
 
 | To inspect | Open | Check in Play |
 | --- | --- | --- |

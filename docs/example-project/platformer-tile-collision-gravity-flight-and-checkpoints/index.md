@@ -14,7 +14,7 @@ Inspect the platformer to trace tile collision, player movement and checkpoint r
 
 <h2 id="inspect-platforms-flight-and-checkpoints">Inspect platforms, flight and checkpoints</h2>
 
-Open `World2DDemo.uproject` from the [separate example project](https://drive.google.com/file/d/1gmHnyA4FoHrw0Kp7Idx5vbLlEB-LaM0h/view?usp=sharing). In its Content Browser, `/Game/` refers to the project’s **Content** folder. Open the map at `/Game/Levels/Platformer/L_Platformer`.
+First, [install World2D in the example project]({{ '/example-project/' | relative_url }}#set-up-the-example-project). Open `World2DDemo.uproject` from the [separate example project](https://drive.google.com/file/d/1gmHnyA4FoHrw0Kp7Idx5vbLlEB-LaM0h/view?usp=sharing). In its Content Browser, `/Game/` refers to the project’s **Content** folder. Open the map at `/Game/Levels/Platformer/L_Platformer`.
 
 | To inspect | Open | What to look for |
 | --- | --- | --- |

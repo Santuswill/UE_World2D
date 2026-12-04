@@ -7,7 +7,13 @@ permalink: /example-project/
 
 The four demos in this chapter are distributed as a separate Unreal Engine project. [Download the editable example project](https://drive.google.com/file/d/1gmHnyA4FoHrw0Kp7Idx5vbLlEB-LaM0h/view?usp=sharing) to explore the maps and Blueprints, or [download the playable Windows demo](https://drive.google.com/file/d/1IsBHePgJe5rovmdvX885FTPa9wwCqjdE/view?usp=sharing) to try the levels without the editor.
 
-To run the examples in Unreal Editor, extract the project archive and open <code class="name">World2DDemo.uproject</code>. In the Content Browser, open <code class="name">/Game/StartMenu/L_StartMenu_LevelSelect</code> and press **Play** to choose a level.
+<h2 id="set-up-the-example-project">Set up the editable example project</h2>
+
+The project archive includes **World2DSpine**. Download the **World2D** plugin separately before opening the project.
+
+1. Extract the example project and find the folder containing `World2DDemo.uproject`.
+2. Copy the entire `World2D` plugin folder into the existing `Plugins` folder next to `World2DDemo.uproject`, alongside `World2DSpine`. Check that the plugin descriptor is at `Plugins/World2D/World2D.uplugin`.
+3. Open `World2DDemo.uproject`. In the Content Browser, open <code class="name">/Game/StartMenu/L_StartMenu_LevelSelect</code> and press **Play** to choose a level.
 
 In this chapter, <code class="name">/Game/</code> is the <code class="name">Content</code> folder beside <code class="name">World2DDemo.uproject</code>. In the Content Browser, select the project’s **Content** folder to follow these paths.
 

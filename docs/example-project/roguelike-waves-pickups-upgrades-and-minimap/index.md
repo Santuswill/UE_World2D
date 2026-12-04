@@ -14,7 +14,7 @@ Use the roguelike to follow a spawn wave through enemy behavior, overlap pickups
 
 <h2 id="inspect-waves-upgrades-and-minimap">Inspect waves, upgrades and minimap</h2>
 
-Open `World2DDemo.uproject` from the [separate example project](https://drive.google.com/file/d/1gmHnyA4FoHrw0Kp7Idx5vbLlEB-LaM0h/view?usp=sharing). In its Content Browser, `/Game/` refers to the project’s **Content** folder. Open the map at `/Game/Levels/Roguelike/Level_Rogue`. The level layout is in `Prefab_Rogue`.
+First, [install World2D in the example project]({{ '/example-project/' | relative_url }}#set-up-the-example-project). Open `World2DDemo.uproject` from the [separate example project](https://drive.google.com/file/d/1gmHnyA4FoHrw0Kp7Idx5vbLlEB-LaM0h/view?usp=sharing). In its Content Browser, `/Game/` refers to the project’s **Content** folder. Open the map at `/Game/Levels/Roguelike/Level_Rogue`. The level layout is in `Prefab_Rogue`.
 
 | To inspect | Open | Check in Play |
 | --- | --- | --- |

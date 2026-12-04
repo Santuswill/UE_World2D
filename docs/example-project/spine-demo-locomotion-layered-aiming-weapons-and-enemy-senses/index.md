@@ -14,7 +14,7 @@ Use the Spine character to trace locomotion, aim and equipment from the animatio
 
 <h2 id="inspect-the-player-and-enemy-blueprints">Inspect the player and enemy Blueprints</h2>
 
-Open `World2DDemo.uproject` from the [separate example project](https://drive.google.com/file/d/1gmHnyA4FoHrw0Kp7Idx5vbLlEB-LaM0h/view?usp=sharing). In its Content Browser, `/Game/` refers to the project’s **Content** folder. Open the map at `/Game/Levels/Spine/L_Spine` and its layout, `PF_Spine`.
+First, [install World2D in the example project]({{ '/example-project/' | relative_url }}#set-up-the-example-project). Open `World2DDemo.uproject` from the [separate example project](https://drive.google.com/file/d/1gmHnyA4FoHrw0Kp7Idx5vbLlEB-LaM0h/view?usp=sharing). In its Content Browser, `/Game/` refers to the project’s **Content** folder. Open the map at `/Game/Levels/Spine/L_Spine` and its layout, `PF_Spine`.
 
 | To inspect | Open | Check in Play |
 | --- | --- | --- |

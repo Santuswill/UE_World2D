@@ -10,6 +10,8 @@ The **Prefab Editor** is where you build a scene. Place artwork, Actors, and int
 
 ### Dedicated 2D Rendering
 
+- [**UI Materials**](https://santuswill.github.io/UE_World2D/rendering-and-visuals/the-world2d-component-and-its-visual-sources/#draw-an-image-with-a-ui-material) — Draw an Image with a UI material and animate its parameters from Blueprint.
+- [**Line Component**](https://santuswill.github.io/UE_World2D/rendering-and-visuals/drawing-paths-with-the-line-component/) — Draw paths through local points with a solid color or a repeating material.
 - [**2D Rendering Pipeline**](https://santuswill.github.io/UE_World2D/rendering-and-visuals/) — Draw sprites, tiles, and animated characters directly in the game viewport.
 - [**Draw Order & Occlusion**](https://santuswill.github.io/UE_World2D/rendering-and-visuals/layers-sorting-and-draw-order/) — Control visibility with layers, sorting rules, and painted occlusion regions.
 - [**Cameras & Minimaps**](https://santuswill.github.io/UE_World2D/cameras-and-map-views/) — Frame the action and show the same world in a live minimap.
@@ -53,11 +55,10 @@ These steps are for Unreal Engine 5.8.
 
 ### Which plugins does World2D use?
 
-Unreal enables three plugins with World2D.
+World2D automatically enables Toolset Registry and Data Validation for editor targets only. Both ship with Unreal Engine.
 
-- **Procedural Mesh Component** gives World2D components the mesh they draw at runtime.
-- **Data Validation** lets the editor check World2D assets for setup errors.
-- **Toolset Registry** makes World2D’s editor tools available through MCP.
+- **Toolset Registry** exposes World2D’s Prefab tools through MCP.
+- **Data Validation** checks World2D assets for setup errors.
 
 **Instanced Struct** (`FInstancedStruct`) lets each Prefab object store its own kind of **Data**. For example, a pickup can store an item name and a quantity. UE 5.8 includes the type and its editor picker, so you can leave the legacy **Struct Utils** plugin off.
 

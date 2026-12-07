@@ -14,6 +14,8 @@ In a <strong class="ue">Blueprint</strong>, drag from a typed component or insta
 
 | Find a node | Use it on | Guide |
 | --- | --- | --- |
+| Set UI Material · Get or Create Dynamic UI Material | World2D Component in Direct Image mode | [3.1 · Change one Image at runtime]({{ '/rendering-and-visuals/the-world2d-component-and-its-visual-sources/' | relative_url }}#draw-an-image-with-a-ui-material) |
+| Get Selection Under Cursor · Set Actor Outline | World2D Viewport Subsystem / World2D Component | [7.2 · Select and outline a character]({{ '/interaction-and-picking/selection-regions-and-hit-testing/' | relative_url }}#pick-a-component-and-outline-a-character) |
 | Spawn World 2D <strong class="w2d">Prefab</strong> · Spawn Prefab With Parameters | World context and a Prefab asset | <a href="{{ '/prefabs/prefab-assets-placements-and-runtime-instances/' | relative_url }}#spawn-and-keep-the-instance">2.1 · Prefab Assets &amp; Instances</a> · <a href="{{ '/prefabs/public-parameters-and-per-instance-overrides/' | relative_url }}">2.4 · Parameter Overrides &amp; Nested Prefabs</a> |
 | Get Object Data · Get Object Metadata | A runtime object reference | <a href="{{ '/prefabs/object-references-ids-and-metadata/' | relative_url }}">2.5 · Object References, Data &amp; Events</a> |
 | Capture Prefab Instance State · Restore Prefab Instance State | Prefab instance | <a href="{{ '/prefabs/saving-instance-state-and-building-checkpoints/' | relative_url }}">2.7 · Instance State &amp; Checkpoints</a> |

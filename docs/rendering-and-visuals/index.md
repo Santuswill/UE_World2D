@@ -20,3 +20,5 @@ A World2D component gives an Actor a visual source. It can draw a texture, play 
 | Repeat a texture at a fixed size or make a horizontal strip unlimited | [3.5 · Tiled textures and clipping]({{ '/rendering-and-visuals/tiled-textures-repetition-clipping-and-unlimited-axes/' | relative_url }}) |
 | Recolor, fade or flash a visual from Blueprint | [3.6 · Tint, opacity and flash]({{ '/rendering-and-visuals/tint-opacity-and-flash-color/' | relative_url }}) |
 | Choose a scene widget, a floating nameplate or a fixed HUD | [3.7 · Scene widgets and screen-space UI]({{ '/rendering-and-visuals/world2d-widgets-and-screen-space-ui/' | relative_url }}) |
+| Change an Image material parameter in Blueprint | [3.1 · UI materials on Images]({{ '/rendering-and-visuals/the-world2d-component-and-its-visual-sources/' | relative_url }}#draw-an-image-with-a-ui-material) |
+| Draw a path with a screen-space width or repeating material | [3.8 · Line Component]({{ '/rendering-and-visuals/drawing-paths-with-the-line-component/' | relative_url }}) |

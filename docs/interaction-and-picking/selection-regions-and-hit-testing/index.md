@@ -14,6 +14,14 @@ In a Sprite or Sequence, inspect the selection region used for pointer hit testi
 
 Enable <strong class="w2d">Selection Region</strong> in the <strong class="w2d">Prefab</strong> and move the pointer just inside and outside the outline. Compare it with <strong class="w2d">Draw Bounds</strong>. A transparent area inside the draw rectangle may still be pickable if your chosen selection shape covers it.
 
+<h2 id="pick-a-component-and-outline-a-character">Pick a component and outline a character</h2>
+
+On a World2D Component, choose **Selection Mode** to define what a pointer can hit. **None** skips the visual. **Use Asset** follows the authored selection region (or an interactive Image Region). **Bounds** includes transparent corners of the drawn rectangle. **Alpha** lets clicks through pixels whose opacity is at or below **Alpha Threshold** (default `0.5`). For materials and widgets sampled from the GPU, picking uses the latest completed readback. The first sample can take a frame or more to arrive.
+
+In Blueprint, get the **World2D Viewport Subsystem** and call **Get Selection Under Cursor**. It returns the topmost selectable World2D Component under the pointer. Check that the result is valid before calling **Get Owner**.
+
+Choose **Outline Mode** independently. For a single visual, choose **Individual** and call **Set Highlighted** on the component. For a character made of several visuals, choose **Merged** on the body and equipment and call **Set Actor Outline** with their owning Actor and the desired style. Leave the nameplate and shadow at **None** to exclude them. New visuals default to **None** for both selection and outline.
+
 <h2 id="paint-a-clickable-image-region">Paint a clickable image region</h2>
 
 Select the parent Image in the <strong class="w2d">Prefab</strong>. Add an <strong class="w2d">Image Region</strong> under it and paint the part of the picture that should respond, such as the drawer handle. Give the region a recognizable interaction name. Paint enough area to click comfortably at the smallest expected view size.

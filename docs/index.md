@@ -13,6 +13,8 @@ The <strong class="w2d">Prefab Editor</strong> is where you build a scene. Place
 
 ### Dedicated 2D Rendering
 
+- [**UI Materials**]({{ '/rendering-and-visuals/the-world2d-component-and-its-visual-sources/' | relative_url }}#draw-an-image-with-a-ui-material) — Draw an Image with a UI material and animate its parameters from Blueprint.
+- [**Line Component**]({{ '/rendering-and-visuals/drawing-paths-with-the-line-component/' | relative_url }}) — Draw paths through local points with a solid color or a repeating material.
 - <a href="{{ '/rendering-and-visuals/' | relative_url }}"><strong class="w2d">2D Rendering Pipeline</strong></a> — Draw sprites, tiles, and animated characters directly in the game viewport.
 - <a href="{{ '/rendering-and-visuals/layers-sorting-and-draw-order/' | relative_url }}"><strong class="w2d">Draw Order &amp; Occlusion</strong></a> — Control visibility with layers, sorting rules, and painted occlusion regions.
 - <a href="{{ '/cameras-and-map-views/' | relative_url }}"><strong class="w2d">Cameras &amp; Minimaps</strong></a> — Frame the action and show the same world in a live minimap.

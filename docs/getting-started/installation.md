@@ -34,11 +34,10 @@ Right-click an empty spot in the <strong class="ue">Content Browser</strong>. If
 
 ## Which plugins does World2D use?
 
-Unreal enables three plugins with World2D.
+World2D automatically enables Toolset Registry and Data Validation for editor targets only. Both ship with Unreal Engine.
 
-- <strong class="ue">Procedural Mesh Component</strong> gives World2D components the mesh they draw at runtime.
-- <strong class="ue">Data Validation</strong> lets the editor check World2D assets for setup errors.
-- <strong class="ue">Toolset Registry</strong> makes World2D’s editor tools available through MCP.
+- **Toolset Registry** exposes World2D’s Prefab tools through MCP.
+- **Data Validation** checks World2D assets for setup errors.
 
 <strong class="ue">Instanced Struct</strong> (`FInstancedStruct`) lets each Prefab object store its own kind of <strong class="w2d">Data</strong>. For example, a pickup can store an item name and a quantity. UE 5.8 includes the type and its editor picker, so you can leave the legacy <strong class="ue">Struct Utils</strong> plugin off.
 

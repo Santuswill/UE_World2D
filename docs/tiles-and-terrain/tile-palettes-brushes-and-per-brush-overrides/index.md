@@ -18,6 +18,8 @@ Build a Tile Palette of hand-picked tiles, weighted Random Tiles and reusable st
 2. Drag entries next to each other to organize the palette. Their canvas positions affect the browser layout. Select an entry to inspect its brush properties in **Details**. Use a flip or display override for a variation such as a smaller tree. Edit the original Tile Set when every use of the tile should change.
 3. To author a tile inside this palette, right-click the canvas, choose **Add Custom Tile** and assign its source in **Details**. Save the palette before using it in a Prefab.
 
+**Display Name** belongs to the palette entry. Give an imported brush a name such as `Winter pine` to distinguish it from another brush in the same palette. Its source tile keeps its original name and stable **Tile ID**. Clear Display Name to show that ID again.
+
 <h2 id="weight-random-tile-candidates">Create a weighted Random Tile</h2>
 
 Ctrl-click the candidate tiles on the palette canvas, right-click and choose **Create Random Tile…**. Click an open spot on the palette canvas to place the brush, then select it to edit its properties in **Details**. Enable **Pick Entries** to add more tiles from the canvas.
@@ -45,3 +47,12 @@ The palette preview cycles through candidates. Paint a patch in the Prefab to ch
 <h2 id="capture-a-stamp">Save a group of cells as a Stamp</h2>
 
 Paint a short platform with both end caps. Switch to **Select** and select its cells in the viewport. Right-click the selection and choose **Use Selection As Temporary Brush** to repeat it immediately, or **Save Selection To Palette…** and click a position on the palette canvas. Select the saved Stamp in the Tile Browser and click in the viewport to place the whole arrangement. Save the palette to reuse the Stamp in another Prefab.
+
+<h2 id="generate-and-stream-auto-tiles">Generate and stream an Auto layer</h2>
+
+1. On a **TileLayer**, set **Mode** to **Auto** and assign a **Provider Class** derived from **World2D Tile Provider**. Use **Initialize Provider** to cache the data the layer needs. Check **Is Editor Preview** before accessing a running game or its save data.
+2. Implement **Resolve Tile** to return a tile for the requested coordinate. **Get Palette Tile** reads a brush by entry index and preserves its display overrides. **Find Palette Tile** looks up a stable tile ID and accepts a definition owner when two sources reuse an ID. **Get Tile Definition Data** reads a copy of the definition's custom data. To resolve a chunk in one call, implement **Resolve Tiles** and return one result per input coordinate, in the same order.
+3. With **Stream By View** enabled, choose a **Policy**, or leave it at **None** and set the load and unload multipliers. A larger unload window keeps cells alive as the camera moves near an edge. For a small board that should stay loaded without a camera, enable **Limit Auto Bounds**, set the inclusive cell range, then turn off **Stream By View**.
+4. For a tile drawn across several cells, set **Max Footprint** to the largest footprint the provider returns. A 3 × 2 mountain can then appear when only its far edge enters view. **Allowed Area** filters by the center of the anchor cell. Read the definition's dimensions with **Get Tile Footprint** if gameplay also needs them.
+
+**Unload Actor Tiles** is off by default so moving Actors can keep their identity away from their home cell. Enable it for fixed scenery that can be recreated. Once the anchor leaves every retention window, the Actor is destroyed and the provider is queried on return. Store persistent changes such as an opened chest in your game data. Call **Invalidate Tile** after changing the data for one cell. **Set Auto Streaming** overrides streaming settings on a live layer and **Reset Auto Streaming** restores the authored settings.

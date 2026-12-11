@@ -12,6 +12,8 @@ Use the editor’s diagnostics for broken references or graph pins. Use Content 
 
 Open the <strong class="w2d">Prefab</strong> or animation asset, validate or compile it, and start with the first reported problem. Use its object or graph location when available. An invalid child can be absent from preview while valid neighbors still appear.
 
+If a placed object is missing from the preview, select its Outliner row and read the diagnostic in the upper-left corner of the Designer viewport. Red text identifies errors such as a missing **Actor Class**. Orange text identifies warnings, including those from nested Prefabs. When several objects are selected, the messages identify the object by name. Fix the indicated property and rebuild the preview to check that the message clears.
+
 For a graph type change, follow the diagnostic to the affected node or pin, compare the new variable type with the connected input, and repair the connection. Compile again before addressing later messages. For a missing object reference, reassign the intended object in the owning Prefab and reopen the asset to check it was saved.
 
 <div id="fig-12.4-01"></div>

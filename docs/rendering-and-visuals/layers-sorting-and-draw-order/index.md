@@ -18,6 +18,12 @@ For a top-down XY scene, try a sort axis of `(0, -1, 0)` and place each characte
 
 <div id="fig-2.4-01"></div>
 
+## Sorting placed Actors and Actor tiles
+
+For a placed **Actor**, **Sorting → Override Actor Layer** is off by default. Enable it to draw its World2D visuals in the placement's layer group and layer name. On a **TileLayer** the override is on by default for Actor tiles. Turn it off when an Actor tile should keep its own layers, for example a character with a shadow on Ground and a body on World. The placement order offsets the components' own orders within their final layers.
+
+Images and grids inherit World2D visibility through their attachment hierarchy. Use **Set World2D Visible** on a visual parent to hide or show the branch, and **Is World2D Effectively Visible** to check the inherited state. A grid also has its own **Enabled** switch.
+
 ## Local occlusion
 
 1. In the <strong class="w2d">Prefab Editor</strong>, select the background <strong class="w2d">Image</strong> in the Outliner. Right-click it, choose <strong class="w2d">New Object</strong> → <strong class="w2d">ImageOcclusionRegion</strong>, then use <strong class="w2d">Edit Image Mask</strong> to paint only the part that should cover the character.

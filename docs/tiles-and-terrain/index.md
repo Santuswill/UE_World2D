@@ -19,6 +19,8 @@ Build reusable tiles and painting tools in the Content Browser. To lay out a lev
   <a href="{{ '/assets/images/tiles-and-terrain/tile-paint-overview.png' | relative_url }}" style="width: 100%;"><img src="{{ '/assets/images/tiles-and-terrain/tile-paint-overview.png' | relative_url }}" width="1920" height="1039" style="width: 100%; height: auto;" alt="Tile Paint mode in the Prefab Editor with TileLayer_Ground selected, the Tile Browser on the left and painted platforms on the grid."></a>
 </figure>
 
+For a board drawn during play, see [runtime grids]({{ '/tiles-and-terrain/tile-placement-grid-anchor-and-placement-offset/' | relative_url }}#draw-a-runtime-grid) and [cell color overlays]({{ '/tiles-and-terrain/tile-placement-grid-anchor-and-placement-offset/' | relative_url }}#color-grid-overlay-chunks). To generate terrain from game data as the camera moves, see [Auto TileLayer providers and streaming]({{ '/tiles-and-terrain/tile-palettes-brushes-and-per-brush-overrides/' | relative_url }}#generate-and-stream-auto-tiles).
+
 ## Feature index
 
 | Section | Jump to a task |

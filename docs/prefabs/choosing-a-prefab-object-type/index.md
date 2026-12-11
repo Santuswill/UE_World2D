@@ -30,6 +30,8 @@ Open a Prefab in <strong class="ue">Designer</strong>, right-click in the <stron
 | Spatial | `PaintedArea` | An irregular area, such as the walkable strip along a shore | Choose <strong class="w2d">Grid Cells</strong> or <strong class="w2d">Mask</strong>, then paint the area’s coverage. |
 | Spine | `Spine` | A skeletal animation supplied by the optional World2DSpine plugin | Enable World2DSpine. In <strong class="w2d">Direct</strong> mode, assign <strong class="w2d">Skeleton</strong> and choose <strong class="w2d">Initial Animation</strong>. |
 
+For a visible board, choose **Grid** in the New Object menu. Configure its projection and clipping in Details. [Draw a grid during play]({{ '/tiles-and-terrain/tile-placement-grid-anchor-and-placement-offset/' | relative_url }}#draw-a-runtime-grid). A **TileLayer** can also [generate tiles from a provider]({{ '/tiles-and-terrain/tile-palettes-brushes-and-per-brush-overrides/' | relative_url }}#generate-and-stream-auto-tiles).
+
 ## Attach to a parent
 
 1. In the <strong class="w2d">Prefab Editor</strong> → <strong class="w2d">World2D Outliner</strong>, right-click the child, choose <strong class="w2d">Attach To</strong>, then choose the parent. The child keeps its current placement and appears indented under the parent.

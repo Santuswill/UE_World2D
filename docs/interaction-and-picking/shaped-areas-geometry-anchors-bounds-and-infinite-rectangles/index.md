@@ -39,3 +39,11 @@ For a courtyard around a pond, paint the bank and erase the water. Check one poi
 Choose Reference Point for an area that should react when a character’s designated point crosses the boundary. Choose the collision-shape trigger when the character’s footprint should count. Enable area detection on the participating body and check both use the same plane.
 
 Bind Area Entered and Area Left for a prompt. Enable the Stay event only when something must repeat while the <strong class="ue">Actor</strong> remains inside, then choose a Stay Event Interval. Test a large character stepping in just far enough for its edge to cross while its center stays outside.
+
+<h2 id="paint-and-query-numeric-masks">Paint and sample a numeric mask</h2>
+
+For a value that varies across an area, such as encounter density, choose **Continuous Mask** on a PaintedArea and enable **Numeric Mask**. In the brush menu set **Target value** between 0 and 1. Set **Soft edge** to 0% for a hard boundary or increase it to blend toward the edge of a pen stroke. Hold **Shift** to erase. Overlapping strokes can build up the value. The mask stores 8-bit samples.
+
+To read the authored map before spawning the level, load the Prefab, call **Create Prefab Asset Query**, and keep the returned object. Supply positions in centimeters on the Prefab's own plane. **Sample Mask** takes the mask's object ID and returns zero for unpainted space in a valid mask. Check the success pin to distinguish that result from an unknown ID. **Sample Mask Batch** preserves the order of the input positions. **Sample Masks at Position** returns all positive samples where several masks overlap.
+
+To enumerate authored markers, call **Get Point Ids**, then **Get Definition** for each ID to read its Prefab-relative transform and object data. The query skips disabled and preview-only objects. Create a separate query for a nested Prefab's asset.

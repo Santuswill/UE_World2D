@@ -24,4 +24,8 @@ For a fast projectile that stops on its first hit, move its World2D collision ro
 
 For a piercing projectile, track targets already hit so a second contact cannot apply the same damage twice.
 
+## Identify the visual struck by a sweep
+
+For a hit on a World2D image, **Break Hit Result** gives you the owning **Hit Actor**. Its native **Hit Component** can be empty. If one Actor has several hittable images, use the movement component's **On Hit** event and read **Contact → Hit → Component**, or read **Hit → Component** in **On Block** on the collision root. For a separate World2D collision shape, read **Collision Component** from the World2D hit.
+
 <div id="fig-5.10-01"></div>

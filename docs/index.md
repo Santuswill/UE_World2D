@@ -7,7 +7,7 @@ World2D gives Unreal Engine a dedicated 2D rendering pipeline. It draws sprites,
 
 The <strong class="w2d">Prefab Editor</strong> is where you build a scene. Place artwork, Actors, and interactive regions together, then use <strong class="ue">Blueprint</strong> to animate characters, move them through the scene, and give them routes and senses. These systems share the same 2D world and work with Unreal Actors and components across side-scrolling action games, top-down adventures, roguelikes, and strategy games.
 
-<p><a class="start-link" href="{{ '/getting-started/' | relative_url }}">Getting Started →</a></p>
+<p><a class="start-link" href="{{ '/getting-started/' | relative_url }}">Getting Started →</a> · <a href="https://www.fab.com/listings/ca9a2811-b2dd-4c13-a273-e23152d042ea">Get World2D on Fab</a></p>
 
 <h2 id="key-features"><span id="browse-by-system">Key Features</span></h2>
 
